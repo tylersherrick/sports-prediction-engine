@@ -107,8 +107,9 @@ def build_nfl_report(result):
 
     return f"""
     <!DOCTYPE html>
-    <html>
+    <html lang="en">
     <head>
+        <meta charset="UTF-8">
         <meta
             name="viewport"
             content="width=device-width, initial-scale=1"
@@ -119,345 +120,96 @@ def build_nfl_report(result):
         </title>
 
         <style>
-            * {{
-                box-sizing: border-box;
-            }}
 
-            body {{
-                font-family:
-                    -apple-system,
-                    BlinkMacSystemFont,
-                    "Segoe UI",
-                    Roboto,
-                    Helvetica,
-                    Arial,
-                    sans-serif;
-                background: #f5f5f5;
-                color: #171717;
-                margin: 0;
-                padding: 32px 20px 60px;
-                border-top: 10px solid #333;
-            }}
-
-            .container {{
-                max-width: 900px;
-                margin: auto;
-            }}
-
-            .back-button {{
-                display: inline-flex;
-                align-items: center;
-                min-height: 38px;
-                margin-bottom: 14px;
-                padding: 8px 12px;
-                background: #fff;
-                color: #333;
-                border: 1px solid #d6d6d6;
-                border-radius: 7px;
-                text-decoration: none;
-                font-size: 13px;
-                font-weight: 700;
-            }}
-
-            .back-button:hover {{
-                background: #f1f1f1;
-            }}
-
-            .matchup-card {{
-                display: grid;
-                grid-template-columns: 1fr auto 1fr;
-                align-items: center;
-                gap: 30px;
-                background: #fff;
-                border: 1px solid #d6d6d6;
-                border-radius: 10px;
-                padding: 24px 30px;
-                margin-bottom: 20px;
-            }}
-
-            .team {{
-                display: flex;
-                align-items: center;
-                gap: 16px;
-            }}
-
-            .team.home {{
-                flex-direction: row-reverse;
-                text-align: right;
-            }}
-
-            .team-logo {{
-                width: 76px;
-                height: 76px;
-                object-fit: contain;
-            }}
-
-            .team-name {{
-                font-size: 20px;
-                font-weight: 750;
-                line-height: 1.15;
-            }}
-
-            .team-label {{
-                color: #888;
-                font-size: 12px;
-                font-weight: 600;
-                text-transform: uppercase;
-                letter-spacing: .5px;
-                margin-top: 5px;
-            }}
-
-            .at {{
-                color: #999;
-                font-size: 12px;
-                font-weight: 800;
-                letter-spacing: 1px;
-            }}
-
-            .game-info {{
-                margin-bottom: 24px;
-            }}
-
-            .game-date {{
-                color: #666;
-                font-size: 14px;
-                margin-bottom: 3px;
-            }}
-
-            .game-id {{
-                color: #888;
-                font-size: 12px;
-            }}
-
-            .card {{
-                background: #fff;
-                border: 1px solid #d6d6d6;
-                border-radius: 8px;
-                margin-bottom: 20px;
-                overflow: hidden;
-            }}
-
-            .card-header,
-            .section-header {{
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                min-height: 40px;
-                padding: 10px 14px;
-                background: #f1f1f1;
-                border-bottom: 1px solid #d6d6d6;
-            }}
-
-            h2 {{
-                font-size: 12px;
-                color: #666;
-                margin: 0;
-                letter-spacing: .5px;
-                font-weight: 750;
-            }}
-
-            .card-body {{
-                padding: 16px 14px;
-            }}
-
-            .pick {{
-                font-size: 18px;
-                font-weight: 750;
-                margin-bottom: 8px;
-            }}
-
-            .winner-pick {{
-                font-size: 19px;
-                font-weight: 750;
-            }}
-
-            .winner-probability {{
-                font-size: 34px;
-                font-weight: 750;
-                line-height: 1;
-                margin: 10px 0 4px;
-            }}
-
-            .probability-label {{
-                color: #666;
-                font-size: 13px;
-                margin-bottom: 8px;
-            }}
-
-            .row {{
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                gap: 20px;
-                padding: 12px 14px;
-                border-top: 1px solid #e3e3e3;
-                font-size: 14px;
-            }}
-
-            .label {{
-                color: #666;
-            }}
-
-            .value {{
-                text-align: right;
-                font-weight: 700;
-                color: #222;
-            }}
-
-            .toggle {{
-                display: flex;
-                border: 1px solid #ccc;
-                border-radius: 5px;
-                overflow: hidden;
-            }}
-
-            .toggle button {{
-                border: 0;
-                background: #fff;
-                color: #666;
-                padding: 5px 10px;
-                cursor: pointer;
-                font-family: inherit;
-                font-weight: 700;
-            }}
-
-            .toggle button.active {{
-                background: #333;
-                color: #fff;
-            }}
-
-            .prediction-grid {{
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 14px;
-                margin-bottom: 20px;
-            }}
-
-            .prediction-grid .card {{
-                margin-bottom: 0;
-            }}
-
-            .explanation {{
-                background: #f3f3f3;
-                color: #555;
-                border-top: 1px solid #d6d6d6;
-                padding: 13px 14px;
-                font-size: 13px;
-                line-height: 1.4;
-            }}
-
-            .percent {{
-                display: none;
-            }}
-
-            .collapse-arrow {{
-                display: none;
-                color: #666;
-                font-size: 16px;
-                line-height: 1;
-                transition: transform .2s ease;
-            }}
-
-            @media (max-width: 650px) {{
-                body {{
-                    padding: 18px 12px 40px;
-                }}
-
-                .back-button {{
-                    margin-bottom: 12px;
-                }}
-
-                .matchup-card {{
-                    gap: 10px;
-                    padding: 18px 12px;
-                }}
-
-                .team {{
-                    flex-direction: column;
-                    gap: 8px;
-                    text-align: center;
-                }}
-
-                .team.home {{
-                    flex-direction: column;
-                    text-align: center;
-                }}
-
-                .team-logo {{
-                    width: 60px;
-                    height: 60px;
-                }}
-
-                .team-name {{
-                    font-size: 15px;
-                }}
-
-                .team-label {{
-                    font-size: 10px;
-                }}
-
-                .game-info {{
-                    text-align: center;
-                    margin-bottom: 20px;
-                }}
-
-                .prediction-grid {{
-                    display: block;
-                    margin-bottom: 0;
-                }}
-
-                .prediction-grid .card {{
-                    margin-bottom: 12px;
-                }}
-
-                .card {{
-                    margin-bottom: 12px;
-                }}
-
-                .row {{
-                    gap: 12px;
-                }}
-
-                .mobile-collapsible
-                .section-header,
-                .mobile-collapsible
-                .card-header {{
-                    cursor: pointer;
-                    user-select: none;
-                }}
-
-                .collapse-arrow {{
-                    display: block;
-                }}
-
-                .mobile-collapsible.collapsed
-                .collapsible-content {{
-                    display: none;
-                }}
-
-                .mobile-collapsible.collapsed
-                .section-header,
-                .mobile-collapsible.collapsed
-                .card-header {{
-                    border-bottom: 0;
-                }}
-
-                .mobile-collapsible:not(.collapsed)
-                .collapse-arrow {{
-                    transform: rotate(180deg);
-                }}
-
-                .mobile-collapsible
-                .toggle {{
-                    margin-left: auto;
-                    margin-right: 10px;
-                }}
-            }}
+:root {{
+ --bg:#f4f5f7;--card:#fff;--text:#19212e;--muted:#788294;
+ --border:#e1e5ec;--accent:#304b78;--green:#178352;
+ --shadow:0 5px 20px rgba(15,23,42,.035);
+}}
+* {{box-sizing:border-box}}
+body {{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}}
+header {{background:#fff;border-bottom:1px solid var(--border)}}
+.header-inner {{max-width:1280px;min-height:58px;padding:12px 24px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px}}
+.brand {{color:var(--text);text-decoration:none;font-weight:850;letter-spacing:-.4px;font-size:15px}}
+.brand span {{color:var(--muted);font-weight:500}}
+.nav {{display:flex;gap:20px;align-items:center}}
+.nav a {{color:var(--accent);text-decoration:none;font-size:13px;font-weight:800}}
+.nav a:hover {{text-decoration:underline}}
+main.container {{max-width:1050px;margin:auto;padding:24px 24px 55px}}
+.eyebrow {{font-size:11px;font-weight:850;color:var(--accent);letter-spacing:1.4px;text-transform:uppercase;margin-bottom:7px}}
+h1 {{font-size:clamp(24px,3vw,31px);letter-spacing:-.8px;margin:0 0 6px}}
+.intro {{color:var(--muted);font-size:13px;margin:0 0 17px;line-height:1.5}}
+.back-button {{display:inline-flex;align-items:center;margin-bottom:15px;color:var(--accent);font-size:12px;font-weight:800;text-decoration:none}}
+.back-button:hover {{text-decoration:underline}}
+.matchup-card {{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px 23px;margin-bottom:11px;box-shadow:var(--shadow)}}
+.team {{display:flex;align-items:center;gap:13px;min-width:0}}
+.team.home {{flex-direction:row-reverse;text-align:right}}
+.team-logo {{width:63px;height:63px;object-fit:contain;flex-shrink:0}}
+.team-name {{font-size:18px;font-weight:850;line-height:1.2}}
+.team-label {{color:var(--muted);font-size:10px;font-weight:750;text-transform:uppercase;letter-spacing:.6px;margin-top:5px}}
+.at {{color:var(--muted);font-size:11px;font-weight:850;letter-spacing:1px}}
+.game-info {{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 14px;margin-bottom:19px}}
+.game-date {{color:var(--text);font-size:12px;font-weight:650}}
+.game-id {{color:var(--muted);font-size:11px}}
+.card {{background:#fff;border:1px solid var(--border);border-radius:12px;margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow)}}
+.card-header,.section-header {{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:45px;padding:12px 17px;background:#fff;border-bottom:1px solid var(--border)}}
+h2 {{font-size:12px;color:var(--accent);margin:0;letter-spacing:.6px;font-weight:850}}
+.card-body {{padding:17px}}
+.pick {{font-size:17px;font-weight:850;margin-bottom:3px}}
+.winner-pick {{font-size:20px;font-weight:850}}
+.winner-probability {{font-size:32px;font-weight:850;line-height:1;margin:9px 0 4px}}
+.probability-label {{color:var(--muted);font-size:12px;margin-bottom:4px}}
+.row {{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:11px 17px;border-top:1px solid #eef0f4;font-size:13px}}
+.label {{color:var(--muted)}}
+.value {{text-align:right;font-weight:800;color:var(--text)}}
+.toggle {{display:flex;border:1px solid var(--border);border-radius:7px;overflow:hidden}}
+.toggle button {{border:0;background:#fff;color:var(--accent);padding:6px 12px;cursor:pointer;font-family:inherit;font-size:12px;font-weight:800}}
+.toggle button.active {{background:var(--accent);color:#fff}}
+.prediction-grid {{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:0}}
+.prediction-grid .card {{margin-bottom:14px}}
+.explanation {{background:#f7f9fc;color:#5e6d82;border-top:1px solid var(--border);padding:12px 17px;font-size:12px;line-height:1.5}}
+.percent {{display:none}}
+.collapse-arrow {{display:none;color:var(--muted);font-size:16px;line-height:1;transition:transform .2s ease}}
+a:focus-visible,button:focus-visible {{outline:2px solid var(--accent);outline-offset:3px}}
+@media(max-width:650px) {{
+ .header-inner {{padding:15px 12px;flex-wrap:wrap}}
+ .nav {{gap:15px}}
+ main.container {{padding:20px 12px 45px}}
+ .matchup-card {{gap:9px;padding:15px 10px}}
+ .team,.team.home {{flex-direction:column;text-align:center;gap:7px}}
+ .team-logo {{width:51px;height:51px}}
+ .team-name {{font-size:14px}}
+ .team-label {{font-size:10px}}
+ .game-info {{justify-content:center;text-align:center;margin-bottom:14px}}
+ .prediction-grid {{display:block}}
+ .prediction-grid .card,.card {{margin-bottom:12px}}
+ .row {{gap:12px;padding:11px 13px}}
+ .card-header,.section-header {{padding:12px 13px}}
+ .card-body {{padding:14px 13px}}
+ .mobile-collapsible .section-header,.mobile-collapsible .card-header {{cursor:pointer;user-select:none}}
+ .collapse-arrow {{display:block}}
+ .mobile-collapsible.collapsed .collapsible-content {{display:none}}
+ .mobile-collapsible.collapsed .section-header,.mobile-collapsible.collapsed .card-header {{border-bottom:0}}
+ .mobile-collapsible:not(.collapsed) .collapse-arrow {{transform:rotate(180deg)}}
+ .mobile-collapsible .toggle {{margin-left:auto;margin-right:10px}}
+}}
         </style>
     </head>
 
     <body>
-        <div class="container">
+        <header>
+            <div class="header-inner">
+                <a class="brand" href="/picks">SPORTS <span>/ PREDICTION ENGINE</span></a>
+                <nav class="nav" aria-label="Main navigation">
+                    <a href="/picks">Picks</a>
+                    <a href="/nfl/trends">NFL Trends</a>
+                </nav>
+            </div>
+        </header>
+        <main class="container">
+            <div class="eyebrow">Prediction Engine / NFL</div>
+            <h1>Game Prediction</h1>
+            <p class="intro">Model projections and sportsbook comparisons.</p>
             <a
                 class="back-button"
                 href="/picks?date={game_date.date().isoformat()}"
@@ -775,7 +527,7 @@ def build_nfl_report(result):
                     </div>
                 </div>
             </div>
-        </div>
+        </main>
 
         <script>
             function showOdds() {{

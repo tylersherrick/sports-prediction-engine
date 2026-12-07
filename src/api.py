@@ -1,3 +1,4 @@
+
 from datetime import date
 
 from fastapi import FastAPI, HTTPException, Query
@@ -6,6 +7,7 @@ from fastapi.responses import HTMLResponse
 
 from src.collectors.nhl_odds import evaluate_game_lines
 from src.nfl_prediction import get_nfl_prediction
+from src.nfl_trends_page import build_nfl_trends_page
 from src.nhl_prediction import get_nhl_prediction
 from src.picks import build_picks_page
 from src.reports import build_nfl_report, build_nhl_report
@@ -39,9 +41,18 @@ def picks(
     ),
 ):
     try:
-        return build_picks_page(
-            selected_date
+        return build_picks_page(selected_date)
+    except Exception as error:
+        raise HTTPException(
+            status_code=500,
+            detail=str(error),
         )
+
+
+@app.get("/nfl/trends", response_class=HTMLResponse)
+def nfl_trends():
+    try:
+        return build_nfl_trends_page()
     except Exception as error:
         raise HTTPException(
             status_code=500,
