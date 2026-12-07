@@ -1,17 +1,18 @@
-import os
+
+import argparse
+from pathlib import Path
+
 import pandas as pd
 
-URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
-OUTPUT_FILE = "data/betting/nfl_2025_odds.csv"
 
-df = pd.read_csv(URL)
+URL = (
+    "https://raw.githubusercontent.com/nflverse/"
+    "nfldata/master/data/games.csv"
+)
 
-df = df[
-    (df["season"] == 2025) &
-    (df["game_type"] == "REG")
-].copy()
+OUTPUT_DIR = Path("data/betting")
 
-columns = [
+COLUMNS = [
     "game_id",
     "week",
     "away_team",
@@ -21,13 +22,81 @@ columns = [
     "spread_line",
     "away_spread_odds",
     "home_spread_odds",
-    "total_line"
+    "total_line",
 ]
 
-df = df[columns]
 
-os.makedirs("data/betting", exist_ok=True)
-df.to_csv(OUTPUT_FILE, index=False)
+def download_nfl_odds(season):
+    print(f"\nDownloading NFL {season} odds...")
 
-print(f"Saved {len(df)} games.")
-print(df.columns.tolist())
+    data = pd.read_csv(URL)
+
+    games = data.loc[
+        (data["season"] == season)
+        & (data["game_type"] == "REG")
+    ].copy()
+
+    if games.empty:
+        print(f"No games found for {season}.")
+        return
+
+    missing = [
+        column
+        for column in COLUMNS
+        if column not in games.columns
+    ]
+
+    if missing:
+        raise ValueError(
+            f"Missing required columns: {missing}"
+        )
+
+    games = games[COLUMNS]
+
+    games = games.sort_values(
+        ["week", "game_id"]
+    )
+
+    OUTPUT_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    output = (
+        OUTPUT_DIR
+        / f"nfl_{season}_odds.csv"
+    )
+
+    games.to_csv(
+        output,
+        index=False,
+    )
+
+    valid_spreads = games[
+        "spread_line"
+    ].notna().sum()
+
+    print(f"Season: {season}")
+    print(f"Games saved: {len(games)}")
+    print(f"Games with spreads: {valid_spreads}")
+    print(f"File: {output}")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--season",
+        type=int,
+        default=2026,
+    )
+
+    args = parser.parse_args()
+
+    download_nfl_odds(
+        args.season
+    )
+
+
+if __name__ == "__main__":
+    main()
