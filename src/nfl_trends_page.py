@@ -1701,6 +1701,7 @@ function renderHistory(name, target) {
                     <small>
                         W${game.week} · ${game.ats} ·
                         ${game.pointsFor}–${game.pointsAgainst}
+                        <div>Spread ${signed(game.spread)}</div>
                     </small>
                 </div>
 
