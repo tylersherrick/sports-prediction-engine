@@ -11,6 +11,7 @@ from src.nfl_trends_page import build_nfl_trends_page
 from src.nhl_prediction import get_nhl_prediction
 from src.picks import build_picks_page
 from src.reports import build_nfl_report, build_nhl_report
+from src.nhl_trends_page import build_nhl_trends_page
 
 
 app = FastAPI(title="Sports Prediction Engine")
@@ -70,6 +71,9 @@ def nfl_prediction(game_id: str):
             detail=str(error),
         )
 
+@app.get("/nhl/trends", response_class=HTMLResponse)
+def nhl_trends():
+    return build_nhl_trends_page()
 
 @app.get("/nhl/{game_id}")
 def nhl_prediction(game_id: str):

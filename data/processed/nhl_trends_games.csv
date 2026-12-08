@@ -1,0 +1,477 @@
+season,date,game_id,away_team,home_team,away_code,home_code,away_score,home_score,overtime,shootout
+2026,2026-10-01,401891777,Seattle Kraken,Calgary Flames,SEA,CGY,6,1,0,0
+2026,2026-10-01,401891781,Buffalo Sabres,Columbus Blue Jackets,BUF,CBJ,3,6,0,0
+2026,2026-10-01,401891816,Minnesota Wild,Nashville Predators,MIN,NSH,3,1,0,0
+2026,2026-10-01,401891817,Philadelphia Flyers,New Jersey Devils,PHI,NJ,2,3,1,0
+2026,2026-10-01,401891819,Tampa Bay Lightning,New York Rangers,TB,NYR,1,5,0,0
+2026,2026-10-01,401891823,Florida Panthers,San Jose Sharks,FLA,SJ,3,4,1,0
+2026,2026-10-01,401891828,Chicago Blackhawks,Utah Mammoth,CHI,UTA,0,6,0,0
+2026,2026-10-01,401891829,Edmonton Oilers,Vancouver Canucks,EDM,VAN,9,7,0,0
+2026,2026-10-02,401891782,St. Louis Blues,Dallas Stars,STL,DAL,4,0,0,0
+2026,2026-10-02,401891803,New York Rangers,Detroit Red Wings,NYR,DET,2,0,0,0
+2026,2026-10-02,401891831,Boston Bruins,Winnipeg Jets,BOS,WPG,4,3,1,0
+2026,2026-10-02,401892432,Washington Capitals,Carolina Hurricanes,WSH,CAR,5,2,0,0
+2026,2026-10-02,401892433,Anaheim Ducks,Vegas Golden Knights,ANA,VGK,4,3,0,0
+2026,2026-10-03,401891776,Chicago Blackhawks,Buffalo Sabres,CHI,BUF,3,4,0,0
+2026,2026-10-03,401891814,Boston Bruins,Minnesota Wild,BOS,MIN,1,4,0,0
+2026,2026-10-03,401891818,New Jersey Devils,New York Islanders,NJ,NYI,0,6,0,0
+2026,2026-10-03,401891822,Montreal Canadiens,Pittsburgh Penguins,MTL,PIT,5,6,1,0
+2026,2026-10-03,401891826,Washington Capitals,Tampa Bay Lightning,WSH,TB,1,3,0,0
+2026,2026-10-03,401892434,Ottawa Senators,Toronto Maple Leafs,OTT,TOR,3,2,0,0
+2026,2026-10-03,401892435,Carolina Hurricanes,Philadelphia Flyers,CAR,PHI,3,2,1,0
+2026,2026-10-03,401892436,Utah Mammoth,Columbus Blue Jackets,UTA,CBJ,4,1,0,0
+2026,2026-10-03,401892437,Seattle Kraken,Edmonton Oilers,SEA,EDM,1,3,0,0
+2026,2026-10-03,401892438,Dallas Stars,Nashville Predators,DAL,NSH,1,2,0,0
+2026,2026-10-03,401892439,St. Louis Blues,Colorado Avalanche,STL,COL,1,6,0,0
+2026,2026-10-03,401892440,Calgary Flames,Vancouver Canucks,CGY,VAN,1,4,0,0
+2026,2026-10-03,401892441,Los Angeles Kings,San Jose Sharks,LA,SJ,4,5,1,0
+2026,2026-10-04,401891778,Florida Panthers,Anaheim Ducks,FLA,ANA,2,3,1,0
+2026,2026-10-04,401891824,Calgary Flames,Seattle Kraken,CGY,SEA,1,6,0,0
+2026,2026-10-04,401892442,Winnipeg Jets,Detroit Red Wings,WPG,DET,3,2,0,0
+2026,2026-10-04,401892443,Utah Mammoth,New York Rangers,UTA,NYR,2,4,0,0
+2026,2026-10-04,401892444,Vegas Golden Knights,Vancouver Canucks,VGK,VAN,3,2,0,0
+2026,2026-10-05,401892445,Philadelphia Flyers,Tampa Bay Lightning,PHI,TB,1,4,0,0
+2026,2026-10-05,401892446,Ottawa Senators,Boston Bruins,OTT,BOS,4,1,0,0
+2026,2026-10-05,401892447,Winnipeg Jets,Pittsburgh Penguins,WPG,PIT,3,2,0,0
+2026,2026-10-05,401892448,San Jose Sharks,Dallas Stars,SJ,DAL,0,5,0,0
+2026,2026-10-06,401891779,St. Louis Blues,Chicago Blackhawks,STL,CHI,2,4,0,0
+2026,2026-10-06,401891806,Florida Panthers,Los Angeles Kings,FLA,LA,2,1,0,0
+2026,2026-10-06,401891815,Carolina Hurricanes,Montreal Canadiens,CAR,MTL,6,4,0,0
+2026,2026-10-06,401892449,Nashville Predators,Toronto Maple Leafs,NSH,TOR,4,5,1,0
+2026,2026-10-06,401892450,Ottawa Senators,Detroit Red Wings,OTT,DET,3,5,0,0
+2026,2026-10-06,401892451,Utah Mammoth,New Jersey Devils,UTA,NJ,5,3,0,0
+2026,2026-10-06,401892452,New York Islanders,New York Rangers,NYI,NYR,2,5,0,0
+2026,2026-10-06,401892453,Minnesota Wild,Buffalo Sabres,MIN,BUF,2,3,1,0
+2026,2026-10-06,401892454,Vegas Golden Knights,Seattle Kraken,VGK,SEA,6,2,0,0
+2026,2026-10-07,401891830,Pittsburgh Penguins,Washington Capitals,PIT,WSH,3,5,0,0
+2026,2026-10-07,401892455,Colorado Avalanche,Winnipeg Jets,COL,WPG,2,3,0,0
+2026,2026-10-07,401892456,Edmonton Oilers,Anaheim Ducks,EDM,ANA,5,2,0,0
+2026,2026-10-08,401891820,Philadelphia Flyers,Ottawa Senators,PHI,OTT,1,2,0,0
+2026,2026-10-08,401891825,San Jose Sharks,St. Louis Blues,SJ,STL,3,2,1,0
+2026,2026-10-08,401892457,Utah Mammoth,Boston Bruins,UTA,BOS,1,6,0,0
+2026,2026-10-08,401892458,Dallas Stars,Buffalo Sabres,DAL,BUF,4,0,0,0
+2026,2026-10-08,401892459,Nashville Predators,Montreal Canadiens,NSH,MTL,5,2,0,0
+2026,2026-10-08,401892460,Minnesota Wild,Tampa Bay Lightning,MIN,TB,2,3,0,0
+2026,2026-10-08,401892461,Vancouver Canucks,Carolina Hurricanes,VAN,CAR,2,7,0,0
+2026,2026-10-08,401892462,Chicago Blackhawks,New York Islanders,CHI,NYI,1,4,0,0
+2026,2026-10-08,401892463,Colorado Avalanche,Calgary Flames,COL,CGY,7,3,0,0
+2026,2026-10-08,401892464,Toronto Maple Leafs,Vegas Golden Knights,TOR,VGK,3,4,1,0
+2026,2026-10-09,401892465,Seattle Kraken,Detroit Red Wings,SEA,DET,6,3,0,0
+2026,2026-10-09,401892466,New York Rangers,Washington Capitals,NYR,WSH,1,3,0,0
+2026,2026-10-09,401892467,Pittsburgh Penguins,Columbus Blue Jackets,PIT,CBJ,2,3,1,0
+2026,2026-10-09,401892468,Anaheim Ducks,Winnipeg Jets,ANA,WPG,5,1,0,0
+2026,2026-10-10,401891805,Minnesota Wild,Florida Panthers,MIN,FLA,4,1,0,0
+2026,2026-10-10,401892469,Philadelphia Flyers,Boston Bruins,PHI,BOS,1,5,0,0
+2026,2026-10-10,401892470,Vancouver Canucks,New Jersey Devils,VAN,NJ,1,4,0,0
+2026,2026-10-10,401892471,Edmonton Oilers,San Jose Sharks,EDM,SJ,3,1,0,0
+2026,2026-10-10,401892472,Utah Mammoth,Buffalo Sabres,UTA,BUF,4,1,0,0
+2026,2026-10-10,401892473,Detroit Red Wings,Montreal Canadiens,DET,MTL,0,1,1,0
+2026,2026-10-10,401892474,Nashville Predators,Ottawa Senators,NSH,OTT,2,3,1,0
+2026,2026-10-10,401892475,Dallas Stars,Pittsburgh Penguins,DAL,PIT,1,2,1,0
+2026,2026-10-10,401892476,Carolina Hurricanes,Chicago Blackhawks,CAR,CHI,5,2,0,0
+2026,2026-10-10,401892477,Columbus Blue Jackets,St. Louis Blues,CBJ,STL,3,5,0,0
+2026,2026-10-10,401892478,Toronto Maple Leafs,Colorado Avalanche,TOR,COL,6,3,0,0
+2026,2026-10-10,401892479,Tampa Bay Lightning,New York Islanders,TB,NYI,5,3,0,0
+2026,2026-10-10,401892480,Anaheim Ducks,Calgary Flames,ANA,CGY,4,2,0,0
+2026,2026-10-10,401892481,Los Angeles Kings,Vegas Golden Knights,LA,VGK,1,2,1,0
+2026,2026-10-11,401892482,Seattle Kraken,Washington Capitals,SEA,WSH,5,3,0,0
+2026,2026-10-11,401892483,Vancouver Canucks,New York Rangers,VAN,NYR,2,6,0,0
+2026,2026-10-11,401892484,Carolina Hurricanes,Philadelphia Flyers,CAR,PHI,4,1,0,0
+2026,2026-10-12,401892485,Florida Panthers,Buffalo Sabres,FLA,BUF,3,5,0,0
+2026,2026-10-12,401892486,Ottawa Senators,New Jersey Devils,OTT,NJ,4,1,0,0
+2026,2026-10-12,401892487,Vegas Golden Knights,Minnesota Wild,VGK,MIN,2,4,0,0
+2026,2026-10-13,401892488,New Jersey Devils,Detroit Red Wings,NJ,DET,5,4,1,0
+2026,2026-10-13,401892489,Florida Panthers,Columbus Blue Jackets,FLA,CBJ,7,3,0,0
+2026,2026-10-13,401892490,Buffalo Sabres,Montreal Canadiens,BUF,MTL,3,4,1,0
+2026,2026-10-13,401892491,Washington Capitals,Carolina Hurricanes,WSH,CAR,2,4,0,0
+2026,2026-10-13,401892492,Seattle Kraken,Philadelphia Flyers,SEA,PHI,3,2,1,0
+2026,2026-10-13,401892493,Tampa Bay Lightning,New York Rangers,TB,NYR,1,4,0,0
+2026,2026-10-13,401892494,St. Louis Blues,Ottawa Senators,STL,OTT,7,2,0,0
+2026,2026-10-13,401892495,Vancouver Canucks,New York Islanders,VAN,NYI,2,3,0,0
+2026,2026-10-13,401892496,Pittsburgh Penguins,Chicago Blackhawks,PIT,CHI,3,5,0,0
+2026,2026-10-13,401892497,Minnesota Wild,Winnipeg Jets,MIN,WPG,2,5,0,0
+2026,2026-10-13,401892498,Colorado Avalanche,Dallas Stars,COL,DAL,3,2,0,0
+2026,2026-10-13,401892499,Vegas Golden Knights,Nashville Predators,VGK,NSH,5,2,0,0
+2026,2026-10-13,401892500,Toronto Maple Leafs,Utah Mammoth,TOR,UTA,4,5,0,0
+2026,2026-10-13,401892501,Calgary Flames,Anaheim Ducks,CGY,ANA,4,2,0,0
+2026,2026-10-13,401892502,Edmonton Oilers,Los Angeles Kings,EDM,LA,4,1,0,0
+2026,2026-10-13,401892503,Boston Bruins,San Jose Sharks,BOS,SJ,6,3,0,0
+2026,2026-10-14,401892504,Montreal Canadiens,Washington Capitals,MTL,WSH,4,5,0,0
+2026,2026-10-14,401892505,Dallas Stars,Colorado Avalanche,DAL,COL,3,2,1,0
+2026,2026-10-15,401892506,Buffalo Sabres,Toronto Maple Leafs,BUF,TOR,5,4,1,0
+2026,2026-10-15,401892507,New York Islanders,Ottawa Senators,NYI,OTT,1,2,1,0
+2026,2026-10-15,401892508,Philadelphia Flyers,Detroit Red Wings,PHI,DET,1,2,0,0
+2026,2026-10-15,401892509,Seattle Kraken,Tampa Bay Lightning,SEA,TB,3,4,1,0
+2026,2026-10-15,401892510,Vancouver Canucks,Florida Panthers,VAN,FLA,2,3,1,0
+2026,2026-10-15,401892511,New York Rangers,New Jersey Devils,NYR,NJ,1,7,0,0
+2026,2026-10-15,401892512,Winnipeg Jets,Chicago Blackhawks,WPG,CHI,3,4,1,0
+2026,2026-10-15,401892513,San Jose Sharks,Nashville Predators,SJ,NSH,3,2,1,0
+2026,2026-10-15,401892514,St. Louis Blues,Minnesota Wild,STL,MIN,4,5,0,0
+2026,2026-10-15,401892515,Utah Mammoth,Edmonton Oilers,UTA,EDM,4,2,0,0
+2026,2026-10-15,401892516,Calgary Flames,Vegas Golden Knights,CGY,VGK,2,6,0,0
+2026,2026-10-16,401892517,Pittsburgh Penguins,Colorado Avalanche,PIT,COL,2,5,0,0
+2026,2026-10-16,401892518,Boston Bruins,Anaheim Ducks,BOS,ANA,4,2,0,0
+2026,2026-10-17,401892519,New Jersey Devils,Washington Capitals,NJ,WSH,2,4,0,0
+2026,2026-10-17,401892520,Carolina Hurricanes,Winnipeg Jets,CAR,WPG,3,2,0,0
+2026,2026-10-17,401892521,Vancouver Canucks,Tampa Bay Lightning,VAN,TB,2,4,0,0
+2026,2026-10-17,401892522,Seattle Kraken,Florida Panthers,SEA,FLA,3,8,0,0
+2026,2026-10-17,401892523,New York Islanders,Toronto Maple Leafs,NYI,TOR,4,1,0,0
+2026,2026-10-17,401892524,Buffalo Sabres,Montreal Canadiens,BUF,MTL,3,4,1,0
+2026,2026-10-17,401892525,San Jose Sharks,Detroit Red Wings,SJ,DET,3,4,1,0
+2026,2026-10-17,401892526,Ottawa Senators,Philadelphia Flyers,OTT,PHI,1,3,0,0
+2026,2026-10-17,401892527,New York Rangers,Columbus Blue Jackets,NYR,CBJ,0,1,1,0
+2026,2026-10-17,401892528,Dallas Stars,Chicago Blackhawks,DAL,CHI,4,0,0,0
+2026,2026-10-17,401892529,St. Louis Blues,Nashville Predators,STL,NSH,2,5,0,0
+2026,2026-10-17,401892530,Boston Bruins,Los Angeles Kings,BOS,LA,4,1,0,0
+2026,2026-10-17,401892531,Edmonton Oilers,Utah Mammoth,EDM,UTA,6,2,0,0
+2026,2026-10-17,401892532,Pittsburgh Penguins,Vegas Golden Knights,PIT,VGK,2,6,0,0
+2026,2026-10-18,401892533,Columbus Blue Jackets,Minnesota Wild,CBJ,MIN,1,2,0,0
+2026,2026-10-18,401892534,Carolina Hurricanes,Calgary Flames,CAR,CGY,2,3,0,0
+2026,2026-10-19,401892535,Anaheim Ducks,New York Rangers,ANA,NYR,2,5,0,0
+2026,2026-10-19,401892536,Colorado Avalanche,Philadelphia Flyers,COL,PHI,2,3,0,0
+2026,2026-10-19,401892537,San Jose Sharks,Toronto Maple Leafs,SJ,TOR,1,3,0,0
+2026,2026-10-19,401892538,Pittsburgh Penguins,Utah Mammoth,PIT,UTA,4,5,0,0
+2026,2026-10-20,401892539,San Jose Sharks,Montreal Canadiens,SJ,MTL,4,3,1,0
+2026,2026-10-20,401892540,Colorado Avalanche,New Jersey Devils,COL,NJ,3,4,0,0
+2026,2026-10-20,401892541,Anaheim Ducks,New York Islanders,ANA,NYI,2,3,0,0
+2026,2026-10-20,401892542,Los Angeles Kings,Washington Capitals,LA,WSH,5,2,0,0
+2026,2026-10-20,401892543,Toronto Maple Leafs,Columbus Blue Jackets,TOR,CBJ,6,2,0,0
+2026,2026-10-20,401892544,Winnipeg Jets,St. Louis Blues,WPG,STL,1,2,0,0
+2026,2026-10-20,401892545,Boston Bruins,Dallas Stars,BOS,DAL,2,3,1,0
+2026,2026-10-20,401892546,Minnesota Wild,Edmonton Oilers,MIN,EDM,3,4,1,0
+2026,2026-10-20,401892547,Detroit Red Wings,Seattle Kraken,DET,SEA,3,4,1,0
+2026,2026-10-20,401892548,Carolina Hurricanes,Vancouver Canucks,CAR,VAN,6,3,0,0
+2026,2026-10-20,401892549,Tampa Bay Lightning,Vegas Golden Knights,TB,VGK,6,2,0,0
+2026,2026-10-21,401892550,Philadelphia Flyers,Buffalo Sabres,PHI,BUF,3,1,0,0
+2026,2026-10-21,401892551,Florida Panthers,Ottawa Senators,FLA,OTT,1,5,0,0
+2026,2026-10-22,401892552,Nashville Predators,Boston Bruins,NSH,BOS,0,6,0,0
+2026,2026-10-22,401892553,New York Rangers,Toronto Maple Leafs,NYR,TOR,4,5,0,0
+2026,2026-10-22,401892554,San Jose Sharks,Ottawa Senators,SJ,OTT,6,2,0,0
+2026,2026-10-22,401892555,Anaheim Ducks,New Jersey Devils,ANA,NJ,1,4,0,0
+2026,2026-10-22,401892556,Florida Panthers,Pittsburgh Penguins,FLA,PIT,0,4,0,0
+2026,2026-10-22,401892557,Los Angeles Kings,New York Islanders,LA,NYI,3,2,1,0
+2026,2026-10-22,401892558,Vegas Golden Knights,St. Louis Blues,VGK,STL,2,6,0,0
+2026,2026-10-22,401892559,Winnipeg Jets,Dallas Stars,WPG,DAL,2,3,1,0
+2026,2026-10-22,401892560,Minnesota Wild,Calgary Flames,MIN,CGY,1,2,0,0
+2026,2026-10-22,401892561,Carolina Hurricanes,Edmonton Oilers,CAR,EDM,5,6,1,0
+2026,2026-10-22,401892562,Utah Mammoth,Seattle Kraken,UTA,SEA,3,5,0,0
+2026,2026-10-22,401892563,Detroit Red Wings,Vancouver Canucks,DET,VAN,5,2,0,0
+2026,2026-10-23,401892564,Montreal Canadiens,Chicago Blackhawks,MTL,CHI,4,1,0,0
+2026,2026-10-23,401892565,Tampa Bay Lightning,Colorado Avalanche,TB,COL,3,6,0,0
+2026,2026-10-24,401892566,Anaheim Ducks,Philadelphia Flyers,ANA,PHI,5,4,0,0
+2026,2026-10-24,401892567,Los Angeles Kings,New Jersey Devils,LA,NJ,1,3,0,0
+2026,2026-10-24,401892568,San Jose Sharks,Boston Bruins,SJ,BOS,4,6,0,0
+2026,2026-10-24,401892569,New York Rangers,Ottawa Senators,NYR,OTT,4,7,0,0
+2026,2026-10-24,401892570,Nashville Predators,Pittsburgh Penguins,NSH,PIT,2,3,1,0
+2026,2026-10-24,401892571,Buffalo Sabres,Washington Capitals,BUF,WSH,3,4,1,0
+2026,2026-10-24,401892572,Vegas Golden Knights,Columbus Blue Jackets,VGK,CBJ,1,2,1,0
+2026,2026-10-24,401892573,Carolina Hurricanes,St. Louis Blues,CAR,STL,4,0,0,0
+2026,2026-10-24,401892574,Toronto Maple Leafs,Edmonton Oilers,TOR,EDM,7,2,0,0
+2026,2026-10-24,401892575,Tampa Bay Lightning,Utah Mammoth,TB,UTA,4,5,1,0
+2026,2026-10-24,401892576,Detroit Red Wings,Calgary Flames,DET,CGY,1,4,0,0
+2026,2026-10-24,401892577,Minnesota Wild,Seattle Kraken,MIN,SEA,5,1,0,0
+2026,2026-10-25,401891807,Montreal Canadiens,Winnipeg Jets,MTL,WPG,2,1,0,0
+2026,2026-10-25,401892578,Florida Panthers,Chicago Blackhawks,FLA,CHI,3,2,0,0
+2026,2026-10-25,401892579,New York Islanders,Dallas Stars,NYI,DAL,3,6,0,0
+2026,2026-10-25,401892580,Colorado Avalanche,Nashville Predators,COL,NSH,2,6,0,0
+2026,2026-10-25,401892581,Minnesota Wild,Vancouver Canucks,MIN,VAN,4,2,0,0
+2026,2026-10-26,401892582,Los Angeles Kings,New York Rangers,LA,NYR,6,3,0,0
+2026,2026-10-26,401892583,Toronto Maple Leafs,Calgary Flames,TOR,CGY,2,5,0,0
+2026,2026-10-26,401892584,Detroit Red Wings,Edmonton Oilers,DET,EDM,4,3,1,0
+2026,2026-10-27,401892585,Columbus Blue Jackets,Philadelphia Flyers,CBJ,PHI,4,3,1,0
+2026,2026-10-27,401892586,Boston Bruins,Carolina Hurricanes,BOS,CAR,1,2,0,0
+2026,2026-10-27,401892587,Los Angeles Kings,Chicago Blackhawks,LA,CHI,1,2,0,0
+2026,2026-10-27,401892588,Montreal Canadiens,St. Louis Blues,MTL,STL,2,0,0,0
+2026,2026-10-27,401892589,New York Islanders,Nashville Predators,NYI,NSH,4,3,1,0
+2026,2026-10-27,401892590,New Jersey Devils,Dallas Stars,NJ,DAL,5,1,0,0
+2026,2026-10-27,401892591,Florida Panthers,Winnipeg Jets,FLA,WPG,5,1,0,0
+2026,2026-10-27,401892592,Minnesota Wild,Utah Mammoth,MIN,UTA,3,1,0,0
+2026,2026-10-27,401892593,Ottawa Senators,Vegas Golden Knights,OTT,VGK,1,4,0,0
+2026,2026-10-27,401892594,Vancouver Canucks,Anaheim Ducks,VAN,ANA,6,5,1,0
+2026,2026-10-27,401892595,Buffalo Sabres,San Jose Sharks,BUF,SJ,2,0,0,0
+2026,2026-10-28,401892596,Philadelphia Flyers,Washington Capitals,PHI,WSH,2,5,0,0
+2026,2026-10-28,401892597,Calgary Flames,Edmonton Oilers,CGY,EDM,0,4,0,0
+2026,2026-10-28,401892598,New Jersey Devils,Colorado Avalanche,NJ,COL,2,5,0,0
+2026,2026-10-28,401892599,Toronto Maple Leafs,Seattle Kraken,TOR,SEA,4,5,0,0
+2026,2026-10-29,401892600,Chicago Blackhawks,Detroit Red Wings,CHI,DET,1,4,0,0
+2026,2026-10-29,401892601,Winnipeg Jets,Tampa Bay Lightning,WPG,TB,4,6,0,0
+2026,2026-10-29,401892602,Utah Mammoth,Pittsburgh Penguins,UTA,PIT,4,3,1,0
+2026,2026-10-29,401892603,Columbus Blue Jackets,Carolina Hurricanes,CBJ,CAR,2,3,0,0
+2026,2026-10-29,401892604,Boston Bruins,St. Louis Blues,BOS,STL,1,4,0,0
+2026,2026-10-29,401892605,Washington Capitals,Nashville Predators,WSH,NSH,4,3,0,0
+2026,2026-10-29,401892606,Montreal Canadiens,Dallas Stars,MTL,DAL,5,2,0,0
+2026,2026-10-29,401892607,New York Islanders,Minnesota Wild,NYI,MIN,4,3,1,0
+2026,2026-10-29,401892608,Buffalo Sabres,Anaheim Ducks,BUF,ANA,7,6,0,0
+2026,2026-10-29,401892609,Ottawa Senators,Los Angeles Kings,OTT,LA,5,6,1,0
+2026,2026-10-29,401892610,Vancouver Canucks,San Jose Sharks,VAN,SJ,2,3,0,0
+2026,2026-10-30,401892611,New Jersey Devils,Vegas Golden Knights,NJ,VGK,5,2,0,0
+2026,2026-10-30,401892612,Winnipeg Jets,Florida Panthers,WPG,FLA,2,5,0,0
+2026,2026-10-30,401892613,Seattle Kraken,Calgary Flames,SEA,CGY,2,6,0,0
+2026,2026-10-31,401892614,Chicago Blackhawks,Boston Bruins,CHI,BOS,4,5,1,0
+2026,2026-10-31,401892615,St. Louis Blues,Detroit Red Wings,STL,DET,5,4,0,0
+2026,2026-10-31,401892616,Tampa Bay Lightning,Nashville Predators,TB,NSH,4,5,1,0
+2026,2026-10-31,401892617,Edmonton Oilers,New York Islanders,EDM,NYI,4,0,0,0
+2026,2026-10-31,401892618,Buffalo Sabres,Los Angeles Kings,BUF,LA,3,2,0,0
+2026,2026-10-31,401892619,Ottawa Senators,San Jose Sharks,OTT,SJ,5,1,0,0
+2026,2026-10-31,401892620,Pittsburgh Penguins,Montreal Canadiens,PIT,MTL,4,5,0,0
+2026,2026-10-31,401892621,Toronto Maple Leafs,Vancouver Canucks,TOR,VAN,4,2,0,0
+2026,2026-10-31,401892622,Columbus Blue Jackets,Dallas Stars,CBJ,DAL,1,3,0,0
+2026,2026-10-31,401892623,Calgary Flames,Colorado Avalanche,CGY,COL,2,5,0,0
+2026,2026-11-01,401892624,Winnipeg Jets,Carolina Hurricanes,WPG,CAR,0,7,0,0
+2026,2026-11-01,401892625,Minnesota Wild,Washington Capitals,MIN,WSH,5,1,0,0
+2026,2026-11-01,401892626,Utah Mammoth,Philadelphia Flyers,UTA,PHI,3,6,0,0
+2026,2026-11-01,401892627,Edmonton Oilers,New York Rangers,EDM,NYR,4,1,0,0
+2026,2026-11-01,401892628,Ottawa Senators,Anaheim Ducks,OTT,ANA,3,6,0,0
+2026,2026-11-02,401892629,Vegas Golden Knights,Boston Bruins,VGK,BOS,2,3,1,0
+2026,2026-11-02,401892630,Detroit Red Wings,Florida Panthers,DET,FLA,5,3,0,0
+2026,2026-11-02,401892631,Colorado Avalanche,Chicago Blackhawks,COL,CHI,5,2,0,0
+2026,2026-11-02,401892632,Calgary Flames,San Jose Sharks,CGY,SJ,2,1,0,0
+2026,2026-11-03,401892633,Utah Mammoth,Toronto Maple Leafs,UTA,TOR,3,2,0,0
+2026,2026-11-03,401892634,Winnipeg Jets,Montreal Canadiens,WPG,MTL,5,4,1,0
+2026,2026-11-03,401892635,Detroit Red Wings,Tampa Bay Lightning,DET,TB,2,4,0,0
+2026,2026-11-03,401892636,Edmonton Oilers,New Jersey Devils,EDM,NJ,3,4,1,0
+2026,2026-11-03,401892637,St. Louis Blues,New York Rangers,STL,NYR,1,3,0,0
+2026,2026-11-03,401892638,Minnesota Wild,Philadelphia Flyers,MIN,PHI,4,2,0,0
+2026,2026-11-03,401892639,Vegas Golden Knights,Pittsburgh Penguins,VGK,PIT,3,2,0,0
+2026,2026-11-03,401892640,Dallas Stars,Washington Capitals,DAL,WSH,6,5,0,0
+2026,2026-11-03,401892641,Colorado Avalanche,Columbus Blue Jackets,COL,CBJ,2,7,0,0
+2026,2026-11-03,401892642,Carolina Hurricanes,Nashville Predators,CAR,NSH,1,4,0,0
+2026,2026-11-03,401892643,Anaheim Ducks,Vancouver Canucks,ANA,VAN,5,4,0,0
+2026,2026-11-04,401892644,Ottawa Senators,Buffalo Sabres,OTT,BUF,2,1,0,0
+2026,2026-11-04,401892645,Chicago Blackhawks,Florida Panthers,CHI,FLA,3,5,0,0
+2026,2026-11-04,401892646,San Jose Sharks,Los Angeles Kings,SJ,LA,2,7,0,0
+2026,2026-11-04,401892647,Calgary Flames,Seattle Kraken,CGY,SEA,1,2,1,0
+2026,2026-11-05,401892648,Utah Mammoth,Montreal Canadiens,UTA,MTL,4,5,1,0
+2026,2026-11-05,401892649,Vegas Golden Knights,Detroit Red Wings,VGK,DET,2,1,0,0
+2026,2026-11-05,401892650,Chicago Blackhawks,Tampa Bay Lightning,CHI,TB,1,4,0,0
+2026,2026-11-05,401892651,St. Louis Blues,New Jersey Devils,STL,NJ,4,5,1,0
+2026,2026-11-05,401892652,Carolina Hurricanes,New York Islanders,CAR,NYI,5,3,0,0
+2026,2026-11-05,401892653,Philadelphia Flyers,New York Rangers,PHI,NYR,2,3,0,0
+2026,2026-11-05,401892654,Boston Bruins,Pittsburgh Penguins,BOS,PIT,6,2,0,0
+2026,2026-11-05,401892655,Dallas Stars,Columbus Blue Jackets,DAL,CBJ,1,2,1,0
+2026,2026-11-05,401892656,Vancouver Canucks,Winnipeg Jets,VAN,WPG,2,6,0,0
+2026,2026-11-05,401892657,Anaheim Ducks,Edmonton Oilers,ANA,EDM,5,4,0,0
+2026,2026-11-05,401892658,Nashville Predators,Colorado Avalanche,NSH,COL,3,2,1,0
+2026,2026-11-06,401892659,Columbus Blue Jackets,Buffalo Sabres,CBJ,BUF,2,5,0,0
+2026,2026-11-06,401892660,San Jose Sharks,Minnesota Wild,SJ,MIN,1,4,0,0
+2026,2026-11-06,401892661,Anaheim Ducks,Calgary Flames,ANA,CGY,5,3,0,0
+2026,2026-11-07,401892662,Florida Panthers,Washington Capitals,FLA,WSH,3,4,0,0
+2026,2026-11-07,401892663,St. Louis Blues,Nashville Predators,STL,NSH,1,3,0,0
+2026,2026-11-07,401892664,New York Rangers,Seattle Kraken,NYR,SEA,4,3,0,0
+2026,2026-11-07,401892665,Montreal Canadiens,Toronto Maple Leafs,MTL,TOR,4,2,0,0
+2026,2026-11-07,401892666,Utah Mammoth,Ottawa Senators,UTA,OTT,2,4,0,0
+2026,2026-11-07,401892667,New Jersey Devils,New York Islanders,NJ,NYI,5,4,1,0
+2026,2026-11-07,401892668,Chicago Blackhawks,Carolina Hurricanes,CHI,CAR,2,9,0,0
+2026,2026-11-07,401892669,San Jose Sharks,Dallas Stars,SJ,DAL,3,4,0,0
+2026,2026-11-07,401892670,Tampa Bay Lightning,Minnesota Wild,TB,MIN,4,3,1,0
+2026,2026-11-07,401892671,Detroit Red Wings,Colorado Avalanche,DET,COL,0,4,0,0
+2026,2026-11-07,401892672,Pittsburgh Penguins,Los Angeles Kings,PIT,LA,5,2,0,0
+2026,2026-11-07,401892673,Vancouver Canucks,Edmonton Oilers,VAN,EDM,2,4,0,0
+2026,2026-11-08,401892674,Florida Panthers,Boston Bruins,FLA,BOS,1,4,0,0
+2026,2026-11-08,401892675,Vegas Golden Knights,Buffalo Sabres,VGK,BUF,4,1,0,0
+2026,2026-11-08,401892676,New Jersey Devils,Toronto Maple Leafs,NJ,TOR,4,0,0,0
+2026,2026-11-08,401892677,Tampa Bay Lightning,Winnipeg Jets,TB,WPG,3,4,0,0
+2026,2026-11-08,401892678,Philadelphia Flyers,Calgary Flames,PHI,CGY,3,4,1,0
+2026,2026-11-08,401892679,Pittsburgh Penguins,Anaheim Ducks,PIT,ANA,2,5,0,0
+2026,2026-11-09,401892680,New York Rangers,Edmonton Oilers,NYR,EDM,1,3,0,0
+2026,2026-11-09,401892681,Philadelphia Flyers,Vancouver Canucks,PHI,VAN,3,1,0,0
+2026,2026-11-09,401892682,New York Islanders,San Jose Sharks,NYI,SJ,2,3,1,0
+2026,2026-11-10,401892683,Colorado Avalanche,Toronto Maple Leafs,COL,TOR,6,3,0,0
+2026,2026-11-10,401892684,Minnesota Wild,Montreal Canadiens,MIN,MTL,2,1,1,0
+2026,2026-11-10,401892685,Washington Capitals,Ottawa Senators,WSH,OTT,3,2,1,0
+2026,2026-11-10,401892686,Florida Panthers,Columbus Blue Jackets,FLA,CBJ,4,1,0,0
+2026,2026-11-10,401892687,Detroit Red Wings,St. Louis Blues,DET,STL,2,3,0,0
+2026,2026-11-10,401892688,New Jersey Devils,Winnipeg Jets,NJ,WPG,2,4,0,0
+2026,2026-11-10,401892689,Nashville Predators,Los Angeles Kings,NSH,LA,3,0,0,0
+2026,2026-11-11,401892690,Tampa Bay Lightning,Buffalo Sabres,TB,BUF,8,3,0,0
+2026,2026-11-11,401892691,New York Rangers,Calgary Flames,NYR,CGY,3,1,0,0
+2026,2026-11-11,401892692,Philadelphia Flyers,Edmonton Oilers,PHI,EDM,2,3,1,0
+2026,2026-11-11,401892693,Utah Mammoth,Vegas Golden Knights,UTA,VGK,3,5,0,0
+2026,2026-11-11,401892694,Nashville Predators,Anaheim Ducks,NSH,ANA,4,2,0,0
+2026,2026-11-11,401892695,Pittsburgh Penguins,San Jose Sharks,PIT,SJ,3,2,1,0
+2026,2026-11-12,401891808,Carolina Hurricanes,Seattle Kraken,CAR,SEA,4,1,0,0
+2026,2026-11-12,401892696,Montreal Canadiens,Boston Bruins,MTL,BOS,5,2,0,0
+2026,2026-11-12,401892697,Minnesota Wild,Toronto Maple Leafs,MIN,TOR,5,2,0,0
+2026,2026-11-12,401892698,Colorado Avalanche,Ottawa Senators,COL,OTT,3,4,1,0
+2026,2026-11-12,401892699,Detroit Red Wings,Florida Panthers,DET,FLA,4,5,0,0
+2026,2026-11-12,401892700,Washington Capitals,New Jersey Devils,WSH,NJ,2,5,0,0
+2026,2026-11-12,401892701,Tampa Bay Lightning,Columbus Blue Jackets,TB,CBJ,3,1,0,0
+2026,2026-11-12,401892702,Buffalo Sabres,Chicago Blackhawks,BUF,CHI,2,3,1,0
+2026,2026-11-12,401892703,Winnipeg Jets,Dallas Stars,WPG,DAL,8,3,0,0
+2026,2026-11-12,401892704,St. Louis Blues,Utah Mammoth,STL,UTA,1,0,1,0
+2026,2026-11-12,401892705,New York Islanders,Los Angeles Kings,NYI,LA,5,2,0,0
+2026,2026-11-13,401892706,New York Rangers,Vancouver Canucks,NYR,VAN,5,1,0,0
+2026,2026-11-13,401892707,Nashville Predators,Vegas Golden Knights,NSH,VGK,3,2,1,0
+2026,2026-11-14,401891809,Seattle Kraken,Carolina Hurricanes,SEA,CAR,1,5,0,0
+2026,2026-11-14,401892708,Winnipeg Jets,Chicago Blackhawks,WPG,CHI,5,4,1,0
+2026,2026-11-14,401892709,Minnesota Wild,Boston Bruins,MIN,BOS,6,2,0,0
+2026,2026-11-14,401892710,Edmonton Oilers,Toronto Maple Leafs,EDM,TOR,1,0,0,0
+2026,2026-11-14,401892711,Colorado Avalanche,Montreal Canadiens,COL,MTL,4,1,0,0
+2026,2026-11-14,401892712,Detroit Red Wings,Tampa Bay Lightning,DET,TB,2,0,0,0
+2026,2026-11-14,401892713,Ottawa Senators,Pittsburgh Penguins,OTT,PIT,4,1,0,0
+2026,2026-11-14,401892714,New Jersey Devils,Washington Capitals,NJ,WSH,7,4,0,0
+2026,2026-11-14,401892715,Philadelphia Flyers,Columbus Blue Jackets,PHI,CBJ,4,3,0,0
+2026,2026-11-14,401892716,Florida Panthers,St. Louis Blues,FLA,STL,4,1,0,0
+2026,2026-11-14,401892717,Buffalo Sabres,Dallas Stars,BUF,DAL,0,2,0,0
+2026,2026-11-14,401892718,San Jose Sharks,Utah Mammoth,SJ,UTA,6,5,1,0
+2026,2026-11-14,401892719,New York Islanders,Anaheim Ducks,NYI,ANA,6,2,0,0
+2026,2026-11-14,401892720,Calgary Flames,Los Angeles Kings,CGY,LA,3,2,0,0
+2026,2026-11-15,401892721,Edmonton Oilers,Philadelphia Flyers,EDM,PHI,5,2,0,0
+2026,2026-11-15,401892722,Florida Panthers,Dallas Stars,FLA,DAL,1,2,1,0
+2026,2026-11-15,401892723,Calgary Flames,Anaheim Ducks,CGY,ANA,1,6,0,0
+2026,2026-11-15,401892724,Vancouver Canucks,Vegas Golden Knights,VAN,VGK,6,3,0,0
+2026,2026-11-15,401892725,Nashville Predators,San Jose Sharks,NSH,SJ,2,4,0,0
+2026,2026-11-16,401892726,Montreal Canadiens,New York Rangers,MTL,NYR,1,3,0,0
+2026,2026-11-16,401892727,Vancouver Canucks,Utah Mammoth,VAN,UTA,3,2,0,0
+2026,2026-11-17,401892728,Los Angeles Kings,Boston Bruins,LA,BOS,3,0,0,0
+2026,2026-11-17,401892729,Washington Capitals,Tampa Bay Lightning,WSH,TB,2,5,0,0
+2026,2026-11-17,401892730,Edmonton Oilers,Florida Panthers,EDM,FLA,5,2,0,0
+2026,2026-11-17,401892731,Columbus Blue Jackets,New York Islanders,CBJ,NYI,1,5,0,0
+2026,2026-11-17,401892732,Buffalo Sabres,Philadelphia Flyers,BUF,PHI,3,4,0,0
+2026,2026-11-17,401892733,Toronto Maple Leafs,Chicago Blackhawks,TOR,CHI,3,6,0,0
+2026,2026-11-17,401892734,Anaheim Ducks,St. Louis Blues,ANA,STL,6,8,0,0
+2026,2026-11-17,401892735,Nashville Predators,Minnesota Wild,NSH,MIN,3,7,0,0
+2026,2026-11-17,401892736,Ottawa Senators,Winnipeg Jets,OTT,WPG,2,1,0,0
+2026,2026-11-17,401892737,Dallas Stars,Vegas Golden Knights,DAL,VGK,4,3,1,0
+2026,2026-11-17,401892738,Calgary Flames,San Jose Sharks,CGY,SJ,5,2,0,0
+2026,2026-11-18,401892739,Boston Bruins,Detroit Red Wings,BOS,DET,4,1,0,0
+2026,2026-11-18,401892740,Montreal Canadiens,New Jersey Devils,MTL,NJ,3,2,0,0
+2026,2026-11-18,401892741,Colorado Avalanche,Utah Mammoth,COL,UTA,1,4,0,0
+2026,2026-11-19,401892742,Los Angeles Kings,Toronto Maple Leafs,LA,TOR,4,3,1,0
+2026,2026-11-19,401892743,Philadelphia Flyers,Ottawa Senators,PHI,OTT,6,5,1,0
+2026,2026-11-19,401892744,Edmonton Oilers,Tampa Bay Lightning,EDM,TB,1,3,0,0
+2026,2026-11-19,401892745,St. Louis Blues,Pittsburgh Penguins,STL,PIT,5,2,0,0
+2026,2026-11-19,401892746,Buffalo Sabres,Washington Capitals,BUF,WSH,6,3,0,0
+2026,2026-11-19,401892747,Montreal Canadiens,Carolina Hurricanes,MTL,CAR,2,1,1,0
+2026,2026-11-19,401892748,Columbus Blue Jackets,Chicago Blackhawks,CBJ,CHI,4,2,0,0
+2026,2026-11-19,401892749,New York Islanders,Winnipeg Jets,NYI,WPG,3,4,1,0
+2026,2026-11-19,401892750,Minnesota Wild,Calgary Flames,MIN,CGY,4,1,0,0
+2026,2026-11-19,401892751,Anaheim Ducks,Colorado Avalanche,ANA,COL,0,4,0,0
+2026,2026-11-19,401892752,Vancouver Canucks,Seattle Kraken,VAN,SEA,1,5,0,0
+2026,2026-11-19,401892753,Dallas Stars,Vegas Golden Knights,DAL,VGK,4,3,1,0
+2026,2026-11-21,401892754,Edmonton Oilers,Carolina Hurricanes,EDM,CAR,4,7,0,0
+2026,2026-11-21,401892755,Chicago Blackhawks,Calgary Flames,CHI,CGY,4,3,1,0
+2026,2026-11-21,401892756,Buffalo Sabres,Florida Panthers,BUF,FLA,3,4,0,0
+2026,2026-11-21,401892757,Pittsburgh Penguins,Nashville Predators,PIT,NSH,3,4,0,0
+2026,2026-11-21,401892758,Washington Capitals,Boston Bruins,WSH,BOS,5,7,0,0
+2026,2026-11-21,401892759,Columbus Blue Jackets,Toronto Maple Leafs,CBJ,TOR,4,3,0,0
+2026,2026-11-21,401892760,Philadelphia Flyers,Montreal Canadiens,PHI,MTL,4,3,0,0
+2026,2026-11-21,401892761,Los Angeles Kings,Ottawa Senators,LA,OTT,2,4,0,0
+2026,2026-11-21,401892762,New York Islanders,Detroit Red Wings,NYI,DET,3,2,0,0
+2026,2026-11-21,401892763,New Jersey Devils,St. Louis Blues,NJ,STL,6,9,0,0
+2026,2026-11-21,401892764,Vegas Golden Knights,Winnipeg Jets,VGK,WPG,5,4,1,0
+2026,2026-11-21,401892765,Anaheim Ducks,Utah Mammoth,ANA,UTA,2,3,0,0
+2026,2026-11-21,401892766,Minnesota Wild,Vancouver Canucks,MIN,VAN,3,4,1,0
+2026,2026-11-21,401892767,Seattle Kraken,San Jose Sharks,SEA,SJ,3,4,0,0
+2026,2026-11-22,401892768,Carolina Hurricanes,New York Rangers,CAR,NYR,5,2,0,0
+2026,2026-11-22,401892769,Buffalo Sabres,Tampa Bay Lightning,BUF,TB,6,2,0,0
+2026,2026-11-22,401892770,Edmonton Oilers,St. Louis Blues,EDM,STL,4,5,1,0
+2026,2026-11-22,401892771,Pittsburgh Penguins,Dallas Stars,PIT,DAL,0,1,0,0
+2026,2026-11-22,401892772,Chicago Blackhawks,Vancouver Canucks,CHI,VAN,6,3,0,0
+2026,2026-11-23,401892773,Columbus Blue Jackets,New Jersey Devils,CBJ,NJ,2,3,0,0
+2026,2026-11-23,401892774,Los Angeles Kings,Montreal Canadiens,LA,MTL,2,1,0,0
+2026,2026-11-23,401892775,Calgary Flames,Ottawa Senators,CGY,OTT,1,2,0,0
+2026,2026-11-23,401892776,Toronto Maple Leafs,New York Islanders,TOR,NYI,4,2,0,0
+2026,2026-11-23,401892777,Utah Mammoth,Winnipeg Jets,UTA,WPG,2,4,0,0
+2026,2026-11-23,401892778,Anaheim Ducks,Seattle Kraken,ANA,SEA,2,3,0,0
+2026,2026-11-23,401892779,Minnesota Wild,San Jose Sharks,MIN,SJ,5,2,0,0
+2026,2026-11-24,401892780,Vegas Golden Knights,Edmonton Oilers,VGK,EDM,5,3,0,0
+2026,2026-11-25,401892781,Winnipeg Jets,Boston Bruins,WPG,BOS,4,2,0,0
+2026,2026-11-25,401892782,New York Rangers,Buffalo Sabres,NYR,BUF,1,5,0,0
+2026,2026-11-25,401892783,Carolina Hurricanes,Tampa Bay Lightning,CAR,TB,3,1,0,0
+2026,2026-11-25,401892784,Ottawa Senators,Florida Panthers,OTT,FLA,3,5,0,0
+2026,2026-11-25,401892785,St. Louis Blues,New York Islanders,STL,NYI,2,3,1,0
+2026,2026-11-25,401892786,Calgary Flames,Pittsburgh Penguins,CGY,PIT,6,3,0,0
+2026,2026-11-25,401892787,Philadelphia Flyers,Washington Capitals,PHI,WSH,3,7,0,0
+2026,2026-11-25,401892788,New Jersey Devils,Columbus Blue Jackets,NJ,CBJ,3,2,1,0
+2026,2026-11-25,401892789,Vancouver Canucks,Detroit Red Wings,VAN,DET,1,5,0,0
+2026,2026-11-25,401892790,Nashville Predators,Dallas Stars,NSH,DAL,3,1,0,0
+2026,2026-11-25,401892791,Utah Mammoth,Minnesota Wild,UTA,MIN,4,3,0,0
+2026,2026-11-25,401892792,Montreal Canadiens,Colorado Avalanche,MTL,COL,0,6,0,0
+2026,2026-11-25,401892793,San Jose Sharks,Anaheim Ducks,SJ,ANA,0,7,0,0
+2026,2026-11-25,401892794,Chicago Blackhawks,Seattle Kraken,CHI,SEA,3,1,0,0
+2026,2026-11-27,401892795,Toronto Maple Leafs,Boston Bruins,TOR,BOS,3,1,0,0
+2026,2026-11-27,401892796,Calgary Flames,New Jersey Devils,CGY,NJ,3,5,0,0
+2026,2026-11-27,401892797,Utah Mammoth,Nashville Predators,UTA,NSH,6,5,1,0
+2026,2026-11-27,401892798,Dallas Stars,St. Louis Blues,DAL,STL,3,5,0,0
+2026,2026-11-27,401892799,Ottawa Senators,Tampa Bay Lightning,OTT,TB,6,2,0,0
+2026,2026-11-27,401892800,Vancouver Canucks,Philadelphia Flyers,VAN,PHI,2,5,0,0
+2026,2026-11-27,401892801,Florida Panthers,Washington Capitals,FLA,WSH,3,2,0,0
+2026,2026-11-27,401892802,Detroit Red Wings,Columbus Blue Jackets,DET,CBJ,2,0,0,0
+2026,2026-11-27,401892803,Colorado Avalanche,Minnesota Wild,COL,MIN,4,3,1,0
+2026,2026-11-27,401892804,Los Angeles Kings,Anaheim Ducks,LA,ANA,5,3,0,0
+2026,2026-11-27,401892805,Vegas Golden Knights,San Jose Sharks,VGK,SJ,1,4,0,0
+2026,2026-11-27,401892806,New York Rangers,Chicago Blackhawks,NYR,CHI,1,2,0,0
+2026,2026-11-27,401892807,Winnipeg Jets,New York Islanders,WPG,NYI,3,1,0,0
+2026,2026-11-27,401892808,Pittsburgh Penguins,Buffalo Sabres,PIT,BUF,6,3,0,0
+2026,2026-11-27,401892809,Seattle Kraken,Edmonton Oilers,SEA,EDM,4,2,0,0
+2026,2026-11-28,401892810,Montreal Canadiens,Vegas Golden Knights,MTL,VGK,2,6,0,0
+2026,2026-11-28,401892811,Tampa Bay Lightning,Florida Panthers,TB,FLA,2,1,0,0
+2026,2026-11-28,401892812,Nashville Predators,Detroit Red Wings,NSH,DET,3,2,0,0
+2026,2026-11-28,401892813,Winnipeg Jets,New Jersey Devils,WPG,NJ,1,2,0,0
+2026,2026-11-28,401892814,Calgary Flames,New York Rangers,CGY,NYR,0,1,0,0
+2026,2026-11-28,401892815,Toronto Maple Leafs,Pittsburgh Penguins,TOR,PIT,2,3,1,0
+2026,2026-11-28,401892816,Ottawa Senators,Carolina Hurricanes,OTT,CAR,2,3,0,0
+2026,2026-11-28,401892817,Washington Capitals,St. Louis Blues,WSH,STL,4,1,0,0
+2026,2026-11-28,401892818,New York Islanders,Philadelphia Flyers,NYI,PHI,2,1,0,0
+2026,2026-11-28,401892819,Utah Mammoth,Dallas Stars,UTA,DAL,4,7,0,0
+2026,2026-11-28,401892820,San Jose Sharks,Colorado Avalanche,SJ,COL,3,6,0,0
+2026,2026-11-28,401892821,Anaheim Ducks,Los Angeles Kings,ANA,LA,4,5,0,0
+2026,2026-11-28,401892822,Edmonton Oilers,Seattle Kraken,EDM,SEA,3,2,1,0
+2026,2026-11-29,401892823,Minnesota Wild,Chicago Blackhawks,MIN,CHI,2,3,0,0
+2026,2026-11-29,401892824,Vancouver Canucks,Boston Bruins,VAN,BOS,3,4,1,0
+2026,2026-11-30,401892825,Ottawa Senators,Nashville Predators,OTT,NSH,3,2,0,0
+2026,2026-11-30,401892826,Carolina Hurricanes,New York Rangers,CAR,NYR,5,0,0,0
+2026,2026-11-30,401892827,Columbus Blue Jackets,Pittsburgh Penguins,CBJ,PIT,5,3,0,0
+2026,2026-11-30,401892828,Philadelphia Flyers,Toronto Maple Leafs,PHI,TOR,2,3,0,0
+2026,2026-11-30,401892829,Chicago Blackhawks,Winnipeg Jets,CHI,WPG,3,2,0,0
+2026,2026-11-30,401892830,Montreal Canadiens,Utah Mammoth,MTL,UTA,0,1,1,0
+2026,2026-12-01,401892831,Calgary Flames,Detroit Red Wings,CGY,DET,3,1,0,0
+2026,2026-12-01,401892832,San Jose Sharks,New Jersey Devils,SJ,NJ,2,5,0,0
+2026,2026-12-01,401892833,Florida Panthers,New York Islanders,FLA,NYI,6,3,0,0
+2026,2026-12-01,401892834,Vancouver Canucks,Washington Capitals,VAN,WSH,0,3,0,0
+2026,2026-12-01,401892835,Colorado Avalanche,Boston Bruins,COL,BOS,6,3,0,0
+2026,2026-12-01,401892836,Buffalo Sabres,Edmonton Oilers,BUF,EDM,2,3,1,0
+2026,2026-12-01,401892837,Dallas Stars,Seattle Kraken,DAL,SEA,4,2,0,0
+2026,2026-12-01,401892838,Minnesota Wild,Anaheim Ducks,MIN,ANA,5,4,1,0
+2026,2026-12-01,401892839,Vegas Golden Knights,Los Angeles Kings,VGK,LA,3,4,1,0
+2026,2026-12-02,401892840,Tampa Bay Lightning,Montreal Canadiens,TB,MTL,2,1,0,0
+2026,2026-12-02,401892841,Pittsburgh Penguins,St. Louis Blues,PIT,STL,3,2,0,0
+2026,2026-12-02,401892842,Winnipeg Jets,Utah Mammoth,WPG,UTA,5,6,1,0
+2026,2026-12-03,401892843,Florida Panthers,Toronto Maple Leafs,FLA,TOR,2,1,0,0
+2026,2026-12-03,401892844,New Jersey Devils,Ottawa Senators,NJ,OTT,5,1,0,0
+2026,2026-12-03,401892845,Colorado Avalanche,Detroit Red Wings,COL,DET,4,0,0,0
+2026,2026-12-03,401892846,San Jose Sharks,New York Rangers,SJ,NYR,3,10,0,0
+2026,2026-12-03,401892847,New York Islanders,Philadelphia Flyers,NYI,PHI,3,2,0,0
+2026,2026-12-03,401892848,Columbus Blue Jackets,Carolina Hurricanes,CBJ,CAR,3,2,0,0
+2026,2026-12-03,401892849,Chicago Blackhawks,Nashville Predators,CHI,NSH,0,6,0,0
+2026,2026-12-03,401892850,Buffalo Sabres,Calgary Flames,BUF,CGY,4,0,0,0
+2026,2026-12-03,401892851,Washington Capitals,Edmonton Oilers,WSH,EDM,2,4,0,0
+2026,2026-12-03,401892852,Dallas Stars,Seattle Kraken,DAL,SEA,3,4,0,0
+2026,2026-12-03,401892853,Utah Mammoth,Vegas Golden Knights,UTA,VGK,1,6,0,0
+2026,2026-12-03,401892854,Minnesota Wild,Los Angeles Kings,MIN,LA,5,3,0,0
+2026,2026-12-04,401892855,San Jose Sharks,New York Islanders,SJ,NYI,3,2,0,0
+2026,2026-12-04,401892856,Chicago Blackhawks,St. Louis Blues,CHI,STL,0,3,0,0
+2026,2026-12-04,401892857,Buffalo Sabres,Vancouver Canucks,BUF,VAN,6,4,0,0
+2026,2026-12-04,401892858,Seattle Kraken,Anaheim Ducks,SEA,ANA,4,7,0,0
+2026,2026-12-05,401892859,Detroit Red Wings,Boston Bruins,DET,BOS,3,6,0,0
+2026,2026-12-05,401892860,Florida Panthers,Montreal Canadiens,FLA,MTL,2,4,0,0
+2026,2026-12-05,401892861,Columbus Blue Jackets,Nashville Predators,CBJ,NSH,2,1,0,0
+2026,2026-12-05,401892862,New Jersey Devils,Pittsburgh Penguins,NJ,PIT,7,4,0,0
+2026,2026-12-05,401892863,Washington Capitals,Calgary Flames,WSH,CGY,10,3,0,0
+2026,2026-12-05,401892864,Tampa Bay Lightning,Ottawa Senators,TB,OTT,0,4,0,0
+2026,2026-12-05,401892865,Colorado Avalanche,New York Rangers,COL,NYR,4,3,1,0
+2026,2026-12-05,401892866,Toronto Maple Leafs,Carolina Hurricanes,TOR,CAR,3,4,1,0
+2026,2026-12-05,401892867,Winnipeg Jets,Vegas Golden Knights,WPG,VGK,2,3,0,0
+2026,2026-12-05,401892868,Philadelphia Flyers,Minnesota Wild,PHI,MIN,1,2,0,0
+2026,2026-12-05,401892869,Utah Mammoth,Los Angeles Kings,UTA,LA,1,4,0,0
+2026,2026-12-05,401892870,Dallas Stars,Vancouver Canucks,DAL,VAN,5,2,0,0
+2026,2026-12-06,401892871,San Jose Sharks,Pittsburgh Penguins,SJ,PIT,2,3,1,0
+2026,2026-12-06,401892872,Nashville Predators,St. Louis Blues,NSH,STL,4,5,1,0
+2026,2026-12-06,401892873,Ottawa Senators,Montreal Canadiens,OTT,MTL,2,1,0,0
+2026,2026-12-06,401892874,Edmonton Oilers,Chicago Blackhawks,EDM,CHI,4,2,0,0
+2026,2026-12-06,401892875,Winnipeg Jets,Anaheim Ducks,WPG,ANA,3,4,0,0
+2026,2026-12-06,401892876,Buffalo Sabres,Seattle Kraken,BUF,SEA,3,5,0,0
+2026,2026-12-07,401892877,Colorado Avalanche,New York Islanders,COL,NYI,2,1,1,0
+2026,2026-12-07,401892878,Columbus Blue Jackets,Tampa Bay Lightning,CBJ,TB,3,2,1,0
+2026,2026-12-07,401892879,New Jersey Devils,New York Rangers,NJ,NYR,9,2,0,0
