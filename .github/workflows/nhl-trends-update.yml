@@ -8,9 +8,12 @@ on:
 
   workflow_dispatch:
 
-
 permissions:
   contents: write
+
+concurrency:
+  group: nhl-trends-update
+  cancel-in-progress: false
 
 jobs:
   update-nhl:
@@ -28,25 +31,62 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests
+          pip install requests pandas numpy joblib scikit-learn
 
-      - name: Collect completed NHL games
+      - name: Collect NHL trends games
         run: python -m src.collectors.nhl_trends_games --season 2026
 
-      - name: Collect historical NHL odds
+      - name: Collect NHL sportsbook odds
         run: python -m src.collectors.nhl_trends_odds
+
+      - name: Collect completed NHL games for backtesting
+        run: python -m src.collectors.nhl.nhl_update
+
+      - name: Merge NHL games into historical dataset
+        run: python -m src.processors.nhl_incremental
+
+      - name: Rebuild NHL historical features
+        run: python -m src.features.nhl.nhl
+
+      - name: Regenerate NHL moneyline backtests
+        run: python -m src.models.nhl.nhl_season_tracker
+
+      - name: Regenerate NHL puck-line and totals backtests
+        run: python -m src.evaluation.nhl_2027_historical
+
+      - name: Validate NHL historical results
+        run: |
+          python - <<'PY'
+          import pandas as pd
+
+          games = pd.read_csv("data/processed/nhl_games.csv")
+          markets = pd.read_csv("data/processed/nhl_historical_markets.csv")
+
+          assert not games.empty, "NHL game history is empty"
+          assert not markets.empty, "NHL backtests are empty"
+          assert games["game_id"].is_unique, "Duplicate game IDs"
+          assert markets["game_id"].is_unique, "Duplicate backtest IDs"
+
+          print("Historical games:", len(games))
+          print("Evaluated games:", len(markets))
+          print("NHL validation passed.")
+          PY
 
       - name: Commit and push updated NHL data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f data/processed/nhl_trends_games.csv
-          git add -f data/betting/nhl_trends_odds.csv
+          git add -f \
+            data/processed/nhl_trends_games.csv \
+            data/betting/nhl_trends_odds.csv \
+            data/processed/nhl_games.csv \
+            data/processed/nhl_season_predictions.csv \
+            data/processed/nhl_historical_markets.csv
 
           if git diff --cached --quiet; then
             echo "No new NHL data to commit."
           else
-            git commit -m "data(nhl): automatically update game results and sportsbook odds"
+            git commit -m "data(nhl): automatically update historical performance"
             git push
           fi

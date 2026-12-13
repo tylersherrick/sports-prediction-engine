@@ -37,7 +37,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests pandas
+          pip install requests pandas numpy joblib scikit-learn
 
       # Download completed NFL games from ESPN
       - name: Collect completed NFL games
@@ -116,14 +116,49 @@ jobs:
           print(f"Sportsbook rows: {len(odds)}")
           PY
 
+      # Rebuild historical NFL features
+      - name: Rebuild NFL features
+        run: python -m src.features.nfl
+
+      # Recalculate current-season moneyline predictions
+      - name: Update NFL season predictions
+        run: python -m src.models.nfl.nfl_season_tracker
+
+      # Evaluate moneyline, spread, and totals together
+      - name: Update NFL historical betting performance
+        run: python -m src.evaluation.nfl_2026_historical
+
+      - name: Validate NFL historical results
+        run: |
+          python - <<'CHECK'
+          import pandas as pd
+
+          games = pd.read_csv("data/processed/nfl_games.csv")
+          markets = pd.read_csv(
+              "data/processed/nfl_historical_markets.csv"
+          )
+
+          assert not games.empty
+          assert not markets.empty
+          assert games["game_id"].is_unique
+          assert markets["game_id"].is_unique
+
+          print("NFL historical validation passed.")
+          print("Evaluated games:", len(markets))
+          CHECK
+
       # Commit updated CSV files to GitHub
       - name: Commit and push updated NFL data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f data/processed/nfl_games.csv
-          git add -f data/betting/nfl_2026_odds.csv
+          git add -f \
+            data/processed/nfl_games.csv \
+            data/betting/nfl_2026_odds.csv \
+            data/processed/nfl_features.csv \
+            data/processed/nfl_season_predictions.csv \
+            data/processed/nfl_historical_markets.csv
 
           if git diff --cached --quiet; then
             echo "No new NFL data to commit."

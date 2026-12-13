@@ -98,59 +98,51 @@ def get_game_date(game):
 
 
 def get_latest_saved_date():
-    if not os.path.exists(
-        SEASON_PATH
-    ):
-        return SEASON_START
+    import csv
 
-    latest_date = None
+    latest_date = SEASON_START
 
-    for filename in os.listdir(
-        SEASON_PATH
-    ):
-        if not filename.endswith(
-            ".json"
-        ):
-            continue
+    # Read previously processed games.
+    processed_file = "data/processed/nhl_games.csv"
 
-        if filename.endswith(
-            "_details.json"
-        ):
-            continue
+    if os.path.exists(processed_file):
+        with open(processed_file, newline="") as file:
+            for row in csv.DictReader(file):
+                if str(row.get("season")) != str(SEASON):
+                    continue
 
-        path = os.path.join(
-            SEASON_PATH,
-            filename
-        )
+                raw_date = row.get("date", "")
 
-        try:
-            with open(
-                path,
-                "r"
-            ) as file:
-                game = json.load(file)
+                try:
+                    game_date = datetime.fromisoformat(
+                        raw_date.replace("Z", "+00:00")
+                    ).date()
+                except (ValueError, TypeError):
+                    continue
 
-        except (
-            OSError,
-            json.JSONDecodeError
-        ):
-            continue
+                latest_date = max(latest_date, game_date)
 
-        game_date = get_game_date(
-            game
-        )
+    # Also consider newly downloaded raw games.
+    if os.path.exists(SEASON_PATH):
+        for filename in os.listdir(SEASON_PATH):
+            if not filename.endswith(".json"):
+                continue
 
-        if game_date is None:
-            continue
+            if filename.endswith("_details.json"):
+                continue
 
-        if (
-            latest_date is None
-            or game_date > latest_date
-        ):
-            latest_date = game_date
+            path = os.path.join(SEASON_PATH, filename)
 
-    if latest_date is None:
-        return SEASON_START
+            try:
+                with open(path) as file:
+                    game = json.load(file)
+            except (OSError, json.JSONDecodeError):
+                continue
+
+            game_date = get_game_date(game)
+
+            if game_date is not None:
+                latest_date = max(latest_date, game_date)
 
     return latest_date
 
