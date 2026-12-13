@@ -1,4 +1,5 @@
 
+import csv
 import json
 from pathlib import Path
 
@@ -16,6 +17,72 @@ def load_json(filename):
         data = json.load(file)
 
     return data if isinstance(data, list) else []
+
+
+
+def load_historical_games():
+    """Retrospective market evaluations, separate from frozen live picks."""
+    processed = Path("data/processed")
+    results = []
+
+    for league in ("nfl", "nhl"):
+        market_file = processed / f"{league}_historical_markets.csv"
+        games_file = processed / f"{league}_games.csv"
+        if not market_file.exists():
+            continue
+
+        dates = {}
+        if games_file.exists():
+            with games_file.open(newline="", encoding="utf-8") as file:
+                for row in csv.DictReader(file):
+                    if row.get("game_id"):
+                        dates[str(row["game_id"])] = row.get("date")
+
+        def numeric(value):
+            try:
+                number = float(value)
+                return number if number == number and abs(number) != float("inf") else None
+            except (ValueError, TypeError):
+                return None
+
+        with market_file.open(newline="", encoding="utf-8") as file:
+            for row in csv.DictReader(file):
+                game_id = str(row.get("game_id", ""))
+                if not game_id:
+                    continue
+
+                confidence = numeric(row.get("model_confidence"))
+                if confidence is not None and not 0 <= confidence <= 1:
+                    confidence = None
+
+                def result_of(key):
+                    value = (row.get(key) or "N/A").upper()
+                    return value if value in ("WIN", "LOSS", "PUSH") else "N/A"
+
+                results.append({
+                    "game_id": game_id,
+                    "league": league.upper(),
+                    "game_date": dates.get(game_id) or row.get("date") or None,
+                    "away_team": row.get("away_team"),
+                    "home_team": row.get("home_team"),
+                    "away_score": numeric(row.get("away_score")),
+                    "home_score": numeric(row.get("home_score")),
+                    "confidence": confidence,
+                    "moneyline_pick": row.get("moneyline_pick"),
+                    "moneyline_result": result_of("moneyline_result"),
+                    "home_moneyline": numeric(row.get("home_moneyline")),
+                    "away_moneyline": numeric(row.get("away_moneyline")),
+                    "model_home_margin": numeric(row.get("model_home_margin")),
+                    "home_handicap": numeric(row.get("market_home_spread" if league == "nfl" else "home_puck_line")),
+                    "spread_pick": row.get("spread_pick" if league == "nfl" else "puck_line_pick"),
+                    "spread_result": result_of("spread_result" if league == "nfl" else "puck_line_result"),
+                    "model_total": numeric(row.get("model_total")),
+                    "total_line": numeric(row.get("total_line")),
+                    "total_pick": row.get("total_pick"),
+                    "total_result": result_of("total_result"),
+                })
+
+    return results
 
 
 def build_performance_page():
@@ -54,6 +121,8 @@ def build_performance_page():
             })
 
         database[league] = games
+
+    database["historical"] = load_historical_games()
 
     payload = json.dumps(
         database,
@@ -333,6 +402,268 @@ td {
         font-size: 25px;
     }
 }
+
+/* Historical backtests use their own view and never affect live stats. */
+#live-view[hidden], #historical-view[hidden] { display: none !important; }
+.mode-switch { display: flex; gap: 9px; flex-wrap: wrap; margin: 20px 0 22px; }
+.mode-switch button, .historical-filters button {
+    border: 1px solid var(--border); background: var(--card);
+    color: var(--text); border-radius: 8px; padding: 10px 16px;
+    cursor: pointer; font: inherit; font-size: 14px; font-weight: 600;
+}
+.mode-switch button.active, .historical-filters button.active {
+    color: white; background: var(--accent); border-color: var(--accent);
+}
+.historical-filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+.backtest-note { color: var(--muted); margin: 6px 0 18px; font-size: 14px; line-height: 1.5; }
+.historical-table { width: 100%; border-collapse: collapse; }
+.historical-table th, .historical-table td { padding: 13px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+.historical-table th { color: var(--muted); font-size: 12px; text-transform: uppercase; white-space: nowrap; }
+.historical-table td { font-size: 13px; }
+.historical-table .result { display: inline-block; }
+
+
+/* PERFORMANCE TABLE RESPONSIVE FIX */
+.table-wrapper {
+    width: 100%;
+    overflow-x: visible;
+}
+
+.table-wrapper table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.table-wrapper th,
+.table-wrapper td {
+    padding: 15px 10px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.table-wrapper th:nth-child(1) { width: 10%; }
+.table-wrapper th:nth-child(2) { width: 8%; }
+.table-wrapper th:nth-child(3) { width: 24%; }
+.table-wrapper th:nth-child(4) { width: 18%; }
+.table-wrapper th:nth-child(5) { width: 17%; }
+.table-wrapper th:nth-child(6) { width: 14%; }
+.table-wrapper th:nth-child(7) { width: 9%; }
+
+.table-wrapper .team-matchup {
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.table-wrapper .secondary {
+    margin-top: 5px;
+}
+
+.table-wrapper .result {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 11px;
+}
+
+@media (max-width: 760px) {
+    .table-wrapper {
+        background: transparent;
+        border: 0;
+        overflow: visible;
+    }
+
+    .table-wrapper table,
+    .table-wrapper tbody {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .table-wrapper thead {
+        display: none;
+    }
+
+    .table-wrapper tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 12px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px;
+        margin-bottom: 12px;
+    }
+
+    .table-wrapper td {
+        display: block;
+        width: auto;
+        padding: 0;
+        border: 0;
+        font-size: 13px;
+    }
+
+    .table-wrapper td:nth-child(3) {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        font-size: 15px;
+    }
+
+    .table-wrapper td:nth-child(1),
+    .table-wrapper td:nth-child(2) {
+        color: var(--muted);
+    }
+
+    .table-wrapper td:nth-child(4)::before,
+    .table-wrapper td:nth-child(5)::before,
+    .table-wrapper td:nth-child(6)::before,
+    .table-wrapper td:nth-child(7)::before {
+        display: block;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .table-wrapper td:nth-child(4)::before { content: "MONEYLINE"; }
+    .table-wrapper td:nth-child(5)::before { content: "SPREAD / PUCK LINE"; }
+    .table-wrapper td:nth-child(6)::before { content: "TOTAL"; }
+    .table-wrapper td:nth-child(7)::before { content: "STATUS"; }
+
+    .table-wrapper td.empty {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* LIVE GAME CARDS V1 */
+table:has(.live-game-cards) {
+    border: 0;
+    background: transparent;
+}
+table:has(.live-game-cards) thead {
+    display: none;
+}
+table:has(.live-game-cards) tbody,
+table:has(.live-game-cards) tr,
+table:has(.live-game-cards) td {
+    display: block;
+    width: 100%;
+    border: 0;
+    padding: 0;
+}
+.table-wrapper:has(.live-game-cards) {
+    border: 0;
+    background: transparent;
+    overflow: visible;
+}
+.live-game-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.live-game-card {
+    min-width: 0;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 22px;
+}
+.live-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 12px;
+}
+.live-card-status {
+    background: #edf0f5;
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.live-card-matchup {
+    margin-top: 14px;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+.live-card-score {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+.live-card-pick {
+    margin-top: 19px;
+    padding: 17px;
+    border-radius: 11px;
+    background: #f3f6fb;
+}
+.live-card-label {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 750;
+    letter-spacing: .6px;
+}
+.live-card-team {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 7px;
+}
+.live-card-confidence {
+    font-size: 35px;
+    font-weight: 800;
+    color: #16834a;
+    letter-spacing: -1px;
+    margin-top: 6px;
+    font-variant-numeric: tabular-nums;
+}
+.live-card-confidence-note {
+    font-size: 12px;
+    color: var(--muted);
+}
+.live-card-markets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 18px;
+}
+.live-card-market-value {
+    margin-top: 7px;
+    font-size: 14px;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+    .live-game-cards {
+        grid-template-columns: 1fr;
+    }
+    .live-game-card {
+        padding: 18px;
+    }
+}
+
+
+/* One complete betting analysis per historical matchup. */
+.historical-game-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.historical-game-card { border: 1px solid var(--border); border-radius: 14px; padding: 16px; min-width: 0; }
+.historical-game-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 14px; }
+.historical-game-score { font-weight: 700; white-space: nowrap; }
+.historical-market-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.historical-market { border: 1px solid var(--border); border-radius: 10px; padding: 12px; min-width: 0; }
+.historical-market-name { color: var(--muted); font-size: 11px; text-transform: uppercase; margin-bottom: 6px; }
+.historical-market-pick { font-weight: 700; font-size: 13px; overflow-wrap: anywhere; }
+.historical-market-detail { color: var(--muted); font-size: 11px; line-height: 1.5; margin-top: 6px; }
+.historical-market-outcome { margin-top: 8px; }
+@media (max-width: 1100px) { .historical-game-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .historical-market-grid { grid-template-columns: 1fr; } }
+
 </style>
 </head>
 
@@ -354,6 +685,12 @@ td {
         </p>
     </div>
 
+    <div class="mode-switch" aria-label="Performance data source">
+        <button class="active" type="button" data-mode="live">Live Predictions</button>
+        <button type="button" data-mode="historical">Historical Backtests</button>
+    </div>
+
+    <div id="live-view">
     <div class="filters">
         <button class="active" data-league="all">All Leagues</button>
         <button data-league="nfl">NFL</button>
@@ -395,6 +732,30 @@ td {
             <tbody id="history"></tbody>
         </table>
     </div>
+
+    </div><!-- live-view -->
+
+    <div id="historical-view" hidden>
+        <p class="backtest-note">
+            Retrospective evaluations made using historical game data. These are
+            <strong>not</strong> picks recorded before the games started. Moneyline,
+            spread/puck line and totals use saved historical sportsbook lines whose capture times are unverified.
+        </p>
+        <div class="historical-filters" aria-label="Backtest league">
+            <button type="button" class="active" data-backtest-league="all">All Leagues</button>
+            <button type="button" data-backtest-league="nfl">NFL</button>
+            <button type="button" data-backtest-league="nhl">NHL</button>
+        </div>
+        <div class="stats" id="historical-stats"></div>
+        <div class="section-heading"><h2>Accuracy by Confidence</h2></div>
+        <div class="summary-grid" id="historical-confidence"></div>
+        <div class="section-heading">
+            <h2>Historical Game Results</h2>
+            <span class="secondary" id="historical-count"></span>
+        </div>
+        <div class="historical-game-grid" id="historical-history"></div>
+    </div><!-- historical-view -->
+
 </main>
 
 <script>
@@ -442,9 +803,21 @@ function selectedGames() {
             selectedLeague === "all" ||
             game.league.toLowerCase() === selectedLeague
         )
-        .sort((a, b) =>
-            new Date(b.game_date) - new Date(a.game_date)
-        );
+        .sort((a, b) => {
+            const aPending = !a.grade;
+            const bPending = !b.grade;
+
+            // Upcoming games appear before completed games.
+            if (aPending !== bPending) {
+                return aPending ? -1 : 1;
+            }
+
+            const aTime = new Date(a.game_date).getTime();
+            const bTime = new Date(b.game_date).getTime();
+
+            // Pending: earliest first. Completed: newest first.
+            return aPending ? aTime - bTime : bTime - aTime;
+        });
 }
 
 function getGrades(game) {
@@ -548,6 +921,31 @@ function renderAccuracy(games) {
         metricCard("NFL Over / Under", totals);
 }
 
+
+function formatGameDateTime(value) {
+    if (!value) return "Date unavailable";
+
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return "Date unavailable";
+
+    const day = date.toLocaleDateString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        timeZone: "America/Chicago"
+    });
+
+    if (/^\\d{4}-\\d{2}-\\d{2}$/.test(value)) return day;
+
+    const time = date.toLocaleTimeString("en-US", {
+        hour: "numeric",
+        minute: "2-digit",
+        timeZone: "America/Chicago"
+    });
+
+    return `${day} · ${time} CT`;
+}
+
 function renderHistory(games) {
     let filtered = games;
 
@@ -571,6 +969,82 @@ function renderHistory(games) {
         return;
     }
 
+    if (filtered.every(game => Boolean(game.recorded_at))) {
+        document.getElementById("history").innerHTML = `
+            <tr><td colspan="7">
+                <div class="live-game-cards">
+                    ${filtered.map(game => {
+                        const prediction = game.prediction || {};
+                        const winner = prediction.winner || {};
+                        const spread = prediction.spread || {};
+                        const puck = prediction.puck_line || {};
+                        const total = prediction.total || {};
+                        const probability = Number(winner.probability);
+                        const confidence = winner.probability != null
+                            && Number.isFinite(probability)
+                            ? (probability * 100).toFixed(1) + "%"
+                            : "—";
+
+                        const lineText = game.league === "NFL"
+                            ? (spread.edge_team
+                                ? spread.edge_team + " (edge)"
+                                : spread.model_team
+                                    ? spread.model_team + " " + (spread.model_line ?? "")
+                                    : "—")
+                            : puck.team
+                                ? puck.team + " " + formatNumber(puck.line, 2)
+                                : "—";
+
+                        const totalText = game.league === "NFL"
+                            ? (total.lean
+                                ? total.lean.toUpperCase() + " " + (total.market_total ?? "—")
+                                : total.model_total != null
+                                    ? "Model " + total.model_total
+                                    : "—")
+                            : total.predicted_total != null
+                                ? "Model " + total.predicted_total
+                                : "—";
+
+                        const score = game.grade
+                            ? game.grade.away_score + "–" + game.grade.home_score
+                            : "Awaiting result";
+
+                        return `
+                            <article class="live-game-card">
+                                <div class="live-card-top">
+                                    <span>${escapeHtml(game.league)} · ${escapeHtml(formatGameDateTime(game.game_date))}</span>
+                                    <span class="live-card-status">${game.grade ? "COMPLETED" : "PENDING"}</span>
+                                </div>
+                                <div class="live-card-matchup">
+                                    ${escapeHtml(game.away_team)} @ ${escapeHtml(game.home_team)}
+                                </div>
+                                <div class="live-card-score">${escapeHtml(score)}</div>
+                                <div class="live-card-pick">
+                                    <div class="live-card-label">Moneyline Pick</div>
+                                    <div class="live-card-team">${escapeHtml(winner.pick || "—")}</div>
+                                    <div class="live-card-confidence">${escapeHtml(confidence)}</div>
+                                    <div class="live-card-confidence-note">Model confidence</div>
+                                    ${game.grade ? badge(getResult(game, "moneyline")) : ""}
+                                </div>
+                                <div class="live-card-markets">
+                                    <div>
+                                        <div class="live-card-label">${game.league === "NFL" ? "Spread" : "Puck Line"}</div>
+                                        <div class="live-card-market-value">${escapeHtml(lineText)}</div>
+                                    </div>
+                                    <div>
+                                        <div class="live-card-label">Predicted Total</div>
+                                        <div class="live-card-market-value">${escapeHtml(totalText)}</div>
+                                    </div>
+                                </div>
+                            </article>
+                        `;
+                    }).join("")}
+                </div>
+            </td></tr>
+        `;
+        return;
+    }
+
     document.getElementById("history").innerHTML =
         filtered.map(game => {
             const prediction = game.prediction || {};
@@ -581,7 +1055,13 @@ function renderHistory(games) {
             const puck = prediction.puck_line || {};
             const total = prediction.total || {};
 
-            const moneylineText = winner.pick || "—";
+            const confidence = winner.probability != null
+                ? ` (${(Number(winner.probability) * 100).toFixed(1)}%)`
+                : "";
+
+            const moneylineText = winner.pick
+                ? `${winner.pick}${confidence}`
+                : "—";
 
             let lineText = "—";
 
@@ -679,6 +1159,120 @@ document.getElementById("status-filter")
     });
 
 render();
+
+let selectedBacktestLeague = "all";
+
+function historicalGames() {
+    return (database.historical || [])
+        .filter(g => selectedBacktestLeague === "all" ||
+            g.league.toLowerCase() === selectedBacktestLeague)
+        .sort((a, b) => new Date(b.game_date || 0) - new Date(a.game_date || 0));
+}
+
+function renderHistorical() {
+    const games = historicalGames();
+    const marketStats = [
+        ["Moneyline", "moneyline_result"],
+        ["Spread / Puck Line", "spread_result"],
+        ["Over / Under", "total_result"]
+    ];
+
+    const stats = [["Games Evaluated", String(games.length), "Historical matchups"]];
+    for (const [label, field] of marketStats) {
+        const record = winRate(games.map(g => g[field]));
+        const pushes = games.filter(g => g[field] === "PUSH").length;
+        stats.push([`${label} Win Rate`, record.percent,
+            `${record.wins}–${record.losses} · ${pushes} pushes`]);
+    }
+
+    document.getElementById("historical-stats").innerHTML =
+        stats.map(([label, value, detail]) => `<div class="card">
+            <div class="stat-label">${escapeHtml(label)}</div>
+            <div class="stat-value">${escapeHtml(value)}</div>
+            <div class="stat-detail">${escapeHtml(detail)}</div>
+        </div>`).join("");
+
+    document.getElementById("historical-confidence").innerHTML =
+        [0.60, 0.65, 0.70].map(threshold => {
+            const group = games.filter(g => g.confidence != null &&
+                Number(g.confidence) >= threshold &&
+                ["WIN", "LOSS"].includes(g.moneyline_result));
+            const record = winRate(group.map(g => g.moneyline_result));
+            return `<div class="card">
+                <div class="metric-title">${Math.round(threshold * 100)}%+ ML Confidence</div>
+                <div class="stat-value">${record.percent}</div>
+                <div class="metric-line">Record: <strong>${record.wins}–${record.losses}</strong></div>
+                <div class="metric-line">Games: <strong>${group.length}</strong></div>
+            </div>`;
+        }).join("");
+
+    const number = (value, decimals = 1) => value == null || !Number.isFinite(Number(value))
+        ? "—" : Number(value).toFixed(decimals);
+    const signed = value => value == null || !Number.isFinite(Number(value))
+        ? "" : `${Number(value) > 0 ? "+" : ""}${number(value)}`;
+    const validPick = value => value && value !== "nan" ? escapeHtml(value) : "Unavailable";
+
+    const marketCard = (title, pick, detail, outcome) => `<div class="historical-market">
+        <div class="historical-market-name">${escapeHtml(title)}</div>
+        <div class="historical-market-pick">${pick}</div>
+        <div class="historical-market-detail">${detail}</div>
+        <div class="historical-market-outcome">${badge(outcome)}</div>
+    </div>`;
+
+    document.getElementById("historical-count").textContent = `${games.length} games`;
+    document.getElementById("historical-history").innerHTML = games.length
+        ? games.map(g => {
+            const mlOdds = g.moneyline_pick === g.home_team
+                ? g.home_moneyline : g.away_moneyline;
+            const mlDetail = `Confidence: ${g.confidence == null ? "—" :
+                number(100 * g.confidence) + "%"} · Odds: ${signed(mlOdds) || "—"}`;
+            const homeSide = g.spread_pick === g.home_team;
+            const handicap = g.home_handicap == null ? "—" :
+                signed(homeSide ? g.home_handicap : -g.home_handicap);
+            const spreadDetail = `Market: ${handicap} · Model home margin: ${signed(g.model_home_margin) || "—"}`;
+            const totalDetail = `Model: ${number(g.model_total)} · Market: ${number(g.total_line)}`;
+            const score = g.away_score == null || g.home_score == null
+                ? "Final score unavailable"
+                : `${number(g.away_score, 0)}–${number(g.home_score, 0)}`;
+            return `<article class="historical-game-card">
+                <div class="historical-game-top">
+                    <div><strong>${escapeHtml(g.away_team)} @ ${escapeHtml(g.home_team)}</strong>
+                    <div class="secondary">${escapeHtml(formatDate(g.game_date))} · ${escapeHtml(g.league)}</div></div>
+                    <div class="historical-game-score">${escapeHtml(score)}</div>
+                </div>
+                <div class="historical-market-grid">
+                    ${marketCard("Moneyline", validPick(g.moneyline_pick), mlDetail, g.moneyline_result)}
+                    ${marketCard(g.league === "NFL" ? "Spread" : "Puck Line",
+                        `${validPick(g.spread_pick)} ${handicap}`, spreadDetail, g.spread_result)}
+                    ${marketCard("Over / Under", validPick(g.total_pick), totalDetail, g.total_result)}
+                </div>
+            </article>`;
+        }).join("")
+        : `<div class="empty">No historical results for this league.</div>`;
+}
+
+document.querySelectorAll("[data-mode]").forEach(button => {
+    button.addEventListener("click", () => {
+        const historical = button.dataset.mode === "historical";
+        document.getElementById("historical-view").hidden = !historical;
+        document.getElementById("live-view").hidden = historical;
+        document.querySelectorAll("[data-mode]").forEach(b =>
+            b.classList.toggle("active", b === button));
+        if (historical) renderHistorical();
+    });
+});
+
+document.querySelectorAll("[data-backtest-league]").forEach(button => {
+    button.addEventListener("click", () => {
+        selectedBacktestLeague = button.dataset.backtestLeague;
+        document.querySelectorAll("[data-backtest-league]").forEach(b =>
+            b.classList.toggle("active", b === button));
+        renderHistorical();
+    });
+});
+
+renderHistorical();
+
 </script>
 
 </body>
