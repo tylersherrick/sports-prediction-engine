@@ -760,6 +760,34 @@ footer {
     line-height: 1.8;
 }
 
+
+/* Shared navigation */
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+header nav a {
+    color: #304b78;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+header nav a.active {
+    color: #19212e;
+}
+
+@media (max-width: 700px) {
+    header nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+
 @media (max-width: 950px) {
     .filters {
         grid-template-columns: repeat(2, 1fr);
@@ -857,14 +885,21 @@ footer {
 </head>
 
 <body>
+
 <header>
     <div class="header-inner">
         <div class="brand">
             SPORTS <span>/ PREDICTION ENGINE</span>
         </div>
-        <a href="/picks" class="back">← Picks</a>
+
+        <nav>
+            <a href="/picks">Picks</a>
+            <a href="/nfl/trends" class="active">NFL Trends</a>
+            <a href="/nhl/trends">NHL Trends</a>
+        </nav>
     </div>
 </header>
+
 
 <main>
     <div class="eyebrow">NFL / Research Lab</div>
