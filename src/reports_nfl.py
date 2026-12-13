@@ -203,7 +203,8 @@ a:focus-visible,button:focus-visible {{outline:2px solid var(--accent);outline-o
                 <nav class="nav" aria-label="Main navigation">
                     <a href="/picks">Picks</a>
                     <a href="/nfl/trends">NFL Trends</a>
-                </nav>
+                    <a href="/performance">Performance</a>
+</nav>
             </div>
         </header>
         <main class="container">

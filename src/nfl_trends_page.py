@@ -896,7 +896,8 @@ header nav a.active {
             <a href="/picks">Picks</a>
             <a href="/nfl/trends" class="active">NFL Trends</a>
             <a href="/nhl/trends">NHL Trends</a>
-        </nav>
+            <a href="/performance">Performance</a>
+</nav>
     </div>
 </header>
 

@@ -377,7 +377,8 @@ def build_picks_page(selected_date=None):
                 <a href="/picks" class="active" aria-current="page">Picks</a>
                 <a href="/nfl/trends">NFL Trends</a>
                 <a href="/nhl/trends">NHL Trends</a>
-            </nav>
+                <a href="/performance">Performance</a>
+</nav>
         </div>
     </header>
 

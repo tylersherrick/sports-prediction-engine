@@ -496,7 +496,8 @@ td:first-child {{text-align:left;white-space:normal}}
                 <nav class="nav" aria-label="Main navigation">
                     <a href="/picks">Picks</a>
                     <a href="/nfl/trends">NFL Trends</a>
-                </nav>
+                    <a href="/performance">Performance</a>
+</nav>
             </div>
         </header>
         <main class="container">

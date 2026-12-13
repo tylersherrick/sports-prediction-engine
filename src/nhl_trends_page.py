@@ -600,7 +600,8 @@ PAGE = r'''<!DOCTYPE html>
                 <a href="/picks">Picks</a>
                 <a href="/nfl/trends">NFL Trends</a>
                 <a class="active" href="/nhl/trends">NHL Trends</a>
-            </nav>
+                <a href="/performance">Performance</a>
+</nav>
         </div>
     </header>
 
