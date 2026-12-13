@@ -44,8 +44,54 @@ jobs:
         run: python -m src.collectors.nfl
 
       # Convert raw JSON into our dashboard CSV
-      - name: Process NFL game results
-        run: python -m src.processors.nfl
+      
+      - name: Process NFL game results and preserve history
+        run: |
+          # Save the existing historical dataset
+          cp data/processed/nfl_games.csv /tmp/nfl_previous.csv
+
+          # Process newly collected games
+          python -m src.processors.nfl
+
+          # Merge historical and updated results
+          python - <<'PY'
+          import pandas as pd
+
+          path = "data/processed/nfl_games.csv"
+
+          previous = pd.read_csv(
+              "/tmp/nfl_previous.csv",
+              dtype={"game_id": str}
+          )
+
+          updated = pd.read_csv(
+              path,
+              dtype={"game_id": str}
+          )
+
+          combined = pd.concat(
+              [previous, updated],
+              ignore_index=True
+          )
+
+          combined = combined.drop_duplicates(
+              subset=["game_id"],
+              keep="last"
+          )
+
+          combined = combined.sort_values("date")
+
+          assert set(previous["game_id"]).issubset(
+              set(combined["game_id"])
+          ), "Historical games were lost!"
+
+          combined.to_csv(path, index=False)
+
+          print("NFL DATA UPDATED")
+          print(combined.groupby("season").size())
+          print(f"Total games: {len(combined)}")
+          PY
+
 
       # Download sportsbook lines from NFLverse
       - name: Collect NFL sportsbook odds
