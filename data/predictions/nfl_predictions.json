@@ -1,0 +1,600 @@
+[
+  {
+    "league": "NFL",
+    "game_id": "401873119",
+    "recorded_at": "2026-12-13T04:17:54.219141+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Cincinnati Bengals",
+    "away_team": "Kansas City Chiefs",
+    "prediction": {
+      "game_id": "401873119",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Kansas City Chiefs",
+      "home_team": "Cincinnati Bengals",
+      "away_abbreviation": "KC",
+      "home_abbreviation": "CIN",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Kansas City Chiefs",
+        "probability": 0.513,
+        "fair_odds": -105,
+        "market_odds": -144,
+        "market_breakeven_probability": 0.59,
+        "value_pick": "Cincinnati Bengals",
+        "value_model_probability": 0.487,
+        "value_fair_odds": 105,
+        "value_market_odds": 122,
+        "value_breakeven_probability": 0.45,
+        "value_edge": 0.036,
+        "expected_value": 0.08
+      },
+      "spread": {
+        "model_team": "Kansas City Chiefs",
+        "model_line": -2.3,
+        "market_team": "Kansas City Chiefs",
+        "market_line": -2.5,
+        "edge_team": "Cincinnati Bengals",
+        "edge": 0.2
+      },
+      "total": {
+        "model_total": 46.3,
+        "market_total": 48.5,
+        "lean": "under",
+        "edge": 2.2
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873110",
+    "recorded_at": "2026-12-13T04:17:54.435519+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Cleveland Browns",
+    "away_team": "Atlanta Falcons",
+    "prediction": {
+      "game_id": "401873110",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Atlanta Falcons",
+      "home_team": "Cleveland Browns",
+      "away_abbreviation": "ATL",
+      "home_abbreviation": "CLE",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Atlanta Falcons",
+        "probability": 0.529,
+        "fair_odds": -112,
+        "market_odds": 144,
+        "market_breakeven_probability": 0.41,
+        "value_pick": "Atlanta Falcons",
+        "value_model_probability": 0.529,
+        "value_fair_odds": -112,
+        "value_market_odds": 144,
+        "value_breakeven_probability": 0.41,
+        "value_edge": 0.119,
+        "expected_value": 0.291
+      },
+      "spread": {
+        "model_team": "Atlanta Falcons",
+        "model_line": -0.1,
+        "market_team": "Cleveland Browns",
+        "market_line": -3.0,
+        "edge_team": "Atlanta Falcons",
+        "edge": 3.1
+      },
+      "total": {
+        "model_total": 40.0,
+        "market_total": 36.5,
+        "lean": "over",
+        "edge": 3.5
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873117",
+    "recorded_at": "2026-12-13T04:17:54.684508+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Detroit Lions",
+    "away_team": "Tennessee Titans",
+    "prediction": {
+      "game_id": "401873117",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Tennessee Titans",
+      "home_team": "Detroit Lions",
+      "away_abbreviation": "TEN",
+      "home_abbreviation": "DET",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Detroit Lions",
+        "probability": 0.707,
+        "fair_odds": -242,
+        "market_odds": -579,
+        "market_breakeven_probability": 0.853,
+        "value_pick": "Tennessee Titans",
+        "value_model_probability": 0.293,
+        "value_fair_odds": 242,
+        "value_market_odds": 433,
+        "value_breakeven_probability": 0.188,
+        "value_edge": 0.105,
+        "expected_value": 0.561
+      },
+      "spread": {
+        "model_team": "Detroit Lions",
+        "model_line": -12.8,
+        "market_team": "Detroit Lions",
+        "market_line": -9.5,
+        "edge_team": "Detroit Lions",
+        "edge": 3.3
+      },
+      "total": {
+        "model_total": 47.8,
+        "market_total": 53.5,
+        "lean": "under",
+        "edge": 5.7
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873111",
+    "recorded_at": "2026-12-13T04:17:54.880144+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Miami Dolphins",
+    "away_team": "Chicago Bears",
+    "prediction": {
+      "game_id": "401873111",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Chicago Bears",
+      "home_team": "Miami Dolphins",
+      "away_abbreviation": "CHI",
+      "home_abbreviation": "MIA",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Chicago Bears",
+        "probability": 0.747,
+        "fair_odds": -295,
+        "market_odds": -1780,
+        "market_breakeven_probability": 0.947,
+        "value_pick": "Miami Dolphins",
+        "value_model_probability": 0.253,
+        "value_fair_odds": 295,
+        "value_market_odds": 950,
+        "value_breakeven_probability": 0.095,
+        "value_edge": 0.158,
+        "expected_value": 1.661
+      },
+      "spread": {
+        "model_team": "Chicago Bears",
+        "model_line": -4.3,
+        "market_team": "Chicago Bears",
+        "market_line": -16.5,
+        "edge_team": "Miami Dolphins",
+        "edge": 12.2
+      },
+      "total": {
+        "model_total": 41.7,
+        "market_total": 39.5,
+        "lean": "over",
+        "edge": 2.2
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873112",
+    "recorded_at": "2026-12-13T04:17:55.087242+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "New York Jets",
+    "away_team": "Denver Broncos",
+    "prediction": {
+      "game_id": "401873112",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Denver Broncos",
+      "home_team": "New York Jets",
+      "away_abbreviation": "DEN",
+      "home_abbreviation": "NYJ",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "New York Jets",
+        "probability": 0.568,
+        "fair_odds": -132,
+        "market_odds": 132,
+        "market_breakeven_probability": 0.431,
+        "value_pick": "New York Jets",
+        "value_model_probability": 0.568,
+        "value_fair_odds": -132,
+        "value_market_odds": 132,
+        "value_breakeven_probability": 0.431,
+        "value_edge": 0.137,
+        "expected_value": 0.318
+      },
+      "spread": {
+        "model_team": "New York Jets",
+        "model_line": -2.1,
+        "market_team": "Denver Broncos",
+        "market_line": -3.0,
+        "edge_team": "New York Jets",
+        "edge": 5.1
+      },
+      "total": {
+        "model_total": 39.1,
+        "market_total": 42.5,
+        "lean": "under",
+        "edge": 3.4
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873114",
+    "recorded_at": "2026-12-13T04:17:55.327679+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Indianapolis Colts",
+    "prediction": {
+      "game_id": "401873114",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Indianapolis Colts",
+      "home_team": "Philadelphia Eagles",
+      "away_abbreviation": "IND",
+      "home_abbreviation": "PHI",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Philadelphia Eagles",
+        "probability": 0.554,
+        "fair_odds": -124,
+        "market_odds": -150,
+        "market_breakeven_probability": 0.6,
+        "value_pick": "Indianapolis Colts",
+        "value_model_probability": 0.446,
+        "value_fair_odds": 124,
+        "value_market_odds": 127,
+        "value_breakeven_probability": 0.441,
+        "value_edge": 0.006,
+        "expected_value": 0.013
+      },
+      "spread": {
+        "model_team": "Philadelphia Eagles",
+        "model_line": -1.4,
+        "market_team": "Philadelphia Eagles",
+        "market_line": -3.0,
+        "edge_team": "Indianapolis Colts",
+        "edge": 1.6
+      },
+      "total": {
+        "model_total": 41.6,
+        "market_total": 42.5,
+        "lean": "under",
+        "edge": 0.9
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873113",
+    "recorded_at": "2026-12-13T04:17:55.549912+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Washington Commanders",
+    "away_team": "Houston Texans",
+    "prediction": {
+      "game_id": "401873113",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Houston Texans",
+      "home_team": "Washington Commanders",
+      "away_abbreviation": "HOU",
+      "home_abbreviation": "WSH",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Houston Texans",
+        "probability": 0.544,
+        "fair_odds": -119,
+        "market_odds": -155,
+        "market_breakeven_probability": 0.608,
+        "value_pick": "Washington Commanders",
+        "value_model_probability": 0.456,
+        "value_fair_odds": 119,
+        "value_market_odds": 131,
+        "value_breakeven_probability": 0.433,
+        "value_edge": 0.023,
+        "expected_value": 0.053
+      },
+      "spread": {
+        "model_team": "Houston Texans",
+        "model_line": -0.4,
+        "market_team": "Houston Texans",
+        "market_line": -3.0,
+        "edge_team": "Washington Commanders",
+        "edge": 2.6
+      },
+      "total": {
+        "model_total": 43.9,
+        "market_total": 45.5,
+        "lean": "under",
+        "edge": 1.6
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873115",
+    "recorded_at": "2026-12-13T04:17:55.757453+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Carolina Panthers",
+    "away_team": "New Orleans Saints",
+    "prediction": {
+      "game_id": "401873115",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "New Orleans Saints",
+      "home_team": "Carolina Panthers",
+      "away_abbreviation": "NO",
+      "home_abbreviation": "CAR",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Carolina Panthers",
+        "probability": 0.655,
+        "fair_odds": -190,
+        "market_odds": -257,
+        "market_breakeven_probability": 0.72,
+        "value_pick": "New Orleans Saints",
+        "value_model_probability": 0.345,
+        "value_fair_odds": 190,
+        "value_market_odds": 212,
+        "value_breakeven_probability": 0.321,
+        "value_edge": 0.025,
+        "expected_value": 0.077
+      },
+      "spread": {
+        "model_team": "Carolina Panthers",
+        "model_line": -6.4,
+        "market_team": "Carolina Panthers",
+        "market_line": -5.5,
+        "edge_team": "Carolina Panthers",
+        "edge": 0.9
+      },
+      "total": {
+        "model_total": 46.1,
+        "market_total": 45.5,
+        "lean": "over",
+        "edge": 0.6
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873116",
+    "recorded_at": "2026-12-13T04:17:55.976409+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Baltimore Ravens",
+    "away_team": "Tampa Bay Buccaneers",
+    "prediction": {
+      "game_id": "401873116",
+      "game_date": "2026-12-13T18:00:00+00:00",
+      "away_team": "Tampa Bay Buccaneers",
+      "home_team": "Baltimore Ravens",
+      "away_abbreviation": "TB",
+      "home_abbreviation": "BAL",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Baltimore Ravens",
+        "probability": 0.784,
+        "fair_odds": -364,
+        "market_odds": -132,
+        "market_breakeven_probability": 0.569,
+        "value_pick": "Baltimore Ravens",
+        "value_model_probability": 0.784,
+        "value_fair_odds": -364,
+        "value_market_odds": -132,
+        "value_breakeven_probability": 0.569,
+        "value_edge": 0.215,
+        "expected_value": 0.379
+      },
+      "spread": {
+        "model_team": "Baltimore Ravens",
+        "model_line": -12.5,
+        "market_team": "Baltimore Ravens",
+        "market_line": -2.5,
+        "edge_team": "Baltimore Ravens",
+        "edge": 10.0
+      },
+      "total": {
+        "model_total": 46.2,
+        "market_total": 43.5,
+        "lean": "over",
+        "edge": 2.7
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873118",
+    "recorded_at": "2026-12-13T04:17:56.192504+00:00",
+    "game_date": "2026-12-13T21:05:00+00:00",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Los Angeles Chargers",
+    "prediction": {
+      "game_id": "401873118",
+      "game_date": "2026-12-13T21:05:00+00:00",
+      "away_team": "Los Angeles Chargers",
+      "home_team": "Las Vegas Raiders",
+      "away_abbreviation": "LAC",
+      "home_abbreviation": "LV",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Las Vegas Raiders",
+        "probability": 0.773,
+        "fair_odds": -340,
+        "market_odds": -177,
+        "market_breakeven_probability": 0.639,
+        "value_pick": "Las Vegas Raiders",
+        "value_model_probability": 0.773,
+        "value_fair_odds": -340,
+        "value_market_odds": -177,
+        "value_breakeven_probability": 0.639,
+        "value_edge": 0.134,
+        "expected_value": 0.209
+      },
+      "spread": {
+        "model_team": "Las Vegas Raiders",
+        "model_line": -9.1,
+        "market_team": "Las Vegas Raiders",
+        "market_line": -3.0,
+        "edge_team": "Las Vegas Raiders",
+        "edge": 6.1
+      },
+      "total": {
+        "model_total": 45.8,
+        "market_total": 43.5,
+        "lean": "over",
+        "edge": 2.3
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873120",
+    "recorded_at": "2026-12-13T04:17:56.423984+00:00",
+    "game_date": "2026-12-13T21:25:00+00:00",
+    "home_team": "San Francisco 49ers",
+    "away_team": "Los Angeles Rams",
+    "prediction": {
+      "game_id": "401873120",
+      "game_date": "2026-12-13T21:25:00+00:00",
+      "away_team": "Los Angeles Rams",
+      "home_team": "San Francisco 49ers",
+      "away_abbreviation": "LAR",
+      "home_abbreviation": "SF",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "San Francisco 49ers",
+        "probability": 0.712,
+        "fair_odds": -247,
+        "market_odds": -250,
+        "market_breakeven_probability": 0.714,
+        "value_pick": null,
+        "value_model_probability": null,
+        "value_fair_odds": null,
+        "value_market_odds": null,
+        "value_breakeven_probability": null,
+        "value_edge": null,
+        "expected_value": null
+      },
+      "spread": {
+        "model_team": "San Francisco 49ers",
+        "model_line": -8.6,
+        "market_team": "San Francisco 49ers",
+        "market_line": -5.5,
+        "edge_team": "San Francisco 49ers",
+        "edge": 3.1
+      },
+      "total": {
+        "model_total": 49.0,
+        "market_total": 46.5,
+        "lean": "over",
+        "edge": 2.5
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873121",
+    "recorded_at": "2026-12-13T04:17:56.674383+00:00",
+    "game_date": "2026-12-13T21:25:00+00:00",
+    "home_team": "Seattle Seahawks",
+    "away_team": "New York Giants",
+    "prediction": {
+      "game_id": "401873121",
+      "game_date": "2026-12-13T21:25:00+00:00",
+      "away_team": "New York Giants",
+      "home_team": "Seattle Seahawks",
+      "away_abbreviation": "NYG",
+      "home_abbreviation": "SEA",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Seattle Seahawks",
+        "probability": 0.672,
+        "fair_odds": -205,
+        "market_odds": -466,
+        "market_breakeven_probability": 0.823,
+        "value_pick": "New York Giants",
+        "value_model_probability": 0.328,
+        "value_fair_odds": 205,
+        "value_market_odds": 361,
+        "value_breakeven_probability": 0.217,
+        "value_edge": 0.111,
+        "expected_value": 0.513
+      },
+      "spread": {
+        "model_team": "Seattle Seahawks",
+        "model_line": -5.6,
+        "market_team": "Seattle Seahawks",
+        "market_line": -9.5,
+        "edge_team": "New York Giants",
+        "edge": 3.9
+      },
+      "total": {
+        "model_total": 47.5,
+        "market_total": 39.5,
+        "lean": "over",
+        "edge": 8.0
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873122",
+    "recorded_at": "2026-12-13T04:17:56.891583+00:00",
+    "game_date": "2026-12-14T01:20:00+00:00",
+    "home_team": "Green Bay Packers",
+    "away_team": "Buffalo Bills",
+    "prediction": {
+      "game_id": "401873122",
+      "game_date": "2026-12-14T01:20:00+00:00",
+      "away_team": "Buffalo Bills",
+      "home_team": "Green Bay Packers",
+      "away_abbreviation": "BUF",
+      "home_abbreviation": "GB",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Buffalo Bills",
+        "probability": 0.559,
+        "fair_odds": -127,
+        "market_odds": -145,
+        "market_breakeven_probability": 0.592,
+        "value_pick": null,
+        "value_model_probability": null,
+        "value_fair_odds": null,
+        "value_market_odds": null,
+        "value_breakeven_probability": null,
+        "value_edge": null,
+        "expected_value": null
+      },
+      "spread": {
+        "model_team": "Buffalo Bills",
+        "model_line": -1.0,
+        "market_team": "Buffalo Bills",
+        "market_line": -2.5,
+        "edge_team": "Green Bay Packers",
+        "edge": 1.5
+      },
+      "total": {
+        "model_total": 45.8,
+        "market_total": 50.5,
+        "lean": "under",
+        "edge": 4.7
+      }
+    }
+  }
+]

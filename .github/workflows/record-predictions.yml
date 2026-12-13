@@ -1,0 +1,79 @@
+
+name: Record NFL and NHL Predictions
+
+on:
+  schedule:
+    # Every day at 9 AM and 4 PM Central
+    - cron: "0 9,16 * * *"
+      timezone: "America/Chicago"
+
+  # Allow manual testing
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: record-predictions
+  cancel-in-progress: false
+
+jobs:
+  record-predictions:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Download repository
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      # Set up Python 3.13
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # Install prediction engine dependencies
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # Generate and save upcoming predictions
+      - name: Record upcoming predictions
+        run: python -m src.services.record_predictions
+
+      # Verify prediction history
+      - name: Verify saved predictions
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          for league in ["nfl", "nhl"]:
+              path = Path(f"data/predictions/{league}_predictions.json")
+
+              if not path.exists():
+                  print(f"No {league.upper()} predictions saved yet.")
+                  continue
+
+              with path.open() as file:
+                  records = json.load(file)
+
+              print(f"{league.upper()}: {len(records)} saved predictions")
+          PY
+
+      # Commit predictions to GitHub
+      - name: Commit and push prediction history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -f data/predictions/nfl_predictions.json
+          git add -f data/predictions/nhl_predictions.json
+
+          if git diff --cached --quiet; then
+            echo "No new predictions to commit."
+          else
+            git commit -m "data: automatically record NFL and NHL predictions"
+            git push
+          fi
