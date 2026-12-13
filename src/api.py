@@ -12,6 +12,7 @@ from src.nhl_prediction import get_nhl_prediction
 from src.picks import build_picks_page
 from src.reports import build_nfl_report, build_nhl_report
 from src.nhl_trends_page import build_nhl_trends_page
+from src.performance_page import build_performance_page
 
 
 app = FastAPI(title="Sports Prediction Engine")
@@ -43,6 +44,16 @@ def picks(
 ):
     try:
         return build_picks_page(selected_date)
+    except Exception as error:
+        raise HTTPException(
+            status_code=500,
+            detail=str(error),
+        )
+
+@app.get("/performance", response_class=HTMLResponse)
+def performance():
+    try:
+        return build_performance_page()
     except Exception as error:
         raise HTTPException(
             status_code=500,
