@@ -514,3 +514,6 @@ season,date,game_id,away_team,home_team,away_code,home_code,away_score,home_scor
 2026,2026-12-12,401892916,Florida Panthers,Detroit Red Wings,FLA,DET,5,4,1,0
 2026,2026-12-12,401892917,Utah Mammoth,Chicago Blackhawks,UTA,CHI,7,1,0,0
 2026,2026-12-12,401892918,St. Louis Blues,Dallas Stars,STL,DAL,4,8,0,0
+2026,2026-12-12,401892919,Washington Capitals,Colorado Avalanche,WSH,COL,2,0,0,0
+2026,2026-12-12,401892920,Vancouver Canucks,Los Angeles Kings,VAN,LA,3,2,0,0
+2026,2026-12-12,401892921,Nashville Predators,Seattle Kraken,NSH,SEA,3,2,1,0
