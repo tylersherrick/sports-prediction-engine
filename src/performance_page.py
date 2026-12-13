@@ -986,11 +986,18 @@ function renderHistory(games) {
                             : "—";
 
                         const lineText = game.league === "NFL"
-                            ? (spread.edge_team
-                                ? spread.edge_team + " (edge)"
-                                : spread.model_team
-                                    ? spread.model_team + " " + (spread.model_line ?? "")
-                                    : "—")
+                            ? (() => {
+                                const team = spread.edge_team || spread.model_team;
+                                if (!team || spread.model_line == null) return "—";
+
+                                const modelLine = Number(spread.model_line);
+                                const line = team === spread.model_team
+                                    ? modelLine
+                                    : -modelLine;
+
+                                return team + " " +
+                                    (line > 0 ? "+" : "") + line.toFixed(1);
+                            })()
                             : puck.team
                                 ? puck.team + " " + formatNumber(puck.line, 2)
                                 : "—";
