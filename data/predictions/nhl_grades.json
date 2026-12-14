@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "league": "NHL",
+    "game_id": "401892922",
+    "recorded_at": "2026-12-13T04:17:58.394954+00:00",
+    "game_date": "2026-12-13T18:00:00+00:00",
+    "home_team": "Carolina Hurricanes",
+    "away_team": "Boston Bruins",
+    "home_score": 4,
+    "away_score": 1,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Carolina Hurricanes",
+        "result": "WIN",
+        "probability": 0.624,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.77,
+        "actual_home_margin": 3,
+        "absolute_error": 2.23
+      },
+      "total_model": {
+        "predicted_total": 6.04,
+        "actual_total": 5,
+        "absolute_error": 1.04
+      }
+    }
+  }
+]
