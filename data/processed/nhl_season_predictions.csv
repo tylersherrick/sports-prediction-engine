@@ -525,3 +525,4 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892919,2027,Washington Capitals,Colorado Avalanche,2,0,0.3982,0.6018,Colorado Avalanche,0.6018,Washington Capitals,False
 401892920,2027,Vancouver Canucks,Los Angeles Kings,3,2,0.3371,0.6629,Los Angeles Kings,0.6629,Vancouver Canucks,False
 401892921,2027,Nashville Predators,Seattle Kraken,3,2,0.5844,0.4156,Nashville Predators,0.5844,Nashville Predators,True
+401892922,2027,Boston Bruins,Carolina Hurricanes,1,4,0.3269,0.6731,Carolina Hurricanes,0.6731,Carolina Hurricanes,True
