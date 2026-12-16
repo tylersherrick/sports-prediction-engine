@@ -535,3 +535,5 @@ season,date,game_id,away_team,home_team,away_code,home_code,away_score,home_scor
 2026,2026-12-15,401892937,Winnipeg Jets,St. Louis Blues,WPG,STL,2,1,1,0
 2026,2026-12-15,401892938,Seattle Kraken,Nashville Predators,SEA,NSH,8,2,0,0
 2026,2026-12-15,401892939,Toronto Maple Leafs,Minnesota Wild,TOR,MIN,2,3,1,0
+2026,2026-12-15,401892940,New York Islanders,Utah Mammoth,NYI,UTA,3,2,1,0
+2026,2026-12-15,401892941,Washington Capitals,Dallas Stars,WSH,DAL,3,1,0,0

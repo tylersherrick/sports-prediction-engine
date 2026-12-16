@@ -543,3 +543,5 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892937,2027,Winnipeg Jets,St. Louis Blues,2,1,0.4798,0.5202,St. Louis Blues,0.5202,Winnipeg Jets,False
 401892938,2027,Seattle Kraken,Nashville Predators,8,2,0.3172,0.6828,Nashville Predators,0.6828,Seattle Kraken,False
 401892939,2027,Toronto Maple Leafs,Minnesota Wild,2,3,0.3457,0.6543,Minnesota Wild,0.6543,Minnesota Wild,True
+401892940,2027,New York Islanders,Utah Mammoth,3,2,0.4074,0.5926,Utah Mammoth,0.5926,New York Islanders,False
+401892941,2027,Washington Capitals,Dallas Stars,3,1,0.4761,0.5239,Dallas Stars,0.5239,Washington Capitals,False
