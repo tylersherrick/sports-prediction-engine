@@ -7,12 +7,12 @@ from fastapi.responses import HTMLResponse
 
 from src.collectors.nhl_odds import evaluate_game_lines
 from src.nfl_prediction import get_nfl_prediction
-from src.nfl_trends_page import build_nfl_trends_page
+from src.web.nfl_trends_page import build_nfl_trends_page
 from src.nhl_prediction import get_nhl_prediction
-from src.picks import build_picks_page
-from src.reports import build_nfl_report, build_nhl_report
-from src.nhl_trends_page import build_nhl_trends_page
-from src.performance_page import build_performance_page
+from src.web.picks import build_picks_page
+from src.web.reports import build_nfl_report, build_nhl_report
+from src.web.nhl_trends_page import build_nhl_trends_page
+from src.web.performance_page import build_performance_page
 
 
 app = FastAPI(title="Sports Prediction Engine")
