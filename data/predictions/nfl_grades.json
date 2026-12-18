@@ -440,5 +440,39 @@
         "edge": 4.7
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873124",
+    "recorded_at": "2026-12-17T19:26:33.764419+00:00",
+    "game_date": "2026-12-18T01:15:00+00:00",
+    "home_team": "Los Angeles Chargers",
+    "away_team": "San Francisco 49ers",
+    "home_score": 21,
+    "away_score": 31,
+    "actual_total": 52,
+    "grades": {
+      "moneyline": {
+        "pick": "San Francisco 49ers",
+        "result": "WIN",
+        "probability": 0.741,
+        "market_odds": -562
+      },
+      "spread": {
+        "pick": "Los Angeles Chargers",
+        "line": 10.0,
+        "result": "PUSH",
+        "model_team": "San Francisco 49ers",
+        "model_line": -5.4,
+        "edge": 4.6
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 50.5,
+        "model_total": 44.3,
+        "result": "LOSS",
+        "edge": 6.2
+      }
+    }
   }
 ]

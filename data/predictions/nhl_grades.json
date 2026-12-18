@@ -230,5 +230,237 @@
         "absolute_error": 1.05
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892946",
+    "recorded_at": "2026-12-17T19:26:34.790229+00:00",
+    "game_date": "2026-12-18T00:00:00+00:00",
+    "home_team": "Boston Bruins",
+    "away_team": "St. Louis Blues",
+    "home_score": 3,
+    "away_score": 5,
+    "actual_total": 8,
+    "grades": {
+      "moneyline": {
+        "pick": "Boston Bruins",
+        "result": "LOSS",
+        "probability": 0.554,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.38,
+        "actual_home_margin": -2,
+        "absolute_error": 2.38
+      },
+      "total_model": {
+        "predicted_total": 5.84,
+        "actual_total": 8,
+        "absolute_error": 2.16
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892947",
+    "recorded_at": "2026-12-17T19:26:35.650436+00:00",
+    "game_date": "2026-12-18T00:00:00+00:00",
+    "home_team": "Tampa Bay Lightning",
+    "away_team": "Calgary Flames",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Tampa Bay Lightning",
+        "result": "WIN",
+        "probability": 0.648,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.94,
+        "actual_home_margin": 1,
+        "absolute_error": 0.06
+      },
+      "total_model": {
+        "predicted_total": 5.96,
+        "actual_total": 7,
+        "absolute_error": 1.04
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892949",
+    "recorded_at": "2026-12-17T19:26:36.536382+00:00",
+    "game_date": "2026-12-18T00:00:00+00:00",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Los Angeles Kings",
+    "home_score": 2,
+    "away_score": 3,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Pittsburgh Penguins",
+        "result": "LOSS",
+        "probability": 0.551,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.35,
+        "actual_home_margin": -1,
+        "absolute_error": 1.35
+      },
+      "total_model": {
+        "predicted_total": 6.02,
+        "actual_total": 5,
+        "absolute_error": 1.02
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892950",
+    "recorded_at": "2026-12-17T19:26:37.421323+00:00",
+    "game_date": "2026-12-18T00:00:00+00:00",
+    "home_team": "Washington Capitals",
+    "away_team": "Detroit Red Wings",
+    "home_score": 1,
+    "away_score": 4,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Washington Capitals",
+        "result": "LOSS",
+        "probability": 0.546,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.17,
+        "actual_home_margin": -3,
+        "absolute_error": 3.17
+      },
+      "total_model": {
+        "predicted_total": 5.92,
+        "actual_total": 5,
+        "absolute_error": 0.92
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892951",
+    "recorded_at": "2026-12-17T19:26:38.272539+00:00",
+    "game_date": "2026-12-18T00:00:00+00:00",
+    "home_team": "Columbus Blue Jackets",
+    "away_team": "Seattle Kraken",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Columbus Blue Jackets",
+        "result": "WIN",
+        "probability": 0.57,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.37,
+        "actual_home_margin": 1,
+        "absolute_error": 0.63
+      },
+      "total_model": {
+        "predicted_total": 6.24,
+        "actual_total": 7,
+        "absolute_error": 0.76
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892948",
+    "recorded_at": "2026-12-17T19:26:39.145660+00:00",
+    "game_date": "2026-12-18T00:30:00+00:00",
+    "home_team": "New Jersey Devils",
+    "away_team": "Toronto Maple Leafs",
+    "home_score": 2,
+    "away_score": 1,
+    "actual_total": 3,
+    "grades": {
+      "moneyline": {
+        "pick": "New Jersey Devils",
+        "result": "WIN",
+        "probability": 0.579,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.3,
+        "actual_home_margin": 1,
+        "absolute_error": 0.7
+      },
+      "total_model": {
+        "predicted_total": 6.16,
+        "actual_total": 3,
+        "absolute_error": 3.16
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892952",
+    "recorded_at": "2026-12-17T19:26:40.060689+00:00",
+    "game_date": "2026-12-18T01:00:00+00:00",
+    "home_team": "Edmonton Oilers",
+    "away_team": "Dallas Stars",
+    "home_score": 5,
+    "away_score": 1,
+    "actual_total": 6,
+    "grades": {
+      "moneyline": {
+        "pick": "Edmonton Oilers",
+        "result": "WIN",
+        "probability": 0.595,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.38,
+        "actual_home_margin": 4,
+        "absolute_error": 3.62
+      },
+      "total_model": {
+        "predicted_total": 6.13,
+        "actual_total": 6,
+        "absolute_error": 0.13
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892953",
+    "recorded_at": "2026-12-17T19:26:41.010254+00:00",
+    "game_date": "2026-12-18T02:00:00+00:00",
+    "home_team": "Utah Mammoth",
+    "away_team": "Carolina Hurricanes",
+    "home_score": 1,
+    "away_score": 0,
+    "actual_total": 1,
+    "grades": {
+      "moneyline": {
+        "pick": "Utah Mammoth",
+        "result": "WIN",
+        "probability": 0.526,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.11,
+        "actual_home_margin": 1,
+        "absolute_error": 0.89
+      },
+      "total_model": {
+        "predicted_total": 6.11,
+        "actual_total": 1,
+        "absolute_error": 5.11
+      }
+    }
   }
 ]
