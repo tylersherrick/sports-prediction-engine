@@ -28085,3 +28085,55 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,after_1_scored,
 401892918,2027,2026-12-13,9,Dallas Stars,DAL,St. Louis Blues,home,2,1,1,leading,4,3,1,leading,8,4,4,leading,8,4,4,1,0
 401892919,2027,2026-12-13,23,Washington Capitals,WSH,Colorado Avalanche,away,0,0,0,tied,1,0,1,leading,2,0,2,leading,2,0,2,1,0
 401892919,2027,2026-12-13,17,Colorado Avalanche,COL,Washington Capitals,home,0,0,0,tied,0,1,-1,trailing,0,2,-2,trailing,0,2,-2,0,0
+401892920,2027,2026-12-13,22,Vancouver Canucks,VAN,Los Angeles Kings,away,1,0,1,leading,2,2,0,tied,3,2,1,leading,3,2,1,1,0
+401892920,2027,2026-12-13,8,Los Angeles Kings,LA,Vancouver Canucks,home,0,1,-1,trailing,2,2,0,tied,2,3,-1,trailing,2,3,-1,0,0
+401892921,2027,2026-12-13,27,Nashville Predators,NSH,Seattle Kraken,away,1,2,-1,trailing,1,2,-1,trailing,2,2,0,tied,3,2,1,1,1
+401892921,2027,2026-12-13,124292,Seattle Kraken,SEA,Nashville Predators,home,2,1,1,leading,2,1,1,leading,2,2,0,tied,2,3,-1,0,1
+401892922,2027,2026-12-13,1,Boston Bruins,BOS,Carolina Hurricanes,away,1,1,0,tied,1,3,-2,trailing,1,4,-3,trailing,1,4,-3,0,0
+401892922,2027,2026-12-13,7,Carolina Hurricanes,CAR,Boston Bruins,home,1,1,0,tied,3,1,2,leading,4,1,3,leading,4,1,3,1,0
+401892923,2027,2026-12-13,29,Columbus Blue Jackets,CBJ,New York Rangers,away,1,0,1,leading,1,1,0,tied,1,2,-1,trailing,1,2,-1,0,0
+401892923,2027,2026-12-13,13,New York Rangers,NYR,Columbus Blue Jackets,home,0,1,-1,trailing,1,1,0,tied,2,1,1,leading,2,1,1,1,0
+401892924,2027,2026-12-14,25,Anaheim Ducks,ANA,Toronto Maple Leafs,away,1,1,0,tied,3,1,2,leading,4,3,1,leading,4,3,1,1,0
+401892924,2027,2026-12-14,21,Toronto Maple Leafs,TOR,Anaheim Ducks,home,1,1,0,tied,1,3,-2,trailing,3,4,-1,trailing,3,4,-1,0,0
+401892925,2027,2026-12-14,20,Tampa Bay Lightning,TB,St. Louis Blues,away,1,2,-1,trailing,5,2,3,leading,7,2,5,leading,7,2,5,1,0
+401892925,2027,2026-12-14,19,St. Louis Blues,STL,Tampa Bay Lightning,home,2,1,1,leading,2,5,-3,trailing,2,7,-5,trailing,2,7,-5,0,0
+401892926,2027,2026-12-14,2,Buffalo Sabres,BUF,Ottawa Senators,away,0,2,-2,trailing,2,3,-1,trailing,3,3,0,tied,4,3,1,1,1
+401892926,2027,2026-12-14,14,Ottawa Senators,OTT,Buffalo Sabres,home,2,0,2,leading,3,2,1,leading,3,3,0,tied,3,4,-1,0,1
+401892927,2027,2026-12-15,26,Florida Panthers,FLA,Philadelphia Flyers,away,0,1,-1,trailing,1,3,-2,trailing,3,3,0,tied,3,4,-1,0,1
+401892927,2027,2026-12-15,15,Philadelphia Flyers,PHI,Florida Panthers,home,1,0,1,leading,3,1,2,leading,3,3,0,tied,4,3,1,1,1
+401892928,2027,2026-12-15,6,Edmonton Oilers,EDM,Montreal Canadiens,away,1,3,-2,trailing,1,4,-3,trailing,1,4,-3,trailing,1,4,-3,0,0
+401892928,2027,2026-12-15,10,Montreal Canadiens,MTL,Edmonton Oilers,home,3,1,2,leading,4,1,3,leading,4,1,3,leading,4,1,3,1,0
+401892929,2027,2026-12-15,129764,Utah Mammoth,UTA,Colorado Avalanche,away,1,0,1,leading,2,1,1,leading,2,2,0,tied,3,2,1,1,1
+401892929,2027,2026-12-15,17,Colorado Avalanche,COL,Utah Mammoth,home,0,1,-1,trailing,1,2,-1,trailing,2,2,0,tied,2,3,-1,0,1
+401892930,2027,2026-12-15,22,Vancouver Canucks,VAN,San Jose Sharks,away,1,2,-1,trailing,1,3,-2,trailing,2,5,-3,trailing,2,5,-3,0,0
+401892930,2027,2026-12-15,18,San Jose Sharks,SJ,Vancouver Canucks,home,2,1,1,leading,3,1,2,leading,5,2,3,leading,5,2,3,1,0
+401892931,2027,2026-12-16,26,Florida Panthers,FLA,Boston Bruins,away,2,1,1,leading,2,1,1,leading,3,3,0,tied,3,4,-1,0,1
+401892931,2027,2026-12-16,1,Boston Bruins,BOS,Florida Panthers,home,1,2,-1,trailing,1,2,-1,trailing,3,3,0,tied,4,3,1,1,1
+401892932,2027,2026-12-16,3,Calgary Flames,CGY,Buffalo Sabres,away,0,1,-1,trailing,0,2,-2,trailing,3,3,0,tied,3,4,-1,0,1
+401892932,2027,2026-12-16,2,Buffalo Sabres,BUF,Calgary Flames,home,1,0,1,leading,2,0,2,leading,3,3,0,tied,4,3,1,1,1
+401892933,2027,2026-12-16,8,Los Angeles Kings,LA,Detroit Red Wings,away,0,0,0,tied,0,3,-3,trailing,0,3,-3,trailing,0,3,-3,0,0
+401892933,2027,2026-12-16,5,Detroit Red Wings,DET,Los Angeles Kings,home,0,0,0,tied,3,0,3,leading,3,0,3,leading,3,0,3,1,0
+401892934,2027,2026-12-16,13,New York Rangers,NYR,New Jersey Devils,away,0,2,-2,trailing,0,2,-2,trailing,3,2,1,leading,3,2,1,1,0
+401892934,2027,2026-12-16,11,New Jersey Devils,NJ,New York Rangers,home,2,0,2,leading,2,0,2,leading,2,3,-1,trailing,2,3,-1,0,0
+401892935,2027,2026-12-16,20,Tampa Bay Lightning,TB,Pittsburgh Penguins,away,0,2,-2,trailing,1,4,-3,trailing,2,6,-4,trailing,2,6,-4,0,0
+401892935,2027,2026-12-16,16,Pittsburgh Penguins,PIT,Tampa Bay Lightning,home,2,0,2,leading,4,1,3,leading,6,2,4,leading,6,2,4,1,0
+401892936,2027,2026-12-16,7,Carolina Hurricanes,CAR,Columbus Blue Jackets,away,4,2,2,leading,6,2,4,leading,8,2,6,leading,8,2,6,1,0
+401892936,2027,2026-12-16,29,Columbus Blue Jackets,CBJ,Carolina Hurricanes,home,2,4,-2,trailing,2,6,-4,trailing,2,8,-6,trailing,2,8,-6,0,0
+401892937,2027,2026-12-16,28,Winnipeg Jets,WPG,St. Louis Blues,away,0,0,0,tied,1,1,0,tied,1,1,0,tied,2,1,1,1,1
+401892937,2027,2026-12-16,19,St. Louis Blues,STL,Winnipeg Jets,home,0,0,0,tied,1,1,0,tied,1,1,0,tied,1,2,-1,0,1
+401892938,2027,2026-12-16,124292,Seattle Kraken,SEA,Nashville Predators,away,2,1,1,leading,4,2,2,leading,8,2,6,leading,8,2,6,1,0
+401892938,2027,2026-12-16,27,Nashville Predators,NSH,Seattle Kraken,home,1,2,-1,trailing,2,4,-2,trailing,2,8,-6,trailing,2,8,-6,0,0
+401892939,2027,2026-12-16,21,Toronto Maple Leafs,TOR,Minnesota Wild,away,2,1,1,leading,2,1,1,leading,2,2,0,tied,2,3,-1,0,1
+401892939,2027,2026-12-16,30,Minnesota Wild,MIN,Toronto Maple Leafs,home,1,2,-1,trailing,1,2,-1,trailing,2,2,0,tied,3,2,1,1,1
+401892940,2027,2026-12-16,12,New York Islanders,NYI,Utah Mammoth,away,1,0,1,leading,1,2,-1,trailing,2,2,0,tied,3,2,1,1,1
+401892940,2027,2026-12-16,129764,Utah Mammoth,UTA,New York Islanders,home,0,1,-1,trailing,2,1,1,leading,2,2,0,tied,2,3,-1,0,1
+401892941,2027,2026-12-16,23,Washington Capitals,WSH,Dallas Stars,away,0,1,-1,trailing,2,1,1,leading,3,1,2,leading,3,1,2,1,0
+401892941,2027,2026-12-16,9,Dallas Stars,DAL,Washington Capitals,home,1,0,1,leading,1,2,-1,trailing,1,3,-2,trailing,1,3,-2,0,0
+401892942,2027,2026-12-17,13,New York Rangers,NYR,Philadelphia Flyers,away,0,2,-2,trailing,0,3,-3,trailing,2,4,-2,trailing,2,4,-2,0,0
+401892942,2027,2026-12-17,15,Philadelphia Flyers,PHI,New York Rangers,home,2,0,2,leading,3,0,3,leading,4,2,2,leading,4,2,2,1,0
+401892943,2027,2026-12-17,12,New York Islanders,NYI,Colorado Avalanche,away,1,1,0,tied,1,3,-2,trailing,3,5,-2,trailing,3,5,-2,0,0
+401892943,2027,2026-12-17,17,Colorado Avalanche,COL,New York Islanders,home,1,1,0,tied,3,1,2,leading,5,3,2,leading,5,3,2,1,0
+401892944,2027,2026-12-17,22,Vancouver Canucks,VAN,Anaheim Ducks,away,1,1,0,tied,2,2,0,tied,2,4,-2,trailing,2,4,-2,0,0
+401892944,2027,2026-12-17,25,Anaheim Ducks,ANA,Vancouver Canucks,home,1,1,0,tied,2,2,0,tied,4,2,2,leading,4,2,2,1,0
+401892945,2027,2026-12-17,18,San Jose Sharks,SJ,Vegas Golden Knights,away,1,2,-1,trailing,2,3,-1,trailing,3,3,0,tied,4,3,1,1,1
+401892945,2027,2026-12-17,37,Vegas Golden Knights,VGK,San Jose Sharks,home,2,1,1,leading,3,2,1,leading,3,3,0,tied,3,4,-1,0,1

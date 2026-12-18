@@ -45,6 +45,86 @@ jobs:
       - name: Merge NHL games into historical dataset
         run: python -m src.processors.nhl_incremental
 
+      # NHL TEAM INTELLIGENCE
+
+      - name: Update NHL period statistics
+        run: python -m src.analytics.nhl.update_team_intelligence
+
+      - name: Rebuild NHL game-state statistics
+        run: python -m src.analytics.nhl.game_states
+
+      - name: Validate NHL Team Intelligence datasets
+        run: |
+          python - <<'PY'
+          import pandas as pd
+
+          periods = pd.read_csv(
+              "data/processed/nhl_period_stats.csv"
+          )
+
+          states = pd.read_csv(
+              "data/processed/nhl_game_states.csv"
+          )
+
+          assert not periods.empty, "Period dataset is empty"
+          assert not states.empty, "Game-state dataset is empty"
+
+          period_counts = periods.groupby(
+              ["season", "game_id"]
+          ).size()
+
+          state_counts = states.groupby(
+              ["season", "game_id"]
+          ).size()
+
+          assert period_counts.eq(2).all(), (
+              "Period dataset has incomplete or duplicate games"
+          )
+
+          assert state_counts.eq(2).all(), (
+              "Game-state dataset has incomplete or duplicate games"
+          )
+
+          assert len(periods) == len(states), (
+              "Period and game-state record counts differ"
+          )
+
+          period_keys = set(
+              zip(
+                  periods["season"],
+                  periods["game_id"].astype(str),
+                  periods["home_away"],
+              )
+          )
+
+          state_keys = set(
+              zip(
+                  states["season"],
+                  states["game_id"].astype(str),
+                  states["home_away"],
+              )
+          )
+
+          assert period_keys == state_keys, (
+              "Period and game-state records do not match"
+          )
+
+          wins_per_game = states.groupby(
+              ["season", "game_id"]
+          )["final_win"].sum()
+
+          assert wins_per_game.eq(1).all(), (
+              "Every completed game must have exactly one winner"
+          )
+
+          print("Period games:", len(period_counts))
+          print("Game-state games:", len(state_counts))
+          print("Team records:", len(periods))
+          print("NHL Team Intelligence validation passed.")
+          PY
+
+      # EXISTING PREDICTION AND BACKTEST PIPELINE
+
       - name: Rebuild NHL historical features
         run: python -m src.features.nhl.nhl
 
@@ -72,6 +152,8 @@ jobs:
           print("NHL validation passed.")
           PY
 
+      # COMMIT ALL UPDATED NHL DATA
+
       - name: Commit and push updated NHL data
         run: |
           git config user.name "github-actions[bot]"
@@ -82,11 +164,13 @@ jobs:
             data/betting/nhl_trends_odds.csv \
             data/processed/nhl_games.csv \
             data/processed/nhl_season_predictions.csv \
-            data/processed/nhl_historical_markets.csv
+            data/processed/nhl_historical_markets.csv \
+            data/processed/nhl_period_stats.csv \
+            data/processed/nhl_game_states.csv
 
           if git diff --cached --quiet; then
             echo "No new NHL data to commit."
           else
-            git commit -m "data(nhl): automatically update historical performance"
+            git commit -m "data(nhl): update predictions and team intelligence"
             git push
           fi

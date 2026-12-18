@@ -1,3 +1,4 @@
+
 import json
 import os
 import time
@@ -30,21 +31,17 @@ def get_json(url, params):
             response = requests.get(
                 url,
                 params=params,
-                timeout=15
+                timeout=15,
             )
 
             response.raise_for_status()
-
             return response.json()
 
-        except requests.RequestException as error:
+        except requests.RequestException:
             if attempt == 2:
-                raise error
+                raise
 
-            print(
-                "Request failed. Retrying..."
-            )
-
+            print("Request failed. Retrying...")
             time.sleep(2)
 
 
@@ -52,271 +49,174 @@ def get_games(game_date):
     return get_json(
         SCOREBOARD_URL,
         {
-            "dates": game_date.strftime(
-                "%Y%m%d"
-            ),
-            "limit": 100
-        }
+            "dates": game_date.strftime("%Y%m%d"),
+            "limit": 100,
+        },
     )
 
 
 def get_game_details(game_id):
     return get_json(
         SUMMARY_URL,
-        {
-            "event": game_id
-        }
+        {"event": game_id},
     )
 
 
 def is_completed(game):
     return (
-        game
-        .get("status", {})
+        game.get("status", {})
         .get("type", {})
         .get("completed", False)
     )
 
 
-def get_game_date(game):
-    game_date = game.get("date")
-
-    if not game_date:
-        return None
-
-    return (
-        datetime
-        .fromisoformat(
-            game_date.replace(
-                "Z",
-                "+00:00"
-            )
-        )
-        .astimezone(timezone.utc)
-        .date()
-    )
-
-
-def get_latest_saved_date():
-    import csv
-
-    latest_date = SEASON_START
-
-    # Read previously processed games.
-    processed_file = "data/processed/nhl_games.csv"
-
-    if os.path.exists(processed_file):
-        with open(processed_file, newline="") as file:
-            for row in csv.DictReader(file):
-                if str(row.get("season")) != str(SEASON):
-                    continue
-
-                raw_date = row.get("date", "")
-
-                try:
-                    game_date = datetime.fromisoformat(
-                        raw_date.replace("Z", "+00:00")
-                    ).date()
-                except (ValueError, TypeError):
-                    continue
-
-                latest_date = max(latest_date, game_date)
-
-    # Also consider newly downloaded raw games.
-    if os.path.exists(SEASON_PATH):
-        for filename in os.listdir(SEASON_PATH):
-            if not filename.endswith(".json"):
-                continue
-
-            if filename.endswith("_details.json"):
-                continue
-
-            path = os.path.join(SEASON_PATH, filename)
-
-            try:
-                with open(path) as file:
-                    game = json.load(file)
-            except (OSError, json.JSONDecodeError):
-                continue
-
-            game_date = get_game_date(game)
-
-            if game_date is not None:
-                latest_date = max(latest_date, game_date)
-
-    return latest_date
-
-
-def save_game(game):
-    game_id = game["id"]
-
+def game_files_exist(game_id):
     game_path = os.path.join(
         SEASON_PATH,
-        f"{game_id}.json"
+        f"{game_id}.json",
     )
 
     details_path = os.path.join(
         SEASON_PATH,
-        f"{game_id}_details.json"
+        f"{game_id}_details.json",
     )
 
-    if (
+    return (
         os.path.exists(game_path)
         and os.path.exists(details_path)
-    ):
+    )
+
+
+def save_game(game):
+    game_id = str(game["id"])
+
+    if game_files_exist(game_id):
         return (
             False,
-            f"Already saved "
-            f"{game['name']}"
+            f"Already saved {game['name']}",
         )
 
-    details = get_game_details(
-        game_id
-    )
+    details = get_game_details(game_id)
 
-    boxscore = details.get(
-        "boxscore",
-        {}
-    )
+    boxscore = details.get("boxscore", {})
 
-    if not boxscore.get(
-        "players"
-    ):
+    if not boxscore.get("players"):
         raise RuntimeError(
-            f"No player boxscore "
-            f"for {game_id}"
+            f"No player boxscore for {game_id}"
         )
 
-    with open(
-        game_path,
-        "w"
-    ) as file:
-        json.dump(
-            game,
-            file,
-            indent=2
-        )
+    game_path = os.path.join(
+        SEASON_PATH,
+        f"{game_id}.json",
+    )
 
-    with open(
-        details_path,
-        "w"
-    ) as file:
-        json.dump(
-            details,
-            file,
-            indent=2
-        )
+    details_path = os.path.join(
+        SEASON_PATH,
+        f"{game_id}_details.json",
+    )
+
+    with open(game_path, "w", encoding="utf-8") as file:
+        json.dump(game, file, indent=2)
+
+    with open(details_path, "w", encoding="utf-8") as file:
+        json.dump(details, file, indent=2)
 
     return (
         True,
-        f"Saved {game['name']}"
+        f"Saved {game['name']}",
     )
 
 
-def get_dates(
-    start_date,
-    end_date
-):
+def get_dates(start_date, end_date):
     current_date = start_date
 
-    while (
-        current_date
-        <= end_date
-    ):
+    while current_date <= end_date:
         yield current_date
-
-        current_date += timedelta(
-            days=1
-        )
+        current_date += timedelta(days=1)
 
 
 def main():
     os.makedirs(
         SEASON_PATH,
-        exist_ok=True
+        exist_ok=True,
     )
 
     start_time = time.time()
 
-    start_date = (
-        get_latest_saved_date()
-        - timedelta(days=1)
-    )
+    # Scan the full current season.
+    # This recovers games missed during previous failed updates.
+    start_date = SEASON_START
+    end_date = datetime.now(timezone.utc).date()
 
-    if start_date < SEASON_START:
-        start_date = SEASON_START
+    print("NHL Current-Season Update")
+    print("=========================")
+    print(f"Season: {SEASON}")
+    print(f"Checking {start_date} through {end_date}")
 
-    end_date = date.today()
-
-    print(
-        "NHL Current-Season Update"
-    )
-
-    print(
-        "========================="
-    )
-
-    print(
-        f"Checking "
-        f"{start_date} through "
-        f"{end_date}"
-    )
+    if end_date < start_date:
+        print("Season has not started.")
+        return
 
     new_games = 0
+    already_saved = 0
+    failed_games = 0
+    scoreboard_failures = 0
 
-    for game_date in get_dates(
-        start_date,
-        end_date
-    ):
+    for game_date in get_dates(start_date, end_date):
         try:
-            data = get_games(
-                game_date
-            )
+            data = get_games(game_date)
 
         except Exception as error:
-            print(
-                f"ERROR scoreboard "
-                f"{game_date}: {error}"
-            )
+            scoreboard_failures += 1
 
+            print(
+                f"ERROR scoreboard {game_date}: {error}",
+                flush=True,
+            )
             continue
 
-        games = []
+        completed_games = []
 
-        for game in data.get(
-            "events",
-            []
-        ):
-            season_type = (
-                game
-                .get("season", {})
-                .get("type")
-            )
+        for game in data.get("events", []):
+            season_type = game.get(
+                "season", {}
+            ).get("type")
 
             if season_type != 2:
                 continue
 
-            if not is_completed(
-                game
-            ):
+            if not is_completed(game):
                 continue
 
-            games.append(game)
+            completed_games.append(game)
 
-        if not games:
+        if not completed_games:
+            continue
+
+        missing_games = []
+
+        for game in completed_games:
+            if game_files_exist(str(game["id"])):
+                already_saved += 1
+            else:
+                missing_games.append(game)
+
+        if not missing_games:
             continue
 
         print(
             f"{game_date}: "
-            f"{len(games)} completed games"
+            f"{len(missing_games)} missing games "
+            f"out of {len(completed_games)} completed",
+            flush=True,
         )
 
         for start in range(
             0,
-            len(games),
-            BATCH_SIZE
+            len(missing_games),
+            BATCH_SIZE,
         ):
-            batch = games[
+            batch = missing_games[
                 start:start + BATCH_SIZE
             ]
 
@@ -324,50 +224,46 @@ def main():
                 max_workers=BATCH_SIZE
             ) as executor:
                 futures = [
-                    executor.submit(
-                        save_game,
-                        game
-                    )
+                    executor.submit(save_game, game)
                     for game in batch
                 ]
 
-                for future in as_completed(
-                    futures
-                ):
+                for future in as_completed(futures):
                     try:
-                        saved, message = (
-                            future.result()
-                        )
+                        saved, message = future.result()
 
-                        print(message)
+                        print(message, flush=True)
 
                         if saved:
                             new_games += 1
+                        else:
+                            already_saved += 1
 
                     except Exception as error:
+                        failed_games += 1
+
                         print(
-                            f"ERROR: {error}"
+                            f"ERROR saving game: {error}",
+                            flush=True,
                         )
 
-    elapsed = (
-        time.time()
-        - start_time
-    )
+    elapsed = time.time() - start_time
 
     print()
-    print(
-        "NHL update complete."
-    )
+    print("NHL update complete.")
+    print(f"New games saved: {new_games}")
+    print(f"Already saved: {already_saved}")
+    print(f"Failed game downloads: {failed_games}")
+    print(f"Scoreboard request failures: {scoreboard_failures}")
+    print(f"Time: {elapsed:.1f} seconds")
 
-    print(
-        f"New games saved: "
-        f"{new_games}"
-    )
-
-    print(
-        f"Time: "
-        f"{elapsed:.1f} seconds"
-    )
+    # Don't silently pass a partially failed update.
+    # GitHub Actions can retry the run later.
+    if failed_games or scoreboard_failures:
+        raise RuntimeError(
+            "NHL update encountered download failures. "
+            "Review the errors before updating analytics."
+        )
 
 
 if __name__ == "__main__":
