@@ -4,12 +4,17 @@
 import json
 
 from src.services.nhl_team_trends import load_games
+from src.web.components.navbar import build_navbar, get_navbar_css
 
 
 def build_nhl_trends_page():
     games = load_games()
     payload = json.dumps(games, ensure_ascii=False).replace("<", "\\u003c")
-    return PAGE.replace("__GAMES__", payload)
+    return (
+        PAGE.replace("__GAMES__", payload)
+        .replace("__NAVBAR_CSS__", get_navbar_css())
+        .replace("__NAVBAR_HTML__", build_navbar("/nhl/trends"))
+    )
 
 
 PAGE = r'''<!DOCTYPE html>
@@ -42,49 +47,6 @@ PAGE = r'''<!DOCTYPE html>
             background: var(--bg);
             color: var(--text);
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-        }
-
-        header {
-            background: #fff;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .header-inner {
-            max-width: 1280px;
-            margin: auto;
-            padding: 17px 24px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .brand {
-            font-size: 15px;
-            font-weight: 850;
-            letter-spacing: -0.4px;
-        }
-
-        .brand span {
-            color: var(--muted);
-            font-weight: 500;
-        }
-
-        nav {
-            display: flex;
-            gap: 18px;
-        }
-
-        nav a {
-            font-size: 12px;
-            font-weight: 800;
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        nav a.active {
-            color: var(--text);
         }
 
         main {
@@ -585,25 +547,84 @@ PAGE = r'''<!DOCTYPE html>
                 grid-template-columns: 1fr 1fr;
             }
         }
+
+        /* SHARED PAGE SCALE — NHL TEAM INTELLIGENCE REFERENCE */
+        __NAVBAR_CSS__
+
+        body {
+            background: #f3f4f6;
+            color: #202633;
+            line-height: 1.5;
+        }
+
+        main {
+            width: calc(100% - 64px);
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 22px 0 48px;
+        }
+
+        .eyebrow {
+            color: #304b76;
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+        }
+
+        h1 {
+            margin: 7px 0 8px;
+            font-size: clamp(27px, 3vw, 32px);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .intro {
+            margin: 0 0 20px;
+            font-size: 15px;
+            line-height: 1.5;
+            color: #7d8595;
+        }
+
+        .card {
+            border-color: #dce0e5;
+            border-radius: 15px;
+            box-shadow: 0 4px 14px rgba(24, 33, 52, 0.035);
+        }
+
+        .controls { padding: 18px 20px; }
+        .fields { gap: 12px; }
+        .filters { gap: 10px; margin-top: 13px; padding-top: 12px; }
+        label { font-size: 11px; margin-bottom: 6px; letter-spacing: .7px; }
+        select { height: 41px; padding: 0 11px; font-size: 13px; }
+        .btn { height: 41px; }
+        .minor { margin-top: 10px; }
+        .heading { margin: 22px 0 12px; }
+        .heading h2 { font-size: 19px; }
+        .twocol, .explorer, .game-columns { gap: 12px; }
+        .panel { padding: 17px; }
+        .panel h3 { margin-bottom: 10px; }
+        .stat { padding: 14px 12px; }
+        .stat strong { font-size: 20px; }
+        .stat small { margin-top: 4px; }
+        .line, .history-row { padding: 9px 0; }
+        .detail { padding: 17px; }
+        .metric { padding: 11px 8px; }
+        .metric strong { font-size: 17px; }
+        .rowhead { padding: 12px 15px; }
+        .game { padding: 9px 11px; }
+
+        @media (max-width: 700px) {
+            main { width: calc(100% - 28px); padding: 20px 0 45px; }
+            h1 { font-size: 27px; }
+            .controls { padding: 16px; }
+        }
     </style>
 </head>
 
 <body>
 
-    <header>
-        <div class="header-inner">
-            <div class="brand">
-                SPORTS <span>/ PREDICTION ENGINE</span>
-            </div>
-
-            <nav>
-                <a href="/picks">Picks</a>
-                <a href="/nfl/trends">NFL Trends</a>
-                <a class="active" href="/nhl/trends">NHL Trends</a>
-                <a href="/performance">Performance</a>
-</nav>
-        </div>
-    </header>
+    __NAVBAR_HTML__
 
     <main>
         <div class="eyebrow">NHL / Research Lab</div>

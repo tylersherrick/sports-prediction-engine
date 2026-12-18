@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+from src.web.components.navbar import build_navbar, get_navbar_css
+
 from src.services.nfl_team_trends import (
     available_seasons,
     get_team_trends,
@@ -90,39 +92,6 @@ body {
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont,
         "Segoe UI", Arial, sans-serif;
-}
-
-header {
-    background: white;
-    border-bottom: 1px solid var(--border);
-}
-
-.header-inner {
-    max-width: 1280px;
-    margin: auto;
-    padding: 19px 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-}
-
-.brand {
-    font-size: 15px;
-    font-weight: 850;
-    letter-spacing: -.4px;
-}
-
-.brand span {
-    color: var(--muted);
-    font-weight: 500;
-}
-
-.back {
-    text-decoration: none;
-    color: var(--accent);
-    font-size: 13px;
-    font-weight: 800;
 }
 
 main {
@@ -761,33 +730,6 @@ footer {
 }
 
 
-/* Shared navigation */
-
-header nav {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-header nav a {
-    color: #304b78;
-    font-size: 12px;
-    font-weight: 800;
-    text-decoration: none;
-}
-
-header nav a.active {
-    color: #19212e;
-}
-
-@media (max-width: 700px) {
-    header nav {
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-}
-
-
 @media (max-width: 950px) {
     .filters {
         grid-template-columns: repeat(2, 1fr);
@@ -805,10 +747,6 @@ header nav a.active {
 @media (max-width: 750px) {
     main {
         padding: 22px 12px 45px;
-    }
-
-    .header-inner {
-        padding: 15px;
     }
 
     .main-controls {
@@ -881,25 +819,94 @@ header nav a.active {
         font-size: 15px;
     }
 }
+
+/* EXACT SHARED PAGE SCALE — NHL TEAM INTELLIGENCE REFERENCE */
+__NAVBAR_CSS__
+
+body {
+    background: #f3f4f6;
+    color: #202633;
+    line-height: 1.5;
+}
+
+main {
+    width: calc(100% - 64px);
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 22px 0 48px;
+}
+
+.eyebrow {
+    color: #304b76;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    margin: 7px 0 8px;
+    font-size: clamp(27px, 3vw, 32px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.intro {
+    margin: 0 0 20px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #7d8595;
+}
+
+.card {
+    border-color: #dce0e5;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(24, 33, 52, 0.035);
+}
+
+.controls { padding: 18px 20px; }
+.main-controls { gap: 12px; }
+.field label { font-size: 11px; margin-bottom: 6px; letter-spacing: .7px; }
+select { min-height: 41px; padding: 8px 11px; font-size: 13px; }
+.compare-button { height: 41px; }
+.filter-heading { margin-top: 15px; padding: 12px 0 10px; }
+.filters { gap: 10px; }
+.filter-footer { margin-top: 11px; }
+.section-heading { margin: 22px 0 12px; }
+.section-heading h2 { font-size: 19px; }
+.team-grid, .breakdown-grid { gap: 12px; }
+.team-header { gap: 12px; padding: 15px 18px; }
+.team-logo { width: 55px; height: 55px; }
+.team-header h3 { font-size: 18px; margin-bottom: 4px; }
+.stat { padding: 14px 16px; }
+.stat-label { margin-bottom: 5px; }
+.stat-value { font-size: clamp(18px, 2.3vw, 24px); }
+.stat-subtitle { margin-top: 3px; }
+.breakdown, .history-card, .comparison-card, .game-detail { padding: 17px; }
+.breakdown-subtitle { margin-bottom: 12px; }
+.bucket { padding: 9px 0; }
+.history-row { padding: 8px 0; }
+.history-intro { margin-bottom: 12px; }
+.game-list-title { padding: 13px 15px; }
+.game-button { padding: 10px 12px; }
+.matchup { padding: 16px 0; }
+.matchup img { width: 58px; height: 58px; }
+.matchup .score { font-size: 24px; }
+.detail-stat { padding: 12px 8px; }
+.detail-stat strong { font-size: 17px; }
+.verdict { margin-top: 13px; padding: 14px; }
+
+@media (max-width: 650px) {
+    main { width: calc(100% - 28px); padding: 20px 0 45px; }
+    h1 { font-size: 27px; }
+    .controls { padding: 16px; }
+}
 </style>
 </head>
 
 <body>
 
-<header>
-    <div class="header-inner">
-        <div class="brand">
-            SPORTS <span>/ PREDICTION ENGINE</span>
-        </div>
-
-        <nav>
-            <a href="/picks">Picks</a>
-            <a href="/nfl/trends" class="active">NFL Trends</a>
-            <a href="/nhl/trends">NHL Trends</a>
-            <a href="/performance">Performance</a>
-</nav>
-    </div>
-</header>
+__NAVBAR_HTML__
 
 
 <main>
@@ -2226,7 +2233,11 @@ setup();
 </html>
 """
 
-    return html.replace("__DATA__", payload)
+    return (
+        html.replace("__DATA__", payload)
+        .replace("__NAVBAR_CSS__", get_navbar_css())
+        .replace("__NAVBAR_HTML__", build_navbar("/nfl/trends"))
+    )
 
 
 if __name__ == "__main__":

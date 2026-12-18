@@ -3,6 +3,8 @@ import csv
 import json
 from pathlib import Path
 
+from src.web.components.navbar import build_navbar, get_navbar_css
+
 
 DATA_DIR = Path("data/predictions")
 
@@ -161,26 +163,6 @@ body {
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont,
         "Segoe UI", sans-serif;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    background: #19212e;
-    padding: 17px max(24px, calc((100% - 1260px) / 2));
-}
-
-nav a {
-    color: #d4dce8;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-}
-
-nav a.active {
-    color: #ffffff;
 }
 
 main {
@@ -664,20 +646,220 @@ table:has(.live-game-cards) td {
 @media (max-width: 1100px) { .historical-game-grid { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .historical-market-grid { grid-template-columns: 1fr; } }
 
+
+/* SITEWIDE NAVBAR — SINGLE SHARED SOURCE */
+__NAVBAR_CSS__
+
+/* PERFORMANCE PAGE — MATCH NHL RESEARCH PAGE SCALE */
+:root {
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --text: #202633;
+    --muted: #7d8595;
+    --border: #dce0e5;
+    --accent: #304b76;
+    --green: #16845c;
+    --red: #c4434b;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+main {
+    width: calc(100% - 64px);
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 22px 0 48px;
+}
+
+.page-heading {
+    margin: 0 0 18px;
+}
+
+.eyebrow {
+    color: #304b76;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 7px 0 8px;
+    font-size: clamp(27px, 3vw, 32px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #7d8595;
+}
+
+h2 {
+    font-size: 19px;
+    letter-spacing: -0.4px;
+    font-weight: 800;
+}
+
+.mode-switch {
+    margin: 16px 0 17px;
+    gap: 8px;
+}
+
+.filters {
+    margin-bottom: 17px;
+    gap: 9px;
+}
+
+button, select, .mode-switch button, .historical-filters button {
+    min-height: 38px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 750;
+    border-radius: 8px;
+}
+
+.stats {
+    gap: 11px;
+    margin-bottom: 17px;
+}
+
+.card {
+    border-color: var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 4px 14px rgba(24, 33, 52, 0.035);
+}
+
+.stat-label {
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 23px;
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.stat-detail {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.section-heading {
+    margin: 20px 0 10px;
+}
+
+.summary-grid {
+    gap: 11px;
+    margin-top: 12px;
+}
+
+.metric-title {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.metric-line {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.table-wrapper {
+    border-color: var(--border);
+    border-radius: 12px;
+}
+
+.table-wrapper th, .table-wrapper td {
+    padding: 10px 9px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.table-wrapper th {
+    font-size: 10px;
+    font-weight: 850;
+}
+
+.live-game-cards, .historical-game-grid {
+    gap: 12px;
+}
+
+.live-game-card {
+    padding: 16px;
+    border-radius: 13px;
+}
+
+.live-card-matchup {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.live-card-pick {
+    margin-top: 13px;
+    padding: 13px;
+}
+
+.live-card-team {
+    font-size: 14px;
+}
+
+.live-card-confidence {
+    font-size: 26px;
+}
+
+.live-card-markets {
+    gap: 11px;
+    margin-top: 13px;
+}
+
+.historical-filters {
+    margin: 12px 0;
+}
+
+.backtest-note {
+    font-size: 12px;
+    margin: 7px 0 13px;
+}
+
+.historical-game-card {
+    padding: 13px;
+}
+
+.historical-market {
+    padding: 10px;
+}
+
+@media (max-width: 760px) {
+    .table-wrapper td { padding: 0; }
+}
+
+@media (max-width: 650px) {
+    main { width: calc(100% - 28px); padding: 20px 0 44px; }
+    h1 { font-size: 27px; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { padding: 13px; }
+    .live-game-card { padding: 14px; }
+}
+
 </style>
 </head>
 
 <body>
 
-<nav>
-    <a href="/picks">Picks</a>
-    <a href="/nfl/trends">NFL Trends</a>
-    <a href="/nhl/trends">NHL Trends</a>
-    <a class="active" href="/performance">Performance</a>
-</nav>
+__NAVBAR_HTML__
 
 <main>
     <div class="page-heading">
+        <div class="eyebrow">PREDICTION ENGINE / MODEL RESEARCH</div>
         <h1>Model Performance</h1>
         <p class="subtitle">
             Historical predictions, game results,
@@ -1286,4 +1468,8 @@ renderHistorical();
 </html>
 """
 
-    return html.replace("__PAYLOAD__", payload)
+    return (
+        html.replace("__PAYLOAD__", payload)
+        .replace("__NAVBAR_CSS__", get_navbar_css())
+        .replace("__NAVBAR_HTML__", build_navbar("/performance"))
+    )

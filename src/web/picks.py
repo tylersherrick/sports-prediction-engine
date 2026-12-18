@@ -3,6 +3,7 @@ from html import escape
 from zoneinfo import ZoneInfo
 
 from src.services.schedule import get_nfl_games, get_nhl_games
+from src.web.components.navbar import build_navbar, get_navbar_css
 
 
 CENTRAL = ZoneInfo("America/Chicago")
@@ -144,6 +145,8 @@ def build_picks_page(selected_date=None):
         content = nhl_section + nfl_section
 
     date_display = selected_date.strftime("%A, %B %d, %Y").replace(" 0", " ")
+    navbar_css = get_navbar_css()
+    navbar_html = build_navbar("/picks")
 
     return f"""
 <!DOCTYPE html>
@@ -154,13 +157,14 @@ def build_picks_page(selected_date=None):
     <title>Picks | Sports Prediction Engine</title>
     <style>
         :root {{
-            --bg: #f4f5f7;
-            --card: #fff;
-            --text: #19212e;
-            --muted: #788294;
-            --border: #e1e5ec;
-            --accent: #304b78;
-            --shadow: 0 5px 20px rgba(15, 23, 42, .035);
+            color-scheme: light;
+            --bg: #f3f4f6;
+            --card: #ffffff;
+            --text: #202633;
+            --muted: #7d8595;
+            --border: #dce0e5;
+            --accent: #304b76;
+            --shadow: 0 4px 14px rgba(24, 33, 52, .035);
         }}
         * {{ box-sizing: border-box; }}
         body {{
@@ -168,64 +172,45 @@ def build_picks_page(selected_date=None):
             background: var(--bg);
             color: var(--text);
             font-family: -apple-system, BlinkMacSystemFont,
-                "Segoe UI", Roboto, Arial, sans-serif;
+                "Segoe UI", Arial, sans-serif;
+            line-height: 1.5;
         }}
-        header {{
-            background: #fff;
-            border-bottom: 1px solid var(--border);
+        main {{
+            width: calc(100% - 64px);
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 22px 0 48px;
         }}
-        .header-inner {{
-            max-width: 1280px;
-            min-height: 58px;
-            padding: 12px 24px;
-            margin: auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 15px;
+        /* Identical page-heading scale to NHL Team Intelligence. */
+        .hero {{
+            margin: 0 0 20px;
         }}
-        .brand {{
-            color: var(--text);
-            text-decoration: none;
-            font-weight: 850;
-            letter-spacing: -.4px;
-            font-size: 15px;
-        }}
-        .brand span {{ color: var(--muted); font-weight: 500; }}
-        .nav {{ display: flex; gap: 20px; align-items: center; }}
-        .nav a {{
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 800;
-        }}
-        .nav a.active {{ color: var(--text); }}
-        .nav a:hover {{ text-decoration: underline; }}
-        main {{ max-width: 1280px; margin: auto; padding: 24px 24px 55px; }}
         .eyebrow {{
-            font-size: 11px;
-            font-weight: 850;
             color: var(--accent);
-            letter-spacing: 1.4px;
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
         }}
         h1 {{
-            font-size: clamp(26px, 4vw, 33px);
+            margin: 7px 0 8px;
+            font-size: clamp(27px, 3vw, 32px);
+            font-weight: 800;
+            line-height: 1.2;
             letter-spacing: -1px;
-            margin: 9px 0;
         }}
-        .intro {{
+        .hero p, .intro {{
+            margin: 0;
             color: var(--muted);
-            font-size: 14px;
-            line-height: 1.6;
-            margin: 0 0 17px;
+            font-size: 15px;
+            line-height: 1.5;
         }}
         .toolbar {{
             background: var(--card);
             border: 1px solid var(--border);
-            border-radius: 11px;
-            padding: 14px 17px;
-            margin-bottom: 20px;
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin: 0 0 18px;
             box-shadow: var(--shadow);
         }}
         .toolbar-label {{
@@ -359,33 +344,24 @@ def build_picks_page(selected_date=None):
             font-size: 14px;
         }}
         @media (max-width: 600px) {{
-            .header-inner {{ padding: 15px 12px; flex-wrap: wrap; }}
-            .nav {{ gap: 15px; }}
-            main {{ padding: 24px 12px 50px; }}
+            main {{ width: calc(100% - 28px); padding: 20px 0 48px; }}
             .toolbar {{ padding: 13px; }}
             .date-picker input {{ min-width: 0; flex: 1; }}
             .games {{ grid-template-columns: 1fr; }}
             .game-card {{ padding: 14px 13px 11px; }}
         }}
+        {navbar_css}
     </style>
 </head>
 <body>
-    <header>
-        <div class="header-inner">
-            <a class="brand" href="/picks">SPORTS <span>/ PREDICTION ENGINE</span></a>
-            <nav class="nav" aria-label="Main navigation">
-                <a href="/picks" class="active" aria-current="page">Picks</a>
-                <a href="/nfl/trends">NFL Trends</a>
-                <a href="/nhl/trends">NHL Trends</a>
-                <a href="/performance">Performance</a>
-</nav>
-        </div>
-    </header>
+    {navbar_html}
 
     <main>
-        <div class="eyebrow">Prediction Engine / Daily Slate</div>
-        <h1>Picks</h1>
-        <p class="intro">{date_display} · Select a matchup to view its prediction report.</p>
+        <header class="hero">
+            <div class="eyebrow">Prediction Engine / Daily Slate</div>
+            <h1>Picks</h1>
+            <p class="intro">{date_display} · Select a matchup to view its prediction report.</p>
+        </header>
 
         <section class="toolbar">
             <label class="toolbar-label" for="game-date">Game Date</label>

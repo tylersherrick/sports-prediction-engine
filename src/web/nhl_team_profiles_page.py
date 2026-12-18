@@ -1,8 +1,12 @@
 
+import json
 from html import escape
+from urllib.parse import urlencode
 
 import pandas as pd
 
+from src.analytics.nhl.game_states import OUTPUT_FILE as GAME_STATES_FILE
+from src.web.components.navbar import build_navbar, get_navbar_css
 from src.analytics.nhl.profile_service import (
     PERIOD_FILE,
     get_team_profile,
@@ -238,6 +242,157 @@ def game_state_table(rows):
     """
 
 
+OUTCOME_STATES = [
+    ("down_3_plus", "Down 3+", lambda x: x <= -3),
+    ("down_2", "Down 2", lambda x: x == -2),
+    ("down_1", "Down 1", lambda x: x == -1),
+    ("tied", "Tied", lambda x: x == 0),
+    ("up_1", "Up 1", lambda x: x == 1),
+    ("up_2", "Up 2", lambda x: x == 2),
+    ("up_3_plus", "Up 3+", lambda x: x >= 3),
+]
+
+
+def build_outcome_explorer_data(team_name, season, recent, location):
+    """Calculate all selectable scenarios from one read of game-state data."""
+    df = pd.read_csv(GAME_STATES_FILE)
+    df = df.loc[df["season"] == season].copy()
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+
+    team_games = df.loc[df["team"] == team_name]
+    if location != "all":
+        team_games = team_games.loc[team_games["home_away"] == location]
+    team_games = team_games.sort_values(["date", "game_id"])
+    if recent is not None:
+        team_games = team_games.tail(recent)
+
+    def summarize(games, state_column):
+        count = len(games)
+        final = games["final_goal_diff"]
+        counts = [
+            int((final > 0).sum()),
+            int((final == -1).sum()),
+            int((final == -2).sum()),
+            int((final <= -3).sum()),
+        ]
+        return {
+            "games": count,
+            "outcomes": [
+                {"count": n, "pct": round(n / count * 100, 1) if count else None}
+                for n in counts
+            ],
+            "average_final_margin": (
+                round(float(final.mean()), 2) if count else None
+            ),
+            "average_remaining_regulation_margin": (
+                round(float((games["after_3_diff"] - games[state_column]).mean()), 2)
+                if count else None
+            ),
+        }
+
+    results = {}
+    for period in (1, 2):
+        column = f"after_{period}_diff"
+        results[str(period)] = {}
+        for key, label, condition in OUTCOME_STATES:
+            team_subset = team_games.loc[condition(team_games[column])]
+            league_subset = df.loc[condition(df[column])]
+            results[str(period)][key] = {
+                "label": label,
+                "team": summarize(team_subset, column),
+                "league": summarize(league_subset, column),
+            }
+    return results
+
+
+EXPLORER_CSS = """
+/* Compact outcome explorer: consistent with the site's light theme. */
+.explorer-panel { background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow); padding:16px 18px; }
+.explorer-head { display:flex; justify-content:space-between; gap:16px;
+  align-items:flex-start; flex-wrap:wrap; margin-bottom:12px; }
+.explorer-head p { margin-top:4px; font-size:13px; }
+.explorer-controls { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+.explorer-control { min-width:170px; flex:1; }
+.explorer-control label { display:block; color:var(--muted); font-size:11px;
+  font-weight:800; letter-spacing:.6px; margin-bottom:5px; }
+.explorer-control select { min-height:41px; }
+.explorer-meta { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.explorer-chip { background:#f4f6f9; border:1px solid var(--border);
+  border-radius:8px; padding:6px 9px; font-size:12px; color:var(--text); }
+.explorer-chip strong { font-weight:850; }
+.outcome-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.outcome-box { background:#fafbfd; border:1px solid var(--border);
+  padding:10px; border-radius:10px; min-width:0; }
+.outcome-box .outcome-name { color:var(--muted); text-transform:uppercase;
+  font-size:10px; font-weight:850; letter-spacing:.5px; }
+.outcome-box .outcome-number { display:block; font-size:23px; font-weight:850;
+  letter-spacing:-.7px; margin-top:3px; }
+.outcome-box .outcome-comparison { font-size:12px; color:var(--muted); margin-top:3px; }
+.outcome-box .outcome-count { font-size:11px; color:var(--muted); margin-top:4px; }
+.explorer-note { color:var(--muted); font-size:12px; margin-top:12px; }
+details.compact-details { background:var(--surface); border:1px solid var(--border);
+  border-radius:var(--radius); box-shadow:var(--shadow); margin-top:12px; }
+.compact-details summary { cursor:pointer; list-style-position:inside; padding:11px 16px;
+  font-weight:800; font-size:14px; }
+.compact-details .details-body { padding:0 16px 11px; }
+.compact-details .details-body table th,.compact-details .details-body table td { padding-top:8px; padding-bottom:8px; }
+.section { margin-top:20px; }
+@media (max-width:850px) { .outcome-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:480px) { .explorer-panel { padding:15px; }
+  .explorer-controls { width:100%; } .explorer-control { min-width:120px; }
+  .outcome-box .outcome-number { font-size:23px; } }
+"""
+
+
+EXPLORER_JS = """
+(function () {
+  const dataNode = document.getElementById('outcome-data');
+  const periodSelect = document.getElementById('outcome-period');
+  const stateSelect = document.getElementById('outcome-state');
+  if (!dataNode || !periodSelect || !stateSelect) return;
+  const data = JSON.parse(dataNode.textContent);
+  const names = ['Final win', 'Lose by 1', 'Lose by 2', 'Lose by 3+'];
+  const safePercent = value => value == null ? '—' : value.toFixed(1) + '%';
+  const safeNumber = value => value == null ? '—' : (value > 0 ? '+' : '') + value.toFixed(2);
+  function render() {
+    const result = data[periodSelect.value][stateSelect.value];
+    const team = result.team, league = result.league;
+    document.getElementById('outcome-sample').textContent =
+      team.games + ' team games · ' + league.games + ' NHL team-games';
+    document.getElementById('outcome-average').textContent =
+      'Avg final margin: ' + safeNumber(team.average_final_margin);
+    document.getElementById('outcome-remaining').textContent =
+      'Remaining regulation margin: ' + safeNumber(team.average_remaining_regulation_margin);
+    const container = document.getElementById('outcome-results');
+    container.replaceChildren();
+    names.forEach((name, index) => {
+      const box = document.createElement('div');
+      box.className = 'outcome-box';
+      const heading = document.createElement('div');
+      heading.className = 'outcome-name';
+      heading.textContent = name;
+      const value = document.createElement('strong');
+      value.className = 'outcome-number';
+      value.textContent = safePercent(team.outcomes[index].pct);
+      const comparison = document.createElement('div');
+      comparison.className = 'outcome-comparison';
+      comparison.textContent = 'NHL: ' + safePercent(league.outcomes[index].pct);
+      const count = document.createElement('div');
+      count.className = 'outcome-count';
+      count.textContent = team.outcomes[index].count + ' of ' + team.games + ' games';
+      box.append(heading, value, comparison, count);
+      container.appendChild(box);
+    });
+    document.getElementById('outcome-empty').hidden = team.games !== 0;
+  }
+  periodSelect.addEventListener('change', render);
+  stateSelect.addEventListener('change', render);
+  render();
+})();
+"""
+
+
 def build_nhl_team_profiles_page(
     team="Washington",
     season=2027,
@@ -295,6 +450,11 @@ def build_nhl_team_profiles_page(
         },
     )
 
+    outcome_data = build_outcome_explorer_data(
+        selected_team, season, recent, location
+    )
+    outcome_json = json.dumps(outcome_data).replace("<", "\\u003c")
+
     period_html = period_cards(profile)
 
     first_period_html = game_state_table(
@@ -310,6 +470,14 @@ def build_nhl_team_profiles_page(
         if recent is not None
         else "Full Season"
     )
+
+    rankings_url = "/nhl/rankings?" + urlencode({
+        "season": season,
+        "recent": recent if recent is not None else "all",
+        "location": location,
+        "period": 2,
+        "metric": "goals_scored",
+    })
 
     return f"""
 <!DOCTYPE html>
@@ -366,86 +534,30 @@ def build_nhl_team_profiles_page(
             text-decoration: none;
         }}
 
-        /* NAVIGATION */
-
-        .topbar {{
-            background: #ffffff;
-            border-bottom: 1px solid var(--border);
-            width: 100%;
-        }}
-
-        .topbar-inner {{
-            max-width: 1440px;
-            margin: 0 auto;
-            padding: 24px 32px;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 24px;
-        }}
-
-        .brand {{
-            font-size: 19px;
-            font-weight: 800;
-            letter-spacing: -0.6px;
-            white-space: nowrap;
-        }}
-
-        .brand strong {{
-            color: #202633;
-        }}
-
-        .brand span {{
-            color: var(--muted);
-        }}
-
-        .nav-links {{
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 30px;
-        }}
-
-        .nav-links a {{
-            color: var(--navy);
-            font-size: 17px;
-            font-weight: 750;
-            white-space: nowrap;
-        }}
-
-        .nav-links a:hover {{
-            color: #202633;
-        }}
-
-        .nav-links a.active {{
-            color: #202633;
-        }}
-
         /* PAGE LAYOUT */
 
         .container {{
             width: calc(100% - 64px);
-            max-width: 1440px;
+            max-width: 1180px;
             margin: 0 auto;
-            padding: 32px 0 90px;
+            padding: 22px 0 48px;
         }}
 
         .eyebrow {{
             color: var(--navy);
-            font-size: 14px;
+            font-size: 12px;
             font-weight: 850;
-            letter-spacing: 2px;
+            letter-spacing: 1.5px;
             text-transform: uppercase;
         }}
 
         .hero {{
-            margin-bottom: 27px;
+            margin-bottom: 16px;
         }}
 
         h1 {{
-            margin: 9px 0 12px;
-            font-size: clamp(35px, 4vw, 45px);
+            margin: 7px 0 8px;
+            font-size: clamp(27px, 3vw, 34px);
             line-height: 1.15;
             letter-spacing: -1.5px;
             font-weight: 800;
@@ -453,14 +565,14 @@ def build_nhl_team_profiles_page(
 
         h2 {{
             margin: 0;
-            font-size: 24px;
+            font-size: 20px;
             font-weight: 800;
             letter-spacing: -0.5px;
         }}
 
         h3 {{
             margin: 0;
-            font-size: 19px;
+            font-size: 16px;
             font-weight: 800;
         }}
 
@@ -470,7 +582,33 @@ def build_nhl_team_profiles_page(
         }}
 
         .hero-description {{
-            font-size: 18px;
+            font-size: 15px;
+        }}
+
+        /* TEAM RESEARCH / LEAGUE RANKINGS TABS */
+
+        .research-tabs {{
+            display: flex;
+            gap: 8px;
+            margin: 15px 0 18px;
+            border-bottom: 1px solid var(--border);
+        }}
+
+        .research-tab {{
+            padding: 9px 15px;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 800;
+            border-bottom: 3px solid transparent;
+        }}
+
+        .research-tab.active {{
+            color: var(--navy);
+            border-bottom-color: var(--navy);
+        }}
+
+        .research-tab:hover {{
+            color: var(--navy);
         }}
 
         /* FILTERS */
@@ -481,30 +619,30 @@ def build_nhl_team_profiles_page(
             border-radius: var(--radius);
             box-shadow: var(--shadow);
 
-            padding: 24px;
-            margin: 25px 0 32px;
+            padding: 18px 20px;
+            margin: 18px 0 24px;
         }}
 
         .panel-title {{
             color: var(--muted);
-            font-size: 14px;
+            font-size: 12px;
             letter-spacing: 1px;
             font-weight: 850;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }}
 
         .filters {{
             display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr auto;
-            gap: 14px;
+            grid-template-columns: minmax(165px, 1.6fr) repeat(3, minmax(105px, 1fr)) auto;
+            gap: 11px;
             align-items: end;
         }}
 
         .filter-field label {{
             display: block;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             color: var(--muted);
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 800;
             letter-spacing: 0.7px;
             text-transform: uppercase;
@@ -512,8 +650,8 @@ def build_nhl_team_profiles_page(
 
         select {{
             width: 100%;
-            min-height: 47px;
-            padding: 0 13px;
+            min-height: 41px;
+            padding: 0 11px;
 
             background: #ffffff;
             color: var(--text);
@@ -521,7 +659,7 @@ def build_nhl_team_profiles_page(
             border-radius: 9px;
 
             font: inherit;
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 600;
             cursor: pointer;
         }}
@@ -532,8 +670,8 @@ def build_nhl_team_profiles_page(
         }}
 
         .apply-button {{
-            min-height: 47px;
-            padding: 0 22px;
+            min-height: 41px;
+            padding: 0 16px;
 
             background: var(--navy);
             color: #ffffff;
@@ -541,7 +679,7 @@ def build_nhl_team_profiles_page(
             border-radius: 9px;
 
             font: inherit;
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 800;
             cursor: pointer;
         }}
@@ -553,16 +691,16 @@ def build_nhl_team_profiles_page(
         /* SECTIONS */
 
         .section {{
-            margin-top: 36px;
+            margin-top: 20px;
         }}
 
         .section-header {{
-            margin-bottom: 17px;
+            margin-bottom: 12px;
         }}
 
         .section-header p {{
             margin-top: 5px;
-            font-size: 15px;
+            font-size: 13px;
         }}
 
         .team-summary {{
@@ -570,7 +708,7 @@ def build_nhl_team_profiles_page(
             border: 1px solid var(--border);
             border-radius: var(--radius);
             box-shadow: var(--shadow);
-            padding: 24px;
+            padding: 17px 20px;
         }}
 
         .team-summary-header {{
@@ -597,9 +735,9 @@ def build_nhl_team_profiles_page(
         .summary-stats {{
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 18px;
-            margin-top: 24px;
-            padding-top: 21px;
+            gap: 14px;
+            margin-top: 14px;
+            padding-top: 12px;
             border-top: 1px solid var(--border);
         }}
 
@@ -613,9 +751,9 @@ def build_nhl_team_profiles_page(
 
         .summary-stat strong {{
             display: block;
-            font-size: 23px;
+            font-size: 18px;
             font-weight: 800;
-            margin-top: 3px;
+            margin-top: 2px;
         }}
 
         /* PERIOD CARDS */
@@ -623,7 +761,7 @@ def build_nhl_team_profiles_page(
         .period-grid {{
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 16px;
+            gap: 12px;
         }}
 
         .period-card {{
@@ -631,7 +769,7 @@ def build_nhl_team_profiles_page(
             border: 1px solid var(--border);
             border-radius: var(--radius);
             box-shadow: var(--shadow);
-            padding: 23px;
+            padding: 17px;
         }}
 
         .card-top {{
@@ -639,7 +777,7 @@ def build_nhl_team_profiles_page(
             justify-content: space-between;
             align-items: center;
             gap: 10px;
-            margin-bottom: 26px;
+            margin-bottom: 12px;
         }}
 
         .card-badge {{
@@ -654,17 +792,17 @@ def build_nhl_team_profiles_page(
 
         .metric-label {{
             color: var(--muted);
-            font-size: 12px;
+            font-size: 10px;
             font-weight: 850;
-            letter-spacing: 0.8px;
+            letter-spacing: 0.5px;
         }}
 
         .main-stat {{
-            font-size: 45px;
+            font-size: 30px;
             line-height: 1.2;
             font-weight: 850;
             letter-spacing: -1.5px;
-            margin: 7px 0 8px;
+            margin: 4px 0 6px;
         }}
 
         .league-comparison {{
@@ -694,13 +832,13 @@ def build_nhl_team_profiles_page(
         .stat-divider {{
             height: 1px;
             background: var(--border);
-            margin: 22px 0;
+            margin: 12px 0;
         }}
 
         .period-stat-grid {{
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 21px 12px;
+            gap: 12px 10px;
         }}
 
         .mini-stat span {{
@@ -713,14 +851,14 @@ def build_nhl_team_profiles_page(
 
         .mini-stat strong {{
             display: block;
-            margin-top: 5px;
-            font-size: 21px;
+            margin-top: 3px;
+            font-size: 17px;
             font-weight: 850;
         }}
 
         .card-footer {{
-            margin-top: 24px;
-            padding-top: 15px;
+            margin-top: 13px;
+            padding-top: 10px;
             border-top: 1px solid var(--border);
             color: var(--muted);
             font-size: 12px;
@@ -760,7 +898,7 @@ def build_nhl_team_profiles_page(
         }}
 
         th, td {{
-            padding: 15px 13px;
+            padding: 9px 10px;
             border-bottom: 1px solid #e8ebef;
             white-space: nowrap;
         }}
@@ -787,8 +925,8 @@ def build_nhl_team_profiles_page(
         }}
 
         .footer-note {{
-            margin-top: 29px;
-            padding-top: 18px;
+            margin-top: 18px;
+            padding-top: 12px;
             border-top: 1px solid var(--border);
             color: var(--muted);
             font-size: 12px;
@@ -797,17 +935,12 @@ def build_nhl_team_profiles_page(
 
         /* RESPONSIVE */
 
-        @media (max-width: 1050px) {{
+        @media (max-width: 850px) {{
             .filters {{
-                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-template-columns: repeat(3, minmax(0, 1fr));
             }}
-
             .period-grid {{
-                grid-template-columns: 1fr;
-            }}
-
-            .topbar-inner {{
-                flex-wrap: wrap;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }}
         }}
 
@@ -817,27 +950,24 @@ def build_nhl_team_profiles_page(
                 padding-top: 24px;
             }}
 
-            .topbar-inner {{
-                padding: 18px 15px;
-            }}
 
-            .brand {{
-                font-size: 17px;
-            }}
 
-            .nav-links {{
-                gap: 15px;
-            }}
 
-            .nav-links a {{
-                font-size: 13px;
-            }}
 
             .filters {{
                 grid-template-columns: 1fr;
             }}
 
             .summary-stats {{
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 8px;
+            }}
+
+            .summary-stat strong {{
+                font-size: 16px;
+            }}
+
+            .period-grid {{
                 grid-template-columns: 1fr;
             }}
 
@@ -849,7 +979,109 @@ def build_nhl_team_profiles_page(
             }}
 
             h1 {{
-                font-size: 35px;
+                font-size: 27px;
+            }}
+        }}
+        {EXPLORER_CSS}
+        {get_navbar_css()}
+
+        /* SHARED RESEARCH PAGE SCALE — SAME VALUES ON BOTH PAGES */
+        .container {{
+            width: calc(100% - 64px);
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 22px 0 48px;
+        }}
+
+        .hero {{
+            margin: 0;
+        }}
+
+        .eyebrow {{
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }}
+
+        h1 {{
+            margin: 7px 0 8px;
+            font-size: clamp(27px, 3vw, 32px);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }}
+
+        .hero p, .hero-description {{
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.5;
+            color: var(--muted);
+        }}
+
+        .tabs, .research-tabs {{
+            display: flex;
+            gap: 8px;
+            margin: 18px 0 20px;
+            border-bottom: 1px solid var(--border);
+        }}
+
+        .tab, .research-tab {{
+            padding: 9px 16px;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 800;
+            border-bottom: 3px solid transparent;
+        }}
+
+        .tab.active, .research-tab.active {{
+            color: var(--navy);
+            border-bottom-color: var(--navy);
+        }}
+
+        .filter-panel, .panel {{
+            padding: 18px 20px;
+        }}
+
+        .filter-panel {{
+            margin: 0 0 18px;
+        }}
+
+        .panel {{
+            margin-bottom: 18px;
+        }}
+
+        .panel-title {{
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }}
+
+        .filter-field label, .filters label {{
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .7px;
+            margin-bottom: 6px;
+        }}
+
+        .filters select, .filters button {{
+            min-height: 41px;
+            height: 41px;
+            font-size: 13px;
+        }}
+
+        @media (max-width: 650px) {{
+            .container {{
+                width: calc(100% - 28px);
+                padding-top: 20px;
+            }}
+            h1 {{
+                font-size: 27px;
+            }}
+            .filter-panel, .panel {{
+                padding: 16px;
             }}
         }}
     </style>
@@ -857,26 +1089,7 @@ def build_nhl_team_profiles_page(
 
 <body>
 
-    <header class="topbar">
-        <div class="topbar-inner">
-
-            <a class="brand" href="/picks">
-                <strong>SPORTS</strong>
-                <span>/ PREDICTION ENGINE</span>
-            </a>
-
-            <nav class="nav-links">
-                <a href="/picks">Picks</a>
-                <a href="/nfl/trends">NFL Trends</a>
-                <a href="/nhl/trends">NHL Trends</a>
-                <a href="/performance">Performance</a>
-                <a class="active" href="/nhl/teams">
-                    NHL Teams
-                </a>
-            </nav>
-
-        </div>
-    </header>
+    {build_navbar("/nhl/teams")}
 
     <main class="container">
 
@@ -892,6 +1105,16 @@ def build_nhl_team_profiles_page(
                 and historical team tendencies.
             </p>
         </header>
+
+        <nav class="research-tabs" aria-label="NHL research views">
+            <a class="research-tab active" href="/nhl/teams" aria-current="page">
+                Team Research
+            </a>
+
+            <a class="research-tab" href="{escape(rankings_url, quote=True)}">
+                League Rankings
+            </a>
+        </nav>
 
         <div class="filter-panel">
             <div class="panel-title">
@@ -1027,15 +1250,58 @@ def build_nhl_team_profiles_page(
                 </p>
             </div>
 
-            <article class="table-card">
-                <h3>After the First Period</h3>
-                {first_period_html}
+            <article class="explorer-panel">
+                <div class="explorer-head">
+                    <div>
+                        <h3>Game-State Outcome Explorer</h3>
+                        <p>What happens to the final margin from a specific score situation?</p>
+                    </div>
+                    <div class="explorer-controls">
+                        <div class="explorer-control">
+                            <label for="outcome-period">SCORE AFTER</label>
+                            <select id="outcome-period">
+                                <option value="2" selected>2nd Period</option>
+                                <option value="1">1st Period</option>
+                            </select>
+                        </div>
+                        <div class="explorer-control">
+                            <label for="outcome-state">GOAL DIFFERENCE</label>
+                            <select id="outcome-state">
+                                <option value="down_3_plus">Down 3+</option>
+                                <option value="down_2">Down 2</option>
+                                <option value="down_1" selected>Down 1</option>
+                                <option value="tied">Tied</option>
+                                <option value="up_1">Up 1</option>
+                                <option value="up_2">Up 2</option>
+                                <option value="up_3_plus">Up 3+</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="explorer-meta">
+                    <span class="explorer-chip" id="outcome-sample"></span>
+                    <span class="explorer-chip" id="outcome-average"></span>
+                    <span class="explorer-chip" id="outcome-remaining"></span>
+                </div>
+                <div class="outcome-grid" id="outcome-results"></div>
+                <p id="outcome-empty" class="explorer-note" hidden>
+                    No games match this situation in your selected sample.
+                </p>
+                <p class="explorer-note">
+                    Wins include OT/SO; remaining goal change uses regulation only.
+                    NHL comparison uses the full selected season. Final margins
+                    may reflect empty-net goals; small samples deserve caution.
+                </p>
             </article>
 
-            <article class="table-card">
-                <h3>After the Second Period</h3>
-                {second_period_html}
-            </article>
+            <details class="compact-details">
+                <summary>Detailed game-state win rates · after 1st period</summary>
+                <div class="details-body">{first_period_html}</div>
+            </details>
+            <details class="compact-details">
+                <summary>Detailed game-state win rates · after 2nd period</summary>
+                <div class="details-body">{second_period_html}</div>
+            </details>
 
         </section>
 
@@ -1053,6 +1319,8 @@ def build_nhl_team_profiles_page(
 
     </main>
 
+    <script type="application/json" id="outcome-data">{outcome_json}</script>
+    <script>{EXPLORER_JS}</script>
 </body>
 </html>
 """
