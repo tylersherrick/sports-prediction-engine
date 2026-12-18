@@ -525,3 +525,27 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892919,2027,Washington Capitals,Colorado Avalanche,2,0,0.3982,0.6018,Colorado Avalanche,0.6018,Washington Capitals,False
 401892920,2027,Vancouver Canucks,Los Angeles Kings,3,2,0.3371,0.6629,Los Angeles Kings,0.6629,Vancouver Canucks,False
 401892921,2027,Nashville Predators,Seattle Kraken,3,2,0.5844,0.4156,Nashville Predators,0.5844,Nashville Predators,True
+401892922,2027,Boston Bruins,Carolina Hurricanes,1,4,0.3269,0.6731,Carolina Hurricanes,0.6731,Carolina Hurricanes,True
+401892923,2027,Columbus Blue Jackets,New York Rangers,1,2,0.4733,0.5267,New York Rangers,0.5267,New York Rangers,True
+401892924,2027,Anaheim Ducks,Toronto Maple Leafs,4,3,0.5363,0.4637,Anaheim Ducks,0.5363,Anaheim Ducks,True
+401892925,2027,Tampa Bay Lightning,St. Louis Blues,7,2,0.4927,0.5073,St. Louis Blues,0.5073,Tampa Bay Lightning,False
+401892926,2027,Buffalo Sabres,Ottawa Senators,4,3,0.4067,0.5933,Ottawa Senators,0.5933,Buffalo Sabres,False
+401892927,2027,Florida Panthers,Philadelphia Flyers,3,4,0.5281,0.4719,Florida Panthers,0.5281,Philadelphia Flyers,False
+401892928,2027,Edmonton Oilers,Montreal Canadiens,1,4,0.481,0.519,Montreal Canadiens,0.519,Montreal Canadiens,True
+401892929,2027,Utah Mammoth,Colorado Avalanche,3,2,0.3845,0.6155,Colorado Avalanche,0.6155,Utah Mammoth,False
+401892930,2027,Vancouver Canucks,San Jose Sharks,2,5,0.3589,0.6411,San Jose Sharks,0.6411,San Jose Sharks,True
+401892931,2027,Florida Panthers,Boston Bruins,3,4,0.5196,0.4804,Florida Panthers,0.5196,Boston Bruins,False
+401892932,2027,Calgary Flames,Buffalo Sabres,3,4,0.4015,0.5985,Buffalo Sabres,0.5985,Buffalo Sabres,True
+401892934,2027,New York Rangers,New Jersey Devils,3,2,0.3168,0.6832,New Jersey Devils,0.6832,New York Rangers,False
+401892935,2027,Tampa Bay Lightning,Pittsburgh Penguins,2,6,0.5494,0.4506,Tampa Bay Lightning,0.5494,Pittsburgh Penguins,False
+401892936,2027,Carolina Hurricanes,Columbus Blue Jackets,8,2,0.621,0.379,Carolina Hurricanes,0.621,Carolina Hurricanes,True
+401892933,2027,Los Angeles Kings,Detroit Red Wings,0,3,0.4438,0.5562,Detroit Red Wings,0.5562,Detroit Red Wings,True
+401892937,2027,Winnipeg Jets,St. Louis Blues,2,1,0.4798,0.5202,St. Louis Blues,0.5202,Winnipeg Jets,False
+401892938,2027,Seattle Kraken,Nashville Predators,8,2,0.3172,0.6828,Nashville Predators,0.6828,Seattle Kraken,False
+401892939,2027,Toronto Maple Leafs,Minnesota Wild,2,3,0.3457,0.6543,Minnesota Wild,0.6543,Minnesota Wild,True
+401892940,2027,New York Islanders,Utah Mammoth,3,2,0.4074,0.5926,Utah Mammoth,0.5926,New York Islanders,False
+401892941,2027,Washington Capitals,Dallas Stars,3,1,0.4761,0.5239,Dallas Stars,0.5239,Washington Capitals,False
+401892942,2027,New York Rangers,Philadelphia Flyers,2,4,0.4524,0.5476,Philadelphia Flyers,0.5476,Philadelphia Flyers,True
+401892943,2027,New York Islanders,Colorado Avalanche,3,5,0.349,0.651,Colorado Avalanche,0.651,Colorado Avalanche,True
+401892944,2027,Vancouver Canucks,Anaheim Ducks,2,4,0.3197,0.6803,Anaheim Ducks,0.6803,Anaheim Ducks,True
+401892945,2027,San Jose Sharks,Vegas Golden Knights,4,3,0.3601,0.6399,Vegas Golden Knights,0.6399,San Jose Sharks,False
