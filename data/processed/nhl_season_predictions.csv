@@ -549,3 +549,11 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892943,2027,New York Islanders,Colorado Avalanche,3,5,0.349,0.651,Colorado Avalanche,0.651,Colorado Avalanche,True
 401892944,2027,Vancouver Canucks,Anaheim Ducks,2,4,0.3197,0.6803,Anaheim Ducks,0.6803,Anaheim Ducks,True
 401892945,2027,San Jose Sharks,Vegas Golden Knights,4,3,0.3588,0.6412,Vegas Golden Knights,0.6412,San Jose Sharks,False
+401892946,2027,St. Louis Blues,Boston Bruins,5,3,0.3811,0.6189,Boston Bruins,0.6189,St. Louis Blues,False
+401892947,2027,Calgary Flames,Tampa Bay Lightning,3,4,0.3495,0.6505,Tampa Bay Lightning,0.6505,Tampa Bay Lightning,True
+401892949,2027,Los Angeles Kings,Pittsburgh Penguins,3,2,0.4473,0.5527,Pittsburgh Penguins,0.5527,Los Angeles Kings,False
+401892950,2027,Detroit Red Wings,Washington Capitals,4,1,0.3994,0.6006,Washington Capitals,0.6006,Detroit Red Wings,False
+401892951,2027,Seattle Kraken,Columbus Blue Jackets,3,4,0.4287,0.5713,Columbus Blue Jackets,0.5713,Columbus Blue Jackets,True
+401892948,2027,Toronto Maple Leafs,New Jersey Devils,1,2,0.3042,0.6958,New Jersey Devils,0.6958,New Jersey Devils,True
+401892952,2027,Dallas Stars,Edmonton Oilers,1,5,0.4964,0.5036,Edmonton Oilers,0.5036,Edmonton Oilers,True
+401892953,2027,Carolina Hurricanes,Utah Mammoth,0,1,0.5861,0.4139,Carolina Hurricanes,0.5861,Utah Mammoth,False

@@ -27869,6 +27869,8 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,after_1_scored,
 401892809,2027,2026-11-28,6,Edmonton Oilers,EDM,Seattle Kraken,home,0,1,-1,trailing,2,1,1,leading,2,4,-2,trailing,2,4,-2,0,0
 401892810,2027,2026-11-28,10,Montreal Canadiens,MTL,Vegas Golden Knights,away,1,2,-1,trailing,2,3,-1,trailing,2,6,-4,trailing,2,6,-4,0,0
 401892810,2027,2026-11-28,37,Vegas Golden Knights,VGK,Montreal Canadiens,home,2,1,1,leading,3,2,1,leading,6,2,4,leading,6,2,4,1,0
+401892811,2027,2026-11-28,20,Tampa Bay Lightning,TB,Florida Panthers,away,1,0,1,leading,2,1,1,leading,2,1,1,leading,2,1,1,1,0
+401892811,2027,2026-11-28,26,Florida Panthers,FLA,Tampa Bay Lightning,home,0,1,-1,trailing,1,2,-1,trailing,1,2,-1,trailing,1,2,-1,0,0
 401892812,2027,2026-11-29,27,Nashville Predators,NSH,Detroit Red Wings,away,2,0,2,leading,3,1,2,leading,3,2,1,leading,3,2,1,1,0
 401892812,2027,2026-11-29,5,Detroit Red Wings,DET,Nashville Predators,home,0,2,-2,trailing,1,3,-2,trailing,2,3,-1,trailing,2,3,-1,0,0
 401892813,2027,2026-11-29,28,Winnipeg Jets,WPG,New Jersey Devils,away,0,2,-2,trailing,1,2,-1,trailing,1,2,-1,trailing,1,2,-1,0,0
@@ -28137,3 +28139,19 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,after_1_scored,
 401892944,2027,2026-12-17,25,Anaheim Ducks,ANA,Vancouver Canucks,home,1,1,0,tied,2,2,0,tied,4,2,2,leading,4,2,2,1,0
 401892945,2027,2026-12-17,18,San Jose Sharks,SJ,Vegas Golden Knights,away,1,2,-1,trailing,2,3,-1,trailing,3,3,0,tied,4,3,1,1,1
 401892945,2027,2026-12-17,37,Vegas Golden Knights,VGK,San Jose Sharks,home,2,1,1,leading,3,2,1,leading,3,3,0,tied,3,4,-1,0,1
+401892946,2027,2026-12-18,19,St. Louis Blues,STL,Boston Bruins,away,3,0,3,leading,5,2,3,leading,5,3,2,leading,5,3,2,1,0
+401892946,2027,2026-12-18,1,Boston Bruins,BOS,St. Louis Blues,home,0,3,-3,trailing,2,5,-3,trailing,3,5,-2,trailing,3,5,-2,0,0
+401892947,2027,2026-12-18,3,Calgary Flames,CGY,Tampa Bay Lightning,away,0,1,-1,trailing,3,1,2,leading,3,3,0,tied,3,4,-1,0,1
+401892947,2027,2026-12-18,20,Tampa Bay Lightning,TB,Calgary Flames,home,1,0,1,leading,1,3,-2,trailing,3,3,0,tied,4,3,1,1,1
+401892948,2027,2026-12-18,21,Toronto Maple Leafs,TOR,New Jersey Devils,away,0,1,-1,trailing,0,2,-2,trailing,1,2,-1,trailing,1,2,-1,0,0
+401892948,2027,2026-12-18,11,New Jersey Devils,NJ,Toronto Maple Leafs,home,1,0,1,leading,2,0,2,leading,2,1,1,leading,2,1,1,1,0
+401892949,2027,2026-12-18,8,Los Angeles Kings,LA,Pittsburgh Penguins,away,1,2,-1,trailing,1,2,-1,trailing,2,2,0,tied,3,2,1,1,1
+401892949,2027,2026-12-18,16,Pittsburgh Penguins,PIT,Los Angeles Kings,home,2,1,1,leading,2,1,1,leading,2,2,0,tied,2,3,-1,0,1
+401892950,2027,2026-12-18,5,Detroit Red Wings,DET,Washington Capitals,away,2,0,2,leading,2,1,1,leading,4,1,3,leading,4,1,3,1,0
+401892950,2027,2026-12-18,23,Washington Capitals,WSH,Detroit Red Wings,home,0,2,-2,trailing,1,2,-1,trailing,1,4,-3,trailing,1,4,-3,0,0
+401892951,2027,2026-12-18,124292,Seattle Kraken,SEA,Columbus Blue Jackets,away,1,1,0,tied,2,3,-1,trailing,3,3,0,tied,3,4,-1,0,1
+401892951,2027,2026-12-18,29,Columbus Blue Jackets,CBJ,Seattle Kraken,home,1,1,0,tied,3,2,1,leading,3,3,0,tied,4,3,1,1,1
+401892952,2027,2026-12-18,9,Dallas Stars,DAL,Edmonton Oilers,away,0,2,-2,trailing,0,3,-3,trailing,1,5,-4,trailing,1,5,-4,0,0
+401892952,2027,2026-12-18,6,Edmonton Oilers,EDM,Dallas Stars,home,2,0,2,leading,3,0,3,leading,5,1,4,leading,5,1,4,1,0
+401892953,2027,2026-12-18,7,Carolina Hurricanes,CAR,Utah Mammoth,away,0,0,0,tied,0,1,-1,trailing,0,1,-1,trailing,0,1,-1,0,0
+401892953,2027,2026-12-18,129764,Utah Mammoth,UTA,Carolina Hurricanes,home,0,0,0,tied,1,0,1,leading,1,0,1,leading,1,0,1,1,0
