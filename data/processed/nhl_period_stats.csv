@@ -28139,6 +28139,8 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401892944,2027,2026-12-17,25,Anaheim Ducks,ANA,Vancouver Canucks,home,1,1,1,1,2,0,4,2,2
 401892945,2027,2026-12-17,18,San Jose Sharks,SJ,Vegas Golden Knights,away,1,2,1,1,1,0,3,3,0
 401892945,2027,2026-12-17,37,Vegas Golden Knights,VGK,San Jose Sharks,home,2,1,1,1,0,1,3,3,0
+401891810,2027,2026-12-18,4,Chicago Blackhawks,CHI,Ottawa Senators,away,1,0,0,0,4,1,5,1,4
+401891810,2027,2026-12-18,14,Ottawa Senators,OTT,Chicago Blackhawks,home,0,1,0,0,1,4,1,5,-4
 401892946,2027,2026-12-18,19,St. Louis Blues,STL,Boston Bruins,away,3,0,2,2,0,1,5,3,2
 401892946,2027,2026-12-18,1,Boston Bruins,BOS,St. Louis Blues,home,0,3,2,2,1,0,3,5,-2
 401892947,2027,2026-12-18,3,Calgary Flames,CGY,Tampa Bay Lightning,away,0,1,3,0,0,2,3,3,0
@@ -28155,3 +28157,17 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401892952,2027,2026-12-18,6,Edmonton Oilers,EDM,Dallas Stars,home,2,0,1,0,2,1,5,1,4
 401892953,2027,2026-12-18,7,Carolina Hurricanes,CAR,Utah Mammoth,away,0,0,0,1,0,0,0,1,-1
 401892953,2027,2026-12-18,129764,Utah Mammoth,UTA,Carolina Hurricanes,home,0,0,1,0,0,0,1,0,1
+401892954,2027,2026-12-19,10,Montreal Canadiens,MTL,Buffalo Sabres,away,0,0,2,1,1,2,3,3,0
+401892954,2027,2026-12-19,2,Buffalo Sabres,BUF,Montreal Canadiens,home,0,0,1,2,2,1,3,3,0
+401892955,2027,2026-12-19,27,Nashville Predators,NSH,New York Rangers,away,0,0,2,1,3,0,5,1,4
+401892955,2027,2026-12-19,13,New York Rangers,NYR,Nashville Predators,home,0,0,1,2,0,3,1,5,-4
+401892956,2027,2026-12-19,5,Detroit Red Wings,DET,Philadelphia Flyers,away,1,1,1,2,0,2,2,5,-3
+401892956,2027,2026-12-19,15,Philadelphia Flyers,PHI,Detroit Red Wings,home,1,1,2,1,2,0,5,2,3
+401892957,2027,2026-12-19,124292,Seattle Kraken,SEA,Pittsburgh Penguins,away,1,2,2,1,1,1,4,4,0
+401892957,2027,2026-12-19,16,Pittsburgh Penguins,PIT,Seattle Kraken,home,2,1,1,2,1,1,4,4,0
+401892958,2027,2026-12-19,25,Anaheim Ducks,ANA,Minnesota Wild,away,2,1,0,1,0,1,2,3,-1
+401892958,2027,2026-12-19,30,Minnesota Wild,MIN,Anaheim Ducks,home,1,2,1,0,1,0,3,2,1
+401892959,2027,2026-12-19,7,Carolina Hurricanes,CAR,Colorado Avalanche,away,0,0,1,2,2,1,3,3,0
+401892959,2027,2026-12-19,17,Colorado Avalanche,COL,Carolina Hurricanes,home,0,0,2,1,1,2,3,3,0
+401892960,2027,2026-12-19,12,New York Islanders,NYI,Vegas Golden Knights,away,1,0,0,0,1,2,2,2,0
+401892960,2027,2026-12-19,37,Vegas Golden Knights,VGK,New York Islanders,home,0,1,0,0,2,1,2,2,0

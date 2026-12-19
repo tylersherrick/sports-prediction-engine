@@ -557,3 +557,11 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892948,2027,Toronto Maple Leafs,New Jersey Devils,1,2,0.3042,0.6958,New Jersey Devils,0.6958,New Jersey Devils,True
 401892952,2027,Dallas Stars,Edmonton Oilers,1,5,0.4964,0.5036,Edmonton Oilers,0.5036,Edmonton Oilers,True
 401892953,2027,Carolina Hurricanes,Utah Mammoth,0,1,0.5861,0.4139,Carolina Hurricanes,0.5861,Utah Mammoth,False
+401891810,2027,Chicago Blackhawks,Ottawa Senators,5,1,0.3176,0.6824,Ottawa Senators,0.6824,Chicago Blackhawks,False
+401892955,2027,Nashville Predators,New York Rangers,5,1,0.5024,0.4976,Nashville Predators,0.5024,Nashville Predators,True
+401892956,2027,Detroit Red Wings,Philadelphia Flyers,2,5,0.476,0.524,Philadelphia Flyers,0.524,Philadelphia Flyers,True
+401892957,2027,Seattle Kraken,Pittsburgh Penguins,4,5,0.4106,0.5894,Pittsburgh Penguins,0.5894,Pittsburgh Penguins,True
+401892954,2027,Montreal Canadiens,Buffalo Sabres,3,4,0.4964,0.5036,Buffalo Sabres,0.5036,Buffalo Sabres,True
+401892958,2027,Anaheim Ducks,Minnesota Wild,2,3,0.4015,0.5985,Minnesota Wild,0.5985,Minnesota Wild,True
+401892959,2027,Carolina Hurricanes,Colorado Avalanche,4,3,0.5288,0.4712,Carolina Hurricanes,0.5288,Carolina Hurricanes,True
+401892960,2027,New York Islanders,Vegas Golden Knights,3,2,0.3811,0.6189,Vegas Golden Knights,0.6189,New York Islanders,False
