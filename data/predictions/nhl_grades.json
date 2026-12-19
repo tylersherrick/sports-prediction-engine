@@ -462,5 +462,208 @@
         "absolute_error": 5.11
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892955",
+    "recorded_at": "2026-12-18T19:21:14.269270+00:00",
+    "game_date": "2026-12-19T00:00:00+00:00",
+    "home_team": "New York Rangers",
+    "away_team": "Nashville Predators",
+    "home_score": 1,
+    "away_score": 5,
+    "actual_total": 6,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Rangers",
+        "result": "LOSS",
+        "probability": 0.647,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 1.01,
+        "actual_home_margin": -4,
+        "absolute_error": 5.01
+      },
+      "total_model": {
+        "predicted_total": 5.77,
+        "actual_total": 6,
+        "absolute_error": 0.23
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892956",
+    "recorded_at": "2026-12-18T19:21:15.288983+00:00",
+    "game_date": "2026-12-19T00:00:00+00:00",
+    "home_team": "Philadelphia Flyers",
+    "away_team": "Detroit Red Wings",
+    "home_score": 5,
+    "away_score": 2,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Detroit Red Wings",
+        "result": "LOSS",
+        "probability": 0.581,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.55,
+        "actual_home_margin": 3,
+        "absolute_error": 3.55
+      },
+      "total_model": {
+        "predicted_total": 6.62,
+        "actual_total": 7,
+        "absolute_error": 0.38
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892957",
+    "recorded_at": "2026-12-18T19:21:16.236597+00:00",
+    "game_date": "2026-12-19T00:00:00+00:00",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Seattle Kraken",
+    "home_score": 5,
+    "away_score": 4,
+    "actual_total": 9,
+    "grades": {
+      "moneyline": {
+        "pick": "Pittsburgh Penguins",
+        "result": "WIN",
+        "probability": 0.554,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.15,
+        "actual_home_margin": 1,
+        "absolute_error": 0.85
+      },
+      "total_model": {
+        "predicted_total": 6.1,
+        "actual_total": 9,
+        "absolute_error": 2.9
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892954",
+    "recorded_at": "2026-12-18T19:21:17.189966+00:00",
+    "game_date": "2026-12-19T00:30:00+00:00",
+    "home_team": "Buffalo Sabres",
+    "away_team": "Montreal Canadiens",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Buffalo Sabres",
+        "result": "WIN",
+        "probability": 0.6,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.57,
+        "actual_home_margin": 1,
+        "absolute_error": 0.43
+      },
+      "total_model": {
+        "predicted_total": 6.15,
+        "actual_total": 7,
+        "absolute_error": 0.85
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892958",
+    "recorded_at": "2026-12-18T19:21:18.262156+00:00",
+    "game_date": "2026-12-19T01:00:00+00:00",
+    "home_team": "Minnesota Wild",
+    "away_team": "Anaheim Ducks",
+    "home_score": 3,
+    "away_score": 2,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Minnesota Wild",
+        "result": "WIN",
+        "probability": 0.54,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.39,
+        "actual_home_margin": 1,
+        "absolute_error": 0.61
+      },
+      "total_model": {
+        "predicted_total": 5.99,
+        "actual_total": 5,
+        "absolute_error": 0.99
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892959",
+    "recorded_at": "2026-12-18T19:21:19.231620+00:00",
+    "game_date": "2026-12-19T02:00:00+00:00",
+    "home_team": "Colorado Avalanche",
+    "away_team": "Carolina Hurricanes",
+    "home_score": 3,
+    "away_score": 4,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Colorado Avalanche",
+        "result": "LOSS",
+        "probability": 0.525,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.17,
+        "actual_home_margin": -1,
+        "absolute_error": 0.83
+      },
+      "total_model": {
+        "predicted_total": 6.32,
+        "actual_total": 7,
+        "absolute_error": 0.68
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892960",
+    "recorded_at": "2026-12-18T19:21:20.224986+00:00",
+    "game_date": "2026-12-19T03:00:00+00:00",
+    "home_team": "Vegas Golden Knights",
+    "away_team": "New York Islanders",
+    "home_score": 2,
+    "away_score": 3,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Vegas Golden Knights",
+        "result": "LOSS",
+        "probability": 0.599,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.78,
+        "actual_home_margin": -1,
+        "absolute_error": 1.78
+      },
+      "total_model": {
+        "predicted_total": 5.94,
+        "actual_total": 5,
+        "absolute_error": 0.94
+      }
+    }
   }
 ]
