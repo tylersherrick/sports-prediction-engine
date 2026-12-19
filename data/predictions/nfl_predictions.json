@@ -642,5 +642,97 @@
         "edge": 6.2
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873125",
+    "recorded_at": "2026-12-19T18:57:21.758081+00:00",
+    "game_date": "2026-12-19T22:00:00+00:00",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Seattle Seahawks",
+    "prediction": {
+      "game_id": "401873125",
+      "game_date": "2026-12-19T22:00:00+00:00",
+      "away_team": "Seattle Seahawks",
+      "home_team": "Philadelphia Eagles",
+      "away_abbreviation": "SEA",
+      "home_abbreviation": "PHI",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Seattle Seahawks",
+        "probability": 0.667,
+        "fair_odds": -200,
+        "market_odds": -780,
+        "market_breakeven_probability": 0.886,
+        "value_pick": "Philadelphia Eagles",
+        "value_model_probability": 0.333,
+        "value_fair_odds": 200,
+        "value_market_odds": 550,
+        "value_breakeven_probability": 0.154,
+        "value_edge": 0.179,
+        "expected_value": 1.164
+      },
+      "spread": {
+        "model_team": "Seattle Seahawks",
+        "model_line": -2.6,
+        "market_team": "Seattle Seahawks",
+        "market_line": -11.5,
+        "edge_team": "Philadelphia Eagles",
+        "edge": 8.9
+      },
+      "total": {
+        "model_total": 40.7,
+        "market_total": 39.5,
+        "lean": "over",
+        "edge": 1.2
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873126",
+    "recorded_at": "2026-12-19T18:57:21.890517+00:00",
+    "game_date": "2026-12-20T01:20:00+00:00",
+    "home_team": "Buffalo Bills",
+    "away_team": "Chicago Bears",
+    "prediction": {
+      "game_id": "401873126",
+      "game_date": "2026-12-20T01:20:00+00:00",
+      "away_team": "Chicago Bears",
+      "home_team": "Buffalo Bills",
+      "away_abbreviation": "CHI",
+      "home_abbreviation": "BUF",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Buffalo Bills",
+        "probability": 0.581,
+        "fair_odds": -139,
+        "market_odds": -174,
+        "market_breakeven_probability": 0.635,
+        "value_pick": "Chicago Bears",
+        "value_model_probability": 0.419,
+        "value_fair_odds": 139,
+        "value_market_odds": 146,
+        "value_breakeven_probability": 0.407,
+        "value_edge": 0.012,
+        "expected_value": 0.03
+      },
+      "spread": {
+        "model_team": "Buffalo Bills",
+        "model_line": -3.9,
+        "market_team": "Buffalo Bills",
+        "market_line": -3.0,
+        "edge_team": "Buffalo Bills",
+        "edge": 0.9
+      },
+      "total": {
+        "model_total": 48.8,
+        "market_total": 56.5,
+        "lean": "under",
+        "edge": 7.7
+      }
+    }
   }
 ]
