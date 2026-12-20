@@ -565,3 +565,12 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892958,2027,Anaheim Ducks,Minnesota Wild,2,3,0.4015,0.5985,Minnesota Wild,0.5985,Minnesota Wild,True
 401892959,2027,Carolina Hurricanes,Colorado Avalanche,4,3,0.5288,0.4712,Carolina Hurricanes,0.5288,Carolina Hurricanes,True
 401892960,2027,New York Islanders,Vegas Golden Knights,3,2,0.3811,0.6189,Vegas Golden Knights,0.6189,New York Islanders,False
+401892961,2027,Boston Bruins,New Jersey Devils,2,5,0.3552,0.6448,New Jersey Devils,0.6448,New Jersey Devils,True
+401892962,2027,Calgary Flames,Florida Panthers,1,4,0.3288,0.6712,Florida Panthers,0.6712,Florida Panthers,True
+401892963,2027,Utah Mammoth,Edmonton Oilers,2,3,0.43,0.57,Edmonton Oilers,0.57,Edmonton Oilers,True
+401892964,2027,Tampa Bay Lightning,Toronto Maple Leafs,5,1,0.5722,0.4278,Tampa Bay Lightning,0.5722,Tampa Bay Lightning,True
+401892965,2027,St. Louis Blues,Washington Capitals,5,2,0.3436,0.6564,Washington Capitals,0.6564,St. Louis Blues,False
+401892966,2027,Los Angeles Kings,Columbus Blue Jackets,5,6,0.549,0.451,Los Angeles Kings,0.549,Columbus Blue Jackets,False
+401892967,2027,Montreal Canadiens,Minnesota Wild,4,3,0.3748,0.6252,Minnesota Wild,0.6252,Montreal Canadiens,False
+401892968,2027,Dallas Stars,Winnipeg Jets,2,4,0.5767,0.4233,Dallas Stars,0.5767,Winnipeg Jets,False
+401892969,2027,San Jose Sharks,Vancouver Canucks,2,1,0.5544,0.4456,San Jose Sharks,0.5544,San Jose Sharks,True

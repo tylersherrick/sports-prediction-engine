@@ -28171,3 +28171,21 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401892959,2027,2026-12-19,17,Colorado Avalanche,COL,Carolina Hurricanes,home,0,0,2,1,1,2,3,3,0
 401892960,2027,2026-12-19,12,New York Islanders,NYI,Vegas Golden Knights,away,1,0,0,0,1,2,2,2,0
 401892960,2027,2026-12-19,37,Vegas Golden Knights,VGK,New York Islanders,home,0,1,0,0,2,1,2,2,0
+401892961,2027,2026-12-19,1,Boston Bruins,BOS,New Jersey Devils,away,1,2,0,2,1,1,2,5,-3
+401892961,2027,2026-12-19,11,New Jersey Devils,NJ,Boston Bruins,home,2,1,2,0,1,1,5,2,3
+401892962,2027,2026-12-19,3,Calgary Flames,CGY,Florida Panthers,away,0,3,1,1,0,0,1,4,-3
+401892962,2027,2026-12-19,26,Florida Panthers,FLA,Calgary Flames,home,3,0,1,1,0,0,4,1,3
+401892963,2027,2026-12-19,129764,Utah Mammoth,UTA,Edmonton Oilers,away,0,1,0,1,2,0,2,2,0
+401892963,2027,2026-12-19,6,Edmonton Oilers,EDM,Utah Mammoth,home,1,0,1,0,0,2,2,2,0
+401892964,2027,2026-12-20,20,Tampa Bay Lightning,TB,Toronto Maple Leafs,away,2,0,1,1,2,0,5,1,4
+401892964,2027,2026-12-20,21,Toronto Maple Leafs,TOR,Tampa Bay Lightning,home,0,2,1,1,0,2,1,5,-4
+401892965,2027,2026-12-20,19,St. Louis Blues,STL,Washington Capitals,away,0,0,1,1,4,1,5,2,3
+401892965,2027,2026-12-20,23,Washington Capitals,WSH,St. Louis Blues,home,0,0,1,1,1,4,2,5,-3
+401892966,2027,2026-12-20,8,Los Angeles Kings,LA,Columbus Blue Jackets,away,2,1,1,0,2,4,5,5,0
+401892966,2027,2026-12-20,29,Columbus Blue Jackets,CBJ,Los Angeles Kings,home,1,2,0,1,4,2,5,5,0
+401892967,2027,2026-12-20,10,Montreal Canadiens,MTL,Minnesota Wild,away,2,0,0,1,1,2,3,3,0
+401892967,2027,2026-12-20,30,Minnesota Wild,MIN,Montreal Canadiens,home,0,2,1,0,2,1,3,3,0
+401892968,2027,2026-12-20,9,Dallas Stars,DAL,Winnipeg Jets,away,1,1,0,2,1,1,2,4,-2
+401892968,2027,2026-12-20,28,Winnipeg Jets,WPG,Dallas Stars,home,1,1,2,0,1,1,4,2,2
+401892969,2027,2026-12-20,18,San Jose Sharks,SJ,Vancouver Canucks,away,1,0,1,1,0,0,2,1,1
+401892969,2027,2026-12-20,22,Vancouver Canucks,VAN,San Jose Sharks,home,0,1,1,1,0,0,1,2,-1
