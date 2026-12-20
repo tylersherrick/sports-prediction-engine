@@ -734,5 +734,189 @@
         "edge": 7.7
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873135",
+    "recorded_at": "2026-12-20T18:57:31.942103+00:00",
+    "game_date": "2026-12-20T21:05:00+00:00",
+    "home_team": "Arizona Cardinals",
+    "away_team": "New York Jets",
+    "prediction": {
+      "game_id": "401873135",
+      "game_date": "2026-12-20T21:05:00+00:00",
+      "away_team": "New York Jets",
+      "home_team": "Arizona Cardinals",
+      "away_abbreviation": "NYJ",
+      "home_abbreviation": "ARI",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "New York Jets",
+        "probability": 0.567,
+        "fair_odds": -131,
+        "market_odds": -219,
+        "market_breakeven_probability": 0.687,
+        "value_pick": "Arizona Cardinals",
+        "value_model_probability": 0.433,
+        "value_fair_odds": 131,
+        "value_market_odds": 183,
+        "value_breakeven_probability": 0.353,
+        "value_edge": 0.08,
+        "expected_value": 0.226
+      },
+      "spread": {
+        "model_team": "New York Jets",
+        "model_line": -2.3,
+        "market_team": "New York Jets",
+        "market_line": -4.5,
+        "edge_team": "Arizona Cardinals",
+        "edge": 2.2
+      },
+      "total": {
+        "model_total": 44.3,
+        "market_total": 42.5,
+        "lean": "over",
+        "edge": 1.8
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873137",
+    "recorded_at": "2026-12-20T18:57:32.109422+00:00",
+    "game_date": "2026-12-20T21:25:00+00:00",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Denver Broncos",
+    "prediction": {
+      "game_id": "401873137",
+      "game_date": "2026-12-20T21:25:00+00:00",
+      "away_team": "Denver Broncos",
+      "home_team": "Las Vegas Raiders",
+      "away_abbreviation": "DEN",
+      "home_abbreviation": "LV",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Las Vegas Raiders",
+        "probability": 0.691,
+        "fair_odds": -224,
+        "market_odds": 246,
+        "market_breakeven_probability": 0.289,
+        "value_pick": "Las Vegas Raiders",
+        "value_model_probability": 0.691,
+        "value_fair_odds": -224,
+        "value_market_odds": 246,
+        "value_breakeven_probability": 0.289,
+        "value_edge": 0.402,
+        "expected_value": 1.391
+      },
+      "spread": {
+        "model_team": "Las Vegas Raiders",
+        "model_line": -5.9,
+        "market_team": "Denver Broncos",
+        "market_line": -6.5,
+        "edge_team": "Las Vegas Raiders",
+        "edge": 12.4
+      },
+      "total": {
+        "model_total": 46.4,
+        "market_total": 44.5,
+        "lean": "over",
+        "edge": 1.9
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873136",
+    "recorded_at": "2026-12-20T18:57:32.332619+00:00",
+    "game_date": "2026-12-20T21:25:00+00:00",
+    "home_team": "Los Angeles Rams",
+    "away_team": "Dallas Cowboys",
+    "prediction": {
+      "game_id": "401873136",
+      "game_date": "2026-12-20T21:25:00+00:00",
+      "away_team": "Dallas Cowboys",
+      "home_team": "Los Angeles Rams",
+      "away_abbreviation": "DAL",
+      "home_abbreviation": "LAR",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Los Angeles Rams",
+        "probability": 0.562,
+        "fair_odds": -128,
+        "market_odds": -213,
+        "market_breakeven_probability": 0.681,
+        "value_pick": "Dallas Cowboys",
+        "value_model_probability": 0.438,
+        "value_fair_odds": 128,
+        "value_market_odds": 177,
+        "value_breakeven_probability": 0.361,
+        "value_edge": 0.077,
+        "expected_value": 0.213
+      },
+      "spread": {
+        "model_team": "Los Angeles Rams",
+        "model_line": -3.1,
+        "market_team": "Los Angeles Rams",
+        "market_line": -3.5,
+        "edge_team": "Dallas Cowboys",
+        "edge": 0.4
+      },
+      "total": {
+        "model_total": 49.4,
+        "market_total": 51.5,
+        "lean": "under",
+        "edge": 2.1
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873138",
+    "recorded_at": "2026-12-20T18:57:32.518349+00:00",
+    "game_date": "2026-12-21T01:20:00+00:00",
+    "home_team": "Minnesota Vikings",
+    "away_team": "Detroit Lions",
+    "prediction": {
+      "game_id": "401873138",
+      "game_date": "2026-12-21T01:20:00+00:00",
+      "away_team": "Detroit Lions",
+      "home_team": "Minnesota Vikings",
+      "away_abbreviation": "DET",
+      "home_abbreviation": "MIN",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Minnesota Vikings",
+        "probability": 0.633,
+        "fair_odds": -173,
+        "market_odds": -179,
+        "market_breakeven_probability": 0.642,
+        "value_pick": null,
+        "value_model_probability": null,
+        "value_fair_odds": null,
+        "value_market_odds": null,
+        "value_breakeven_probability": null,
+        "value_edge": null,
+        "expected_value": null
+      },
+      "spread": {
+        "model_team": "Minnesota Vikings",
+        "model_line": -3.9,
+        "market_team": "Minnesota Vikings",
+        "market_line": -3.5,
+        "edge_team": "Minnesota Vikings",
+        "edge": 0.4
+      },
+      "total": {
+        "model_total": 45.1,
+        "market_total": 45.5,
+        "lean": "under",
+        "edge": 0.4
+      }
+    }
   }
 ]
