@@ -574,3 +574,12 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892967,2027,Montreal Canadiens,Minnesota Wild,4,3,0.3748,0.6252,Minnesota Wild,0.6252,Montreal Canadiens,False
 401892968,2027,Dallas Stars,Winnipeg Jets,2,4,0.5767,0.4233,Dallas Stars,0.5767,Winnipeg Jets,False
 401892969,2027,San Jose Sharks,Vancouver Canucks,2,1,0.5544,0.4456,San Jose Sharks,0.5544,San Jose Sharks,True
+401891811,2027,Ottawa Senators,Chicago Blackhawks,5,2,0.5676,0.4324,Ottawa Senators,0.5676,Ottawa Senators,True
+401892970,2027,Philadelphia Flyers,Boston Bruins,4,1,0.4519,0.5481,Boston Bruins,0.5481,Philadelphia Flyers,False
+401892971,2027,Tampa Bay Lightning,Detroit Red Wings,1,4,0.5057,0.4943,Tampa Bay Lightning,0.5057,Detroit Red Wings,False
+401892973,2027,Dallas Stars,Winnipeg Jets,5,3,0.5653,0.4347,Dallas Stars,0.5653,Dallas Stars,True
+401892972,2027,Los Angeles Kings,Buffalo Sabres,2,5,0.4908,0.5092,Buffalo Sabres,0.5092,Buffalo Sabres,True
+401892974,2027,Nashville Predators,New Jersey Devils,3,2,0.3804,0.6196,New Jersey Devils,0.6196,Nashville Predators,False
+401892975,2027,New York Rangers,New York Islanders,3,4,0.4511,0.5489,New York Islanders,0.5489,New York Islanders,True
+401892976,2027,Anaheim Ducks,Edmonton Oilers,2,3,0.4346,0.5654,Edmonton Oilers,0.5654,Edmonton Oilers,True
+401892977,2027,Seattle Kraken,Colorado Avalanche,4,5,0.2871,0.7129,Colorado Avalanche,0.7129,Colorado Avalanche,True
