@@ -1,77 +1,77 @@
 game_id,week,away_team,home_team,away_score,home_score,away_win_probability,home_win_probability,predicted_winner,prediction_probability,actual_winner,correct
 401872656,1,New England Patriots,Seattle Seahawks,10,13,0.3258,0.6742,Seattle Seahawks,0.6742,Seattle Seahawks,True
 401872657,1,San Francisco 49ers,Los Angeles Rams,27,7,0.4101,0.5899,Los Angeles Rams,0.5899,San Francisco 49ers,False
-401872925,1,Tampa Bay Buccaneers,Cincinnati Bengals,27,33,0.3264,0.6736,Cincinnati Bengals,0.6736,Cincinnati Bengals,True
-401872660,1,Buffalo Bills,Houston Texans,36,31,0.474,0.526,Houston Texans,0.526,Buffalo Bills,False
+401872922,1,Cleveland Browns,Jacksonville Jaguars,10,34,0.1591,0.8409,Jacksonville Jaguars,0.8409,Jacksonville Jaguars,True
 401872924,1,New York Jets,Tennessee Titans,23,10,0.4261,0.5739,Tennessee Titans,0.5739,New York Jets,False
-401872661,1,Chicago Bears,Carolina Panthers,59,37,0.6321,0.3679,Chicago Bears,0.6321,Chicago Bears,True
-401872923,1,New Orleans Saints,Detroit Lions,30,31,0.5843,0.4157,New Orleans Saints,0.5843,Detroit Lions,False
 401872659,1,Baltimore Ravens,Indianapolis Colts,41,23,0.534,0.466,Baltimore Ravens,0.534,Baltimore Ravens,True
 401872658,1,Atlanta Falcons,Pittsburgh Steelers,13,20,0.3512,0.6488,Pittsburgh Steelers,0.6488,Pittsburgh Steelers,True
-401872922,1,Cleveland Browns,Jacksonville Jaguars,10,34,0.1591,0.8409,Jacksonville Jaguars,0.8409,Jacksonville Jaguars,True
-401872927,1,Green Bay Packers,Minnesota Vikings,22,39,0.3392,0.6608,Minnesota Vikings,0.6608,Minnesota Vikings,True
+401872660,1,Buffalo Bills,Houston Texans,36,31,0.474,0.526,Houston Texans,0.526,Buffalo Bills,False
+401872923,1,New Orleans Saints,Detroit Lions,30,31,0.5843,0.4157,New Orleans Saints,0.5843,Detroit Lions,False
+401872925,1,Tampa Bay Buccaneers,Cincinnati Bengals,27,33,0.3264,0.6736,Cincinnati Bengals,0.6736,Cincinnati Bengals,True
+401872661,1,Chicago Bears,Carolina Panthers,59,37,0.6321,0.3679,Chicago Bears,0.6321,Chicago Bears,True
 401872926,1,Arizona Cardinals,Los Angeles Chargers,26,14,0.3629,0.6371,Los Angeles Chargers,0.6371,Arizona Cardinals,False
-401872929,1,Washington Commanders,Philadelphia Eagles,22,24,0.3008,0.6992,Philadelphia Eagles,0.6992,Philadelphia Eagles,True
+401872927,1,Green Bay Packers,Minnesota Vikings,22,39,0.3392,0.6608,Minnesota Vikings,0.6608,Minnesota Vikings,True
 401872928,1,Miami Dolphins,Las Vegas Raiders,13,27,0.6145,0.3855,Miami Dolphins,0.6145,Las Vegas Raiders,False
+401872929,1,Washington Commanders,Philadelphia Eagles,22,24,0.3008,0.6992,Philadelphia Eagles,0.6992,Philadelphia Eagles,True
 401872930,1,Dallas Cowboys,New York Giants,20,28,0.4881,0.5119,New York Giants,0.5119,New York Giants,True
 401872931,1,Denver Broncos,Kansas City Chiefs,10,31,0.6852,0.3148,Denver Broncos,0.6852,Kansas City Chiefs,False
 401872932,2,Detroit Lions,Buffalo Bills,31,41,0.2907,0.7093,Buffalo Bills,0.7093,Buffalo Bills,True
-401872934,2,Cincinnati Bengals,Houston Texans,20,6,0.4141,0.5859,Houston Texans,0.5859,Cincinnati Bengals,False
-401872938,2,New Orleans Saints,Baltimore Ravens,24,17,0.4376,0.5624,Baltimore Ravens,0.5624,New Orleans Saints,False
-401872933,2,Carolina Panthers,Atlanta Falcons,34,3,0.3123,0.6877,Atlanta Falcons,0.6877,Carolina Panthers,False
-401872939,2,Philadelphia Eagles,Tennessee Titans,24,20,0.6023,0.3977,Philadelphia Eagles,0.6023,Philadelphia Eagles,True
 401872937,2,Minnesota Vikings,Chicago Bears,9,3,0.3736,0.6264,Chicago Bears,0.6264,Minnesota Vikings,False
 401872936,2,Green Bay Packers,New York Jets,20,17,0.5122,0.4878,Green Bay Packers,0.5122,Green Bay Packers,True
+401872939,2,Philadelphia Eagles,Tennessee Titans,24,20,0.6023,0.3977,Philadelphia Eagles,0.6023,Philadelphia Eagles,True
+401872938,2,New Orleans Saints,Baltimore Ravens,24,17,0.4376,0.5624,Baltimore Ravens,0.5624,New Orleans Saints,False
+401872934,2,Cincinnati Bengals,Houston Texans,20,6,0.4141,0.5859,Houston Texans,0.5859,Cincinnati Bengals,False
 401872946,2,Pittsburgh Steelers,New England Patriots,3,20,0.3659,0.6341,New England Patriots,0.6341,New England Patriots,True
+401872933,2,Carolina Panthers,Atlanta Falcons,34,3,0.3123,0.6877,Atlanta Falcons,0.6877,Carolina Panthers,False
 401872935,2,Cleveland Browns,Tampa Bay Buccaneers,23,19,0.3581,0.6419,Tampa Bay Buccaneers,0.6419,Cleveland Browns,False
 401872941,2,Las Vegas Raiders,Los Angeles Chargers,26,14,0.4363,0.5637,Los Angeles Chargers,0.5637,Las Vegas Raiders,False
 401872940,2,Jacksonville Jaguars,Denver Broncos,13,20,0.5732,0.4268,Jacksonville Jaguars,0.5732,Denver Broncos,False
-401872944,2,Washington Commanders,Dallas Cowboys,20,37,0.498,0.502,Dallas Cowboys,0.502,Dallas Cowboys,True
 401872942,2,Miami Dolphins,San Francisco 49ers,13,35,0.1615,0.8385,San Francisco 49ers,0.8385,San Francisco 49ers,True
+401872944,2,Washington Commanders,Dallas Cowboys,20,37,0.498,0.502,Dallas Cowboys,0.502,Dallas Cowboys,True
 401872943,2,Seattle Seahawks,Arizona Cardinals,31,7,0.6295,0.3705,Seattle Seahawks,0.6295,Seattle Seahawks,True
 401872945,2,Indianapolis Colts,Kansas City Chiefs,30,33,0.4892,0.5108,Kansas City Chiefs,0.5108,Kansas City Chiefs,True
 401872947,2,New York Giants,Los Angeles Rams,6,28,0.5142,0.4858,New York Giants,0.5142,Los Angeles Rams,False
 401872948,3,Atlanta Falcons,Green Bay Packers,35,14,0.5604,0.4396,Atlanta Falcons,0.5604,Atlanta Falcons,True
-401872949,3,Carolina Panthers,Cleveland Browns,18,21,0.5329,0.4671,Carolina Panthers,0.5329,Cleveland Browns,False
-401872953,3,Los Angeles Chargers,Buffalo Bills,16,24,0.1855,0.8145,Buffalo Bills,0.8145,Buffalo Bills,True
+401872956,3,Tennessee Titans,New York Giants,7,12,0.3723,0.6277,New York Giants,0.6277,New York Giants,True
 401872952,3,Kansas City Chiefs,Miami Dolphins,24,10,0.5536,0.4464,Kansas City Chiefs,0.5536,Kansas City Chiefs,True
 401872951,3,Houston Texans,Indianapolis Colts,17,19,0.5817,0.4183,Houston Texans,0.5817,Indianapolis Colts,False
-401872956,3,Tennessee Titans,New York Giants,7,12,0.3723,0.6277,New York Giants,0.6277,New York Giants,True
-401872955,3,Seattle Seahawks,Washington Commanders,31,33,0.6049,0.3951,Seattle Seahawks,0.6049,Washington Commanders,False
 401872950,3,Cincinnati Bengals,Pittsburgh Steelers,27,30,0.6278,0.3722,Cincinnati Bengals,0.6278,Pittsburgh Steelers,False
+401872955,3,Seattle Seahawks,Washington Commanders,31,33,0.6049,0.3951,Seattle Seahawks,0.6049,Washington Commanders,False
 401872954,3,New York Jets,Detroit Lions,24,31,0.3702,0.6298,Detroit Lions,0.6298,Detroit Lions,True
+401872949,3,Carolina Panthers,Cleveland Browns,18,21,0.5329,0.4671,Carolina Panthers,0.5329,Cleveland Browns,False
 401872957,3,New England Patriots,Jacksonville Jaguars,6,35,0.4559,0.5441,Jacksonville Jaguars,0.5441,Jacksonville Jaguars,True
-401872959,3,Minnesota Vikings,Tampa Bay Buccaneers,23,16,0.42,0.58,Tampa Bay Buccaneers,0.58,Minnesota Vikings,False
+401872953,3,Los Angeles Chargers,Buffalo Bills,16,24,0.1855,0.8145,Buffalo Bills,0.8145,Buffalo Bills,True
 401872958,3,Arizona Cardinals,San Francisco 49ers,30,36,0.1498,0.8502,San Francisco 49ers,0.8502,San Francisco 49ers,True
+401872959,3,Minnesota Vikings,Tampa Bay Buccaneers,23,16,0.42,0.58,Tampa Bay Buccaneers,0.58,Minnesota Vikings,False
 401872960,3,Baltimore Ravens,Dallas Cowboys,34,31,0.5024,0.4976,Baltimore Ravens,0.5024,Baltimore Ravens,True
 401872961,3,Las Vegas Raiders,New Orleans Saints,35,27,0.3294,0.6706,New Orleans Saints,0.6706,Las Vegas Raiders,False
 401872962,3,Los Angeles Rams,Denver Broncos,26,30,0.5236,0.4764,Los Angeles Rams,0.5236,Denver Broncos,False
 401872963,3,Philadelphia Eagles,Chicago Bears,7,27,0.4219,0.5781,Chicago Bears,0.5781,Chicago Bears,True
 401872964,4,Pittsburgh Steelers,Cleveland Browns,24,27,0.5534,0.4466,Pittsburgh Steelers,0.5534,Cleveland Browns,False
 401872965,4,Indianapolis Colts,Washington Commanders,30,13,0.4339,0.5661,Washington Commanders,0.5661,Indianapolis Colts,False
-401872973,4,Tennessee Titans,Baltimore Ravens,18,24,0.2253,0.7747,Baltimore Ravens,0.7747,Baltimore Ravens,True
-401872971,4,New England Patriots,Buffalo Bills,29,26,0.3832,0.6168,Buffalo Bills,0.6168,New England Patriots,False
+401872967,4,Dallas Cowboys,Houston Texans,34,30,0.5102,0.4898,Dallas Cowboys,0.5102,Dallas Cowboys,True
+401872966,4,Arizona Cardinals,New York Giants,24,36,0.291,0.709,New York Giants,0.709,New York Giants,True
 401872968,4,Green Bay Packers,Tampa Bay Buccaneers,17,14,0.4303,0.5697,Tampa Bay Buccaneers,0.5697,Green Bay Packers,False
 401872969,4,Jacksonville Jaguars,Cincinnati Bengals,22,17,0.4593,0.5407,Cincinnati Bengals,0.5407,Jacksonville Jaguars,False
-401872967,4,Dallas Cowboys,Houston Texans,34,30,0.5102,0.4898,Dallas Cowboys,0.5102,Dallas Cowboys,True
-401872970,4,Los Angeles Rams,Philadelphia Eagles,24,20,0.6759,0.3241,Los Angeles Rams,0.6759,Los Angeles Rams,True
+401872973,4,Tennessee Titans,Baltimore Ravens,18,24,0.2253,0.7747,Baltimore Ravens,0.7747,Baltimore Ravens,True
 401872972,4,New York Jets,Chicago Bears,12,23,0.2579,0.7421,Chicago Bears,0.7421,Chicago Bears,True
-401872966,4,Arizona Cardinals,New York Giants,24,36,0.291,0.709,New York Giants,0.709,New York Giants,True
+401872971,4,New England Patriots,Buffalo Bills,29,26,0.3832,0.6168,Buffalo Bills,0.6168,New England Patriots,False
+401872970,4,Los Angeles Rams,Philadelphia Eagles,24,20,0.6759,0.3241,Los Angeles Rams,0.6759,Los Angeles Rams,True
 401872974,4,Miami Dolphins,Minnesota Vikings,10,15,0.3621,0.6379,Minnesota Vikings,0.6379,Minnesota Vikings,True
-401872975,4,Denver Broncos,San Francisco 49ers,14,24,0.3207,0.6793,San Francisco 49ers,0.6793,San Francisco 49ers,True
-401872977,4,Los Angeles Chargers,Seattle Seahawks,23,30,0.2335,0.7665,Seattle Seahawks,0.7665,Seattle Seahawks,True
 401872976,4,Kansas City Chiefs,Las Vegas Raiders,30,27,0.4371,0.5629,Las Vegas Raiders,0.5629,Kansas City Chiefs,False
+401872977,4,Los Angeles Chargers,Seattle Seahawks,23,30,0.2335,0.7665,Seattle Seahawks,0.7665,Seattle Seahawks,True
+401872975,4,Denver Broncos,San Francisco 49ers,14,24,0.3207,0.6793,San Francisco 49ers,0.6793,San Francisco 49ers,True
 401872978,4,Detroit Lions,Carolina Panthers,26,32,0.603,0.397,Detroit Lions,0.603,Carolina Panthers,False
 401872979,4,Atlanta Falcons,New Orleans Saints,45,24,0.3672,0.6328,New Orleans Saints,0.6328,Atlanta Falcons,False
 401872980,5,Tampa Bay Buccaneers,Dallas Cowboys,24,16,0.3892,0.6108,Dallas Cowboys,0.6108,Tampa Bay Buccaneers,False
 401872981,5,Philadelphia Eagles,Jacksonville Jaguars,17,19,0.2429,0.7571,Jacksonville Jaguars,0.7571,Jacksonville Jaguars,True
-401872983,5,Cleveland Browns,New York Jets,12,17,0.5157,0.4843,Cleveland Browns,0.5157,New York Jets,False
 401872987,5,Minnesota Vikings,New Orleans Saints,23,13,0.541,0.459,Minnesota Vikings,0.541,Minnesota Vikings,True
-401872982,5,Cincinnati Bengals,Miami Dolphins,31,24,0.6907,0.3093,Cincinnati Bengals,0.6907,Cincinnati Bengals,True
 401872984,5,Houston Texans,Tennessee Titans,26,3,0.6383,0.3617,Houston Texans,0.6383,Houston Texans,True
-401872985,5,Indianapolis Colts,Pittsburgh Steelers,22,34,0.3833,0.6167,Pittsburgh Steelers,0.6167,Pittsburgh Steelers,True
-401872990,5,Chicago Bears,Green Bay Packers,7,31,0.708,0.292,Chicago Bears,0.708,Green Bay Packers,False
+401872982,5,Cincinnati Bengals,Miami Dolphins,31,24,0.6907,0.3093,Cincinnati Bengals,0.6907,Cincinnati Bengals,True
 401872986,5,Las Vegas Raiders,New England Patriots,17,45,0.4313,0.5687,New England Patriots,0.5687,New England Patriots,True
+401872985,5,Indianapolis Colts,Pittsburgh Steelers,22,34,0.3833,0.6167,Pittsburgh Steelers,0.6167,Pittsburgh Steelers,True
+401872983,5,Cleveland Browns,New York Jets,12,17,0.5157,0.4843,Cleveland Browns,0.5157,New York Jets,False
+401872990,5,Chicago Bears,Green Bay Packers,7,31,0.708,0.292,Chicago Bears,0.708,Green Bay Packers,False
 401872989,5,Denver Broncos,Los Angeles Chargers,23,17,0.521,0.479,Denver Broncos,0.521,Denver Broncos,True
 401872991,5,Detroit Lions,Arizona Cardinals,45,21,0.61,0.39,Detroit Lions,0.61,Detroit Lions,True
 401872992,5,San Francisco 49ers,Seattle Seahawks,32,29,0.3461,0.6539,Seattle Seahawks,0.6539,San Francisco 49ers,False
@@ -79,13 +79,13 @@ game_id,week,away_team,home_team,away_score,home_score,away_win_probability,home
 401872994,5,Buffalo Bills,Los Angeles Rams,37,34,0.4005,0.5995,Los Angeles Rams,0.5995,Buffalo Bills,False
 401872995,6,Seattle Seahawks,Denver Broncos,14,17,0.6344,0.3656,Seattle Seahawks,0.6344,Denver Broncos,False
 401872996,6,Houston Texans,Jacksonville Jaguars,34,31,0.4254,0.5746,Jacksonville Jaguars,0.5746,Houston Texans,False
-401873002,6,Pittsburgh Steelers,Tampa Bay Buccaneers,26,19,0.56,0.44,Pittsburgh Steelers,0.56,Pittsburgh Steelers,True
-401872997,6,Baltimore Ravens,Cleveland Browns,10,13,0.6877,0.3123,Baltimore Ravens,0.6877,Cleveland Browns,False
-401873003,6,Tennessee Titans,Indianapolis Colts,26,20,0.4182,0.5818,Indianapolis Colts,0.5818,Tennessee Titans,False
-401872998,6,Carolina Panthers,Philadelphia Eagles,25,14,0.6706,0.3294,Carolina Panthers,0.6706,Carolina Panthers,True
-401873001,6,New York Jets,New England Patriots,19,26,0.2741,0.7259,New England Patriots,0.7259,New England Patriots,True
-401873000,6,New Orleans Saints,New York Giants,34,27,0.4458,0.5542,New York Giants,0.5542,New Orleans Saints,False
 401872999,6,Chicago Bears,Atlanta Falcons,31,23,0.4896,0.5104,Atlanta Falcons,0.5104,Chicago Bears,False
+401873001,6,New York Jets,New England Patriots,19,26,0.2741,0.7259,New England Patriots,0.7259,New England Patriots,True
+401872998,6,Carolina Panthers,Philadelphia Eagles,25,14,0.6706,0.3294,Carolina Panthers,0.6706,Carolina Panthers,True
+401873000,6,New Orleans Saints,New York Giants,34,27,0.4458,0.5542,New York Giants,0.5542,New Orleans Saints,False
+401873003,6,Tennessee Titans,Indianapolis Colts,26,20,0.4182,0.5818,Indianapolis Colts,0.5818,Tennessee Titans,False
+401872997,6,Baltimore Ravens,Cleveland Browns,10,13,0.6877,0.3123,Baltimore Ravens,0.6877,Cleveland Browns,False
+401873002,6,Pittsburgh Steelers,Tampa Bay Buccaneers,26,19,0.56,0.44,Pittsburgh Steelers,0.56,Pittsburgh Steelers,True
 401873004,6,Arizona Cardinals,Los Angeles Rams,18,16,0.318,0.682,Los Angeles Rams,0.682,Arizona Cardinals,False
 401873006,6,Los Angeles Chargers,Kansas City Chiefs,6,22,0.1374,0.8626,Kansas City Chiefs,0.8626,Kansas City Chiefs,True
 401873005,6,Buffalo Bills,Las Vegas Raiders,33,30,0.5236,0.4764,Buffalo Bills,0.5236,Buffalo Bills,True
@@ -93,69 +93,69 @@ game_id,week,away_team,home_team,away_score,home_score,away_win_probability,home
 401873008,6,Washington Commanders,San Francisco 49ers,17,23,0.2001,0.7999,San Francisco 49ers,0.7999,San Francisco 49ers,True
 401873010,7,New England Patriots,Chicago Bears,24,30,0.5157,0.4843,New England Patriots,0.5157,Chicago Bears,False
 401873011,7,Pittsburgh Steelers,New Orleans Saints,16,10,0.5732,0.4268,Pittsburgh Steelers,0.5732,Pittsburgh Steelers,True
-401873014,7,Indianapolis Colts,Minnesota Vikings,10,16,0.3802,0.6198,Minnesota Vikings,0.6198,Minnesota Vikings,True
-401873015,7,Miami Dolphins,New York Jets,28,25,0.4258,0.5742,New York Jets,0.5742,Miami Dolphins,False
-401873016,7,New York Giants,Houston Texans,27,21,0.4079,0.5921,Houston Texans,0.5921,New York Giants,False
-401873017,7,San Francisco 49ers,Atlanta Falcons,20,29,0.5267,0.4733,San Francisco 49ers,0.5267,Atlanta Falcons,False
-401873013,7,Cleveland Browns,Tennessee Titans,27,24,0.5957,0.4043,Cleveland Browns,0.5957,Cleveland Browns,True
-401873018,7,Tampa Bay Buccaneers,Carolina Panthers,43,13,0.2783,0.7217,Carolina Panthers,0.7217,Tampa Bay Buccaneers,False
 401873012,7,Cincinnati Bengals,Baltimore Ravens,35,13,0.5214,0.4786,Cincinnati Bengals,0.5214,Cincinnati Bengals,True
+401873013,7,Cleveland Browns,Tennessee Titans,27,24,0.5957,0.4043,Cleveland Browns,0.5957,Cleveland Browns,True
+401873014,7,Indianapolis Colts,Minnesota Vikings,10,16,0.3802,0.6198,Minnesota Vikings,0.6198,Minnesota Vikings,True
+401873017,7,San Francisco 49ers,Atlanta Falcons,20,29,0.5267,0.4733,San Francisco 49ers,0.5267,Atlanta Falcons,False
+401873016,7,New York Giants,Houston Texans,27,21,0.4079,0.5921,Houston Texans,0.5921,New York Giants,False
+401873018,7,Tampa Bay Buccaneers,Carolina Panthers,43,13,0.2783,0.7217,Carolina Panthers,0.7217,Tampa Bay Buccaneers,False
+401873015,7,Miami Dolphins,New York Jets,28,25,0.4258,0.5742,New York Jets,0.5742,Miami Dolphins,False
 401873019,7,Denver Broncos,Arizona Cardinals,30,16,0.5218,0.4782,Denver Broncos,0.5218,Denver Broncos,True
-401873020,7,Green Bay Packers,Detroit Lions,17,20,0.4061,0.5939,Detroit Lions,0.5939,Detroit Lions,True
 401873021,7,Los Angeles Rams,Las Vegas Raiders,35,21,0.5156,0.4844,Los Angeles Rams,0.5156,Los Angeles Rams,True
+401873020,7,Green Bay Packers,Detroit Lions,17,20,0.4061,0.5939,Detroit Lions,0.5939,Detroit Lions,True
 401873022,7,Kansas City Chiefs,Seattle Seahawks,3,20,0.4462,0.5538,Seattle Seahawks,0.5538,Seattle Seahawks,True
 401873009,7,Dallas Cowboys,Philadelphia Eagles,38,21,0.6417,0.3583,Dallas Cowboys,0.6417,Dallas Cowboys,True
 401873023,8,Carolina Panthers,Green Bay Packers,19,27,0.5504,0.4496,Carolina Panthers,0.5504,Green Bay Packers,False
-401873024,8,Arizona Cardinals,Dallas Cowboys,33,30,0.3759,0.6241,Dallas Cowboys,0.6241,Arizona Cardinals,False
-401873025,8,Atlanta Falcons,Tampa Bay Buccaneers,0,16,0.5459,0.4541,Atlanta Falcons,0.5459,Tampa Bay Buccaneers,False
-401873029,8,Las Vegas Raiders,New York Jets,38,33,0.5608,0.4392,Las Vegas Raiders,0.5608,Las Vegas Raiders,True
-401873028,8,Indianapolis Colts,Jacksonville Jaguars,7,42,0.3037,0.6963,Jacksonville Jaguars,0.6963,Jacksonville Jaguars,True
-401873031,8,Tennessee Titans,Cincinnati Bengals,36,43,0.2448,0.7552,Cincinnati Bengals,0.7552,Cincinnati Bengals,True
 401873030,8,Minnesota Vikings,Detroit Lions,15,19,0.4135,0.5865,Detroit Lions,0.5865,Detroit Lions,True
+401873031,8,Tennessee Titans,Cincinnati Bengals,36,43,0.2448,0.7552,Cincinnati Bengals,0.7552,Cincinnati Bengals,True
+401873029,8,Las Vegas Raiders,New York Jets,38,33,0.5608,0.4392,Las Vegas Raiders,0.5608,Las Vegas Raiders,True
 401873026,8,Baltimore Ravens,Buffalo Bills,10,36,0.352,0.648,Buffalo Bills,0.648,Buffalo Bills,True
+401873024,8,Arizona Cardinals,Dallas Cowboys,33,30,0.3759,0.6241,Dallas Cowboys,0.6241,Arizona Cardinals,False
+401873028,8,Indianapolis Colts,Jacksonville Jaguars,7,42,0.3037,0.6963,Jacksonville Jaguars,0.6963,Jacksonville Jaguars,True
+401873025,8,Atlanta Falcons,Tampa Bay Buccaneers,0,16,0.5459,0.4541,Atlanta Falcons,0.5459,Tampa Bay Buccaneers,False
 401873027,8,Cleveland Browns,Pittsburgh Steelers,6,27,0.295,0.705,Pittsburgh Steelers,0.705,Pittsburgh Steelers,True
 401873032,8,Los Angeles Chargers,Los Angeles Rams,9,24,0.2606,0.7394,Los Angeles Rams,0.7394,Los Angeles Rams,True
-401873033,8,Kansas City Chiefs,Denver Broncos,24,28,0.5538,0.4462,Kansas City Chiefs,0.5538,Denver Broncos,False
 401873034,8,New England Patriots,Miami Dolphins,24,19,0.755,0.245,New England Patriots,0.755,New England Patriots,True
+401873033,8,Kansas City Chiefs,Denver Broncos,24,28,0.5538,0.4462,Kansas City Chiefs,0.5538,Denver Broncos,False
 401873035,8,Philadelphia Eagles,Washington Commanders,10,27,0.4162,0.5838,Washington Commanders,0.5838,Washington Commanders,True
 401873036,8,Chicago Bears,Seattle Seahawks,34,17,0.4189,0.5811,Seattle Seahawks,0.5811,Chicago Bears,False
 401873037,9,Jacksonville Jaguars,Baltimore Ravens,33,10,0.6537,0.3463,Jacksonville Jaguars,0.6537,Jacksonville Jaguars,True
 401873038,9,Cincinnati Bengals,Atlanta Falcons,34,17,0.579,0.421,Cincinnati Bengals,0.579,Cincinnati Bengals,True
-401873045,9,New York Jets,Kansas City Chiefs,12,35,0.3181,0.6819,Kansas City Chiefs,0.6819,Kansas City Chiefs,True
+401873039,9,Cleveland Browns,New Orleans Saints,22,23,0.6206,0.3794,Cleveland Browns,0.6206,New Orleans Saints,False
 401873044,9,New York Giants,Philadelphia Eagles,19,11,0.7514,0.2486,New York Giants,0.7514,New York Giants,True
+401873043,9,Los Angeles Rams,Washington Commanders,20,13,0.6098,0.3902,Los Angeles Rams,0.6098,Los Angeles Rams,True
+401873041,9,Denver Broncos,Carolina Panthers,26,21,0.4165,0.5835,Carolina Panthers,0.5835,Denver Broncos,False
+401873045,9,New York Jets,Kansas City Chiefs,12,35,0.3181,0.6819,Kansas City Chiefs,0.6819,Kansas City Chiefs,True
 401873042,9,Detroit Lions,Miami Dolphins,19,9,0.7317,0.2683,Detroit Lions,0.7317,Detroit Lions,True
 401873040,9,Dallas Cowboys,Indianapolis Colts,27,23,0.6345,0.3655,Dallas Cowboys,0.6345,Dallas Cowboys,True
-401873041,9,Denver Broncos,Carolina Panthers,26,21,0.4165,0.5835,Carolina Panthers,0.5835,Denver Broncos,False
-401873043,9,Los Angeles Rams,Washington Commanders,20,13,0.6098,0.3902,Los Angeles Rams,0.6098,Los Angeles Rams,True
-401873039,9,Cleveland Browns,New Orleans Saints,22,23,0.6206,0.3794,Cleveland Browns,0.6206,New Orleans Saints,False
 401873046,9,Houston Texans,Los Angeles Chargers,44,22,0.5998,0.4002,Houston Texans,0.5998,Houston Texans,True
 401873048,9,Arizona Cardinals,Seattle Seahawks,3,17,0.4458,0.5542,Seattle Seahawks,0.5542,Seattle Seahawks,True
-401873047,9,Las Vegas Raiders,San Francisco 49ers,17,38,0.4127,0.5873,San Francisco 49ers,0.5873,San Francisco 49ers,True
 401873049,9,Green Bay Packers,New England Patriots,45,27,0.3979,0.6021,New England Patriots,0.6021,Green Bay Packers,False
+401873047,9,Las Vegas Raiders,San Francisco 49ers,17,38,0.4127,0.5873,San Francisco 49ers,0.5873,San Francisco 49ers,True
 401873050,9,Tampa Bay Buccaneers,Chicago Bears,24,27,0.3695,0.6305,Chicago Bears,0.6305,Chicago Bears,True
 401873051,9,Buffalo Bills,Minnesota Vikings,23,6,0.5013,0.4987,Buffalo Bills,0.5013,Buffalo Bills,True
 401873052,10,Washington Commanders,New York Giants,24,21,0.3102,0.6898,New York Giants,0.6898,Washington Commanders,False
 401873053,10,New England Patriots,Detroit Lions,10,35,0.4404,0.5596,Detroit Lions,0.5596,Detroit Lions,True
-401873059,10,Miami Dolphins,Indianapolis Colts,22,24,0.4902,0.5098,Indianapolis Colts,0.5098,Indianapolis Colts,True
-401873057,10,Jacksonville Jaguars,Tennessee Titans,40,23,0.6398,0.3602,Jacksonville Jaguars,0.6398,Jacksonville Jaguars,True
-401873054,10,Buffalo Bills,New York Jets,31,12,0.6186,0.3814,Buffalo Bills,0.6186,Buffalo Bills,True
-401873058,10,Kansas City Chiefs,Atlanta Falcons,35,13,0.6851,0.3149,Kansas City Chiefs,0.6851,Kansas City Chiefs,True
-401873056,10,Houston Texans,Cleveland Browns,24,27,0.6788,0.3212,Houston Texans,0.6788,Cleveland Browns,False
 401873055,10,Carolina Panthers,New Orleans Saints,20,17,0.5404,0.4596,Carolina Panthers,0.5404,Carolina Panthers,True
+401873057,10,Jacksonville Jaguars,Tennessee Titans,40,23,0.6398,0.3602,Jacksonville Jaguars,0.6398,Jacksonville Jaguars,True
+401873059,10,Miami Dolphins,Indianapolis Colts,22,24,0.4902,0.5098,Indianapolis Colts,0.5098,Indianapolis Colts,True
+401873056,10,Houston Texans,Cleveland Browns,24,27,0.6788,0.3212,Houston Texans,0.6788,Cleveland Browns,False
+401873054,10,Buffalo Bills,New York Jets,31,12,0.6186,0.3814,Buffalo Bills,0.6186,Buffalo Bills,True
 401873060,10,Minnesota Vikings,Green Bay Packers,30,10,0.3265,0.6735,Green Bay Packers,0.6735,Minnesota Vikings,False
+401873058,10,Kansas City Chiefs,Atlanta Falcons,35,13,0.6851,0.3149,Kansas City Chiefs,0.6851,Kansas City Chiefs,True
 401873061,10,Los Angeles Rams,Arizona Cardinals,34,6,0.6676,0.3324,Los Angeles Rams,0.6676,Los Angeles Rams,True
 401873062,10,Seattle Seahawks,Las Vegas Raiders,21,13,0.5535,0.4465,Seattle Seahawks,0.5535,Seattle Seahawks,True
 401873063,10,San Francisco 49ers,Dallas Cowboys,46,40,0.5224,0.4776,San Francisco 49ers,0.5224,San Francisco 49ers,True
 401873064,10,Pittsburgh Steelers,Cincinnati Bengals,18,38,0.3914,0.6086,Cincinnati Bengals,0.6086,Cincinnati Bengals,True
 401873065,10,Los Angeles Chargers,Baltimore Ravens,23,20,0.4567,0.5433,Baltimore Ravens,0.5433,Los Angeles Chargers,False
 401873066,11,Indianapolis Colts,Houston Texans,3,26,0.2005,0.7995,Houston Texans,0.7995,Houston Texans,True
-401873076,11,Pittsburgh Steelers,Philadelphia Eagles,16,19,0.5224,0.4776,Pittsburgh Steelers,0.5224,Philadelphia Eagles,False
-401873072,11,Tampa Bay Buccaneers,Detroit Lions,21,31,0.3842,0.6158,Detroit Lions,0.6158,Detroit Lions,True
-401873071,11,New Orleans Saints,Chicago Bears,13,21,0.2343,0.7657,Chicago Bears,0.7657,Chicago Bears,True
 401873067,11,Arizona Cardinals,Kansas City Chiefs,7,34,0.2571,0.7429,Kansas City Chiefs,0.7429,Kansas City Chiefs,True
+401873071,11,New Orleans Saints,Chicago Bears,13,21,0.2343,0.7657,Chicago Bears,0.7657,Chicago Bears,True
+401873070,11,Miami Dolphins,Buffalo Bills,9,26,0.1562,0.8438,Buffalo Bills,0.8438,Buffalo Bills,True
+401873072,11,Tampa Bay Buccaneers,Detroit Lions,21,31,0.3842,0.6158,Detroit Lions,0.6158,Detroit Lions,True
 401873073,11,Tennessee Titans,Dallas Cowboys,30,51,0.381,0.619,Dallas Cowboys,0.619,Dallas Cowboys,True
 401873068,11,Baltimore Ravens,Carolina Panthers,33,35,0.3734,0.6266,Carolina Panthers,0.6266,Carolina Panthers,True
-401873070,11,Miami Dolphins,Buffalo Bills,9,26,0.1562,0.8438,Buffalo Bills,0.8438,Buffalo Bills,True
+401873076,11,Pittsburgh Steelers,Philadelphia Eagles,16,19,0.5224,0.4776,Pittsburgh Steelers,0.5224,Philadelphia Eagles,False
 401873074,11,New York Jets,Los Angeles Chargers,27,24,0.5771,0.4229,New York Jets,0.5771,New York Jets,True
 401873069,11,Jacksonville Jaguars,New York Giants,18,23,0.5289,0.4711,Jacksonville Jaguars,0.5289,New York Giants,False
 401873075,11,Las Vegas Raiders,Denver Broncos,24,38,0.3982,0.6018,Denver Broncos,0.6018,Denver Broncos,True
@@ -166,44 +166,57 @@ game_id,week,away_team,home_team,away_score,home_score,away_win_probability,home
 401873080,12,Philadelphia Eagles,Dallas Cowboys,39,38,0.2532,0.7468,Dallas Cowboys,0.7468,Philadelphia Eagles,False
 401873082,12,Kansas City Chiefs,Buffalo Bills,10,13,0.2905,0.7095,Buffalo Bills,0.7095,Buffalo Bills,True
 401873083,12,Denver Broncos,Pittsburgh Steelers,5,27,0.4978,0.5022,Pittsburgh Steelers,0.5022,Pittsburgh Steelers,True
-401873088,12,New York Giants,Indianapolis Colts,34,30,0.7624,0.2376,New York Giants,0.7624,New York Giants,True
 401873087,12,New Orleans Saints,Cincinnati Bengals,9,19,0.2146,0.7854,Cincinnati Bengals,0.7854,Cincinnati Bengals,True
-401873089,12,New York Jets,Miami Dolphins,23,12,0.5525,0.4475,New York Jets,0.5525,New York Jets,True
 401873090,12,Tennessee Titans,Jacksonville Jaguars,20,37,0.3285,0.6715,Jacksonville Jaguars,0.6715,Jacksonville Jaguars,True
-401873084,12,Atlanta Falcons,Minnesota Vikings,14,28,0.426,0.574,Minnesota Vikings,0.574,Minnesota Vikings,True
 401873085,12,Baltimore Ravens,Houston Texans,23,26,0.2109,0.7891,Houston Texans,0.7891,Houston Texans,True
+401873089,12,New York Jets,Miami Dolphins,23,12,0.5525,0.4475,New York Jets,0.5525,New York Jets,True
+401873084,12,Atlanta Falcons,Minnesota Vikings,14,28,0.426,0.574,Minnesota Vikings,0.574,Minnesota Vikings,True
+401873088,12,New York Giants,Indianapolis Colts,34,30,0.7624,0.2376,New York Giants,0.7624,New York Giants,True
 401873093,12,New England Patriots,Los Angeles Chargers,35,10,0.5043,0.4957,New England Patriots,0.5043,New England Patriots,True
-401873091,12,Seattle Seahawks,San Francisco 49ers,17,20,0.3872,0.6128,San Francisco 49ers,0.6128,San Francisco 49ers,True
 401873092,12,Washington Commanders,Arizona Cardinals,27,17,0.6791,0.3209,Washington Commanders,0.6791,Washington Commanders,True
+401873091,12,Seattle Seahawks,San Francisco 49ers,17,20,0.3872,0.6128,San Francisco 49ers,0.6128,San Francisco 49ers,True
 401873086,12,Las Vegas Raiders,Cleveland Browns,16,13,0.3724,0.6276,Cleveland Browns,0.6276,Las Vegas Raiders,False
 401873094,12,Carolina Panthers,Tampa Bay Buccaneers,38,20,0.4408,0.5592,Tampa Bay Buccaneers,0.5592,Carolina Panthers,False
 401873096,13,Kansas City Chiefs,Los Angeles Rams,17,10,0.3294,0.6706,Los Angeles Rams,0.6706,Kansas City Chiefs,False
-401873097,13,Cincinnati Bengals,Cleveland Browns,10,27,0.634,0.366,Cincinnati Bengals,0.634,Cleveland Browns,False
 401873095,13,San Francisco 49ers,New York Giants,33,23,0.4591,0.5409,New York Giants,0.5409,San Francisco 49ers,False
 401873101,13,Los Angeles Chargers,Tampa Bay Buccaneers,12,20,0.345,0.655,Tampa Bay Buccaneers,0.655,Tampa Bay Buccaneers,True
-401873099,13,Green Bay Packers,New Orleans Saints,33,20,0.6117,0.3883,Green Bay Packers,0.6117,Green Bay Packers,True
-401873102,13,Washington Commanders,Tennessee Titans,20,27,0.5677,0.4323,Washington Commanders,0.5677,Tennessee Titans,False
 401873100,13,Jacksonville Jaguars,Chicago Bears,9,27,0.4703,0.5297,Chicago Bears,0.5297,Chicago Bears,True
+401873097,13,Cincinnati Bengals,Cleveland Browns,10,27,0.634,0.366,Cincinnati Bengals,0.634,Cleveland Browns,False
+401873102,13,Washington Commanders,Tennessee Titans,20,27,0.5677,0.4323,Washington Commanders,0.5677,Tennessee Titans,False
+401873099,13,Green Bay Packers,New Orleans Saints,33,20,0.6117,0.3883,Green Bay Packers,0.6117,Green Bay Packers,True
 401873098,13,Detroit Lions,Atlanta Falcons,20,12,0.7649,0.2351,Detroit Lions,0.7649,Detroit Lions,True
 401873104,13,Philadelphia Eagles,Arizona Cardinals,38,39,0.5579,0.4421,Philadelphia Eagles,0.5579,Arizona Cardinals,False
 401873103,13,Miami Dolphins,Denver Broncos,10,41,0.3011,0.6989,Denver Broncos,0.6989,Denver Broncos,True
-401873105,13,Buffalo Bills,New England Patriots,24,26,0.5906,0.4094,Buffalo Bills,0.5906,New England Patriots,False
 401873106,13,Carolina Panthers,Minnesota Vikings,17,30,0.6508,0.3492,Carolina Panthers,0.6508,Minnesota Vikings,False
+401873105,13,Buffalo Bills,New England Patriots,24,26,0.5906,0.4094,Buffalo Bills,0.5906,New England Patriots,False
 401873107,13,Houston Texans,Pittsburgh Steelers,10,13,0.5981,0.4019,Houston Texans,0.5981,Pittsburgh Steelers,False
 401873108,13,Dallas Cowboys,Seattle Seahawks,10,36,0.4077,0.5923,Seattle Seahawks,0.5923,Seattle Seahawks,True
 401873109,14,Minnesota Vikings,New England Patriots,10,9,0.5347,0.4653,Minnesota Vikings,0.5347,Minnesota Vikings,True
-401873119,14,Kansas City Chiefs,Cincinnati Bengals,20,30,0.5342,0.4658,Kansas City Chiefs,0.5342,Cincinnati Bengals,False
-401873113,14,Houston Texans,Washington Commanders,19,22,0.5718,0.4282,Houston Texans,0.5718,Washington Commanders,False
-401873112,14,Denver Broncos,New York Jets,24,22,0.4929,0.5071,New York Jets,0.5071,Denver Broncos,False
-401873116,14,Tampa Bay Buccaneers,Baltimore Ravens,33,32,0.5791,0.4209,Tampa Bay Buccaneers,0.5791,Tampa Bay Buccaneers,True
-401873110,14,Atlanta Falcons,Cleveland Browns,13,27,0.3866,0.6134,Cleveland Browns,0.6134,Cleveland Browns,True
-401873111,14,Chicago Bears,Miami Dolphins,29,23,0.754,0.246,Chicago Bears,0.754,Chicago Bears,True
-401873114,14,Indianapolis Colts,Philadelphia Eagles,27,0,0.4612,0.5388,Philadelphia Eagles,0.5388,Indianapolis Colts,False
 401873117,14,Tennessee Titans,Detroit Lions,24,31,0.3231,0.6769,Detroit Lions,0.6769,Detroit Lions,True
+401873116,14,Tampa Bay Buccaneers,Baltimore Ravens,33,32,0.5791,0.4209,Tampa Bay Buccaneers,0.5791,Tampa Bay Buccaneers,True
+401873113,14,Houston Texans,Washington Commanders,19,22,0.5718,0.4282,Houston Texans,0.5718,Washington Commanders,False
 401873115,14,New Orleans Saints,Carolina Panthers,35,52,0.2419,0.7581,Carolina Panthers,0.7581,Carolina Panthers,True
+401873112,14,Denver Broncos,New York Jets,24,22,0.4929,0.5071,New York Jets,0.5071,Denver Broncos,False
+401873114,14,Indianapolis Colts,Philadelphia Eagles,27,0,0.4612,0.5388,Philadelphia Eagles,0.5388,Indianapolis Colts,False
+401873111,14,Chicago Bears,Miami Dolphins,29,23,0.754,0.246,Chicago Bears,0.754,Chicago Bears,True
+401873110,14,Atlanta Falcons,Cleveland Browns,13,27,0.3866,0.6134,Cleveland Browns,0.6134,Cleveland Browns,True
+401873119,14,Kansas City Chiefs,Cincinnati Bengals,20,30,0.5342,0.4658,Kansas City Chiefs,0.5342,Cincinnati Bengals,False
 401873118,14,Los Angeles Chargers,Las Vegas Raiders,41,18,0.4664,0.5336,Las Vegas Raiders,0.5336,Los Angeles Chargers,False
 401873121,14,New York Giants,Seattle Seahawks,10,38,0.4804,0.5196,Seattle Seahawks,0.5196,Seattle Seahawks,True
 401873120,14,Los Angeles Rams,San Francisco 49ers,12,27,0.3991,0.6009,San Francisco 49ers,0.6009,San Francisco 49ers,True
 401873122,14,Buffalo Bills,Green Bay Packers,40,37,0.4586,0.5414,Green Bay Packers,0.5414,Buffalo Bills,False
 401873123,14,Pittsburgh Steelers,Jacksonville Jaguars,9,27,0.3076,0.6924,Jacksonville Jaguars,0.6924,Jacksonville Jaguars,True
 401873124,15,San Francisco 49ers,Los Angeles Chargers,31,21,0.6486,0.3514,San Francisco 49ers,0.6486,San Francisco 49ers,True
+401873125,15,Seattle Seahawks,Philadelphia Eagles,25,17,0.5858,0.4142,Seattle Seahawks,0.5858,Seattle Seahawks,True
+401873126,15,Chicago Bears,Buffalo Bills,28,34,0.5179,0.4821,Chicago Bears,0.5179,Buffalo Bills,False
+401873132,15,Jacksonville Jaguars,Houston Texans,16,10,0.5355,0.4645,Jacksonville Jaguars,0.5355,Jacksonville Jaguars,True
+401873129,15,Cincinnati Bengals,Carolina Panthers,20,45,0.3501,0.6499,Carolina Panthers,0.6499,Carolina Panthers,True
+401873131,15,Indianapolis Colts,Tennessee Titans,14,20,0.4866,0.5134,Tennessee Titans,0.5134,Tennessee Titans,True
+401873127,15,Atlanta Falcons,Washington Commanders,22,21,0.3346,0.6654,Washington Commanders,0.6654,Atlanta Falcons,False
+401873134,15,New Orleans Saints,Tampa Bay Buccaneers,32,20,0.3835,0.6165,Tampa Bay Buccaneers,0.6165,New Orleans Saints,False
+401873133,15,Miami Dolphins,Green Bay Packers,7,28,0.3521,0.6479,Green Bay Packers,0.6479,Green Bay Packers,True
+401873130,15,Cleveland Browns,New York Giants,13,21,0.6482,0.3518,Cleveland Browns,0.6482,New York Giants,False
+401873135,15,New York Jets,Arizona Cardinals,35,14,0.5528,0.4472,New York Jets,0.5528,New York Jets,True
+401873137,15,Denver Broncos,Las Vegas Raiders,31,30,0.7262,0.2738,Denver Broncos,0.7262,Denver Broncos,True
+401873136,15,Dallas Cowboys,Los Angeles Rams,23,30,0.3657,0.6343,Los Angeles Rams,0.6343,Los Angeles Rams,True
+401873138,15,Detroit Lions,Minnesota Vikings,27,24,0.3192,0.6808,Minnesota Vikings,0.6808,Detroit Lions,False
