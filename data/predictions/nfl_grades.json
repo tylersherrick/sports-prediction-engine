@@ -678,5 +678,39 @@
         "edge": 0.4
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873139",
+    "recorded_at": "2026-12-21T22:17:01.107769+00:00",
+    "game_date": "2026-12-22T01:15:00+00:00",
+    "home_team": "Kansas City Chiefs",
+    "away_team": "New England Patriots",
+    "home_score": 20,
+    "away_score": 23,
+    "actual_total": 43,
+    "grades": {
+      "moneyline": {
+        "pick": "Kansas City Chiefs",
+        "result": "LOSS",
+        "probability": 0.609,
+        "market_odds": -620
+      },
+      "spread": {
+        "pick": "New England Patriots",
+        "line": 10.5,
+        "result": "WIN",
+        "model_team": "Kansas City Chiefs",
+        "model_line": -4.5,
+        "edge": 6.0
+      },
+      "total": {
+        "pick": "OVER",
+        "line": 36.5,
+        "model_total": 47.7,
+        "result": "WIN",
+        "edge": 11.2
+      }
+    }
   }
 ]
