@@ -28207,3 +28207,13 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401892976,2027,2026-12-21,6,Edmonton Oilers,EDM,Anaheim Ducks,home,0,0,1,1,2,1,3,2,1
 401892977,2027,2026-12-21,124292,Seattle Kraken,SEA,Colorado Avalanche,away,2,1,0,2,2,1,4,4,0
 401892977,2027,2026-12-21,17,Colorado Avalanche,COL,Seattle Kraken,home,1,2,2,0,1,2,4,4,0
+401892978,2027,2026-12-21,23,Washington Capitals,WSH,Toronto Maple Leafs,away,0,0,2,0,1,0,3,0,3
+401892978,2027,2026-12-21,21,Toronto Maple Leafs,TOR,Washington Capitals,home,0,0,0,2,0,1,0,3,-3
+401892979,2027,2026-12-22,19,St. Louis Blues,STL,Florida Panthers,away,3,2,1,2,3,1,7,5,2
+401892979,2027,2026-12-22,26,Florida Panthers,FLA,St. Louis Blues,home,2,3,2,1,1,3,5,7,-2
+401892980,2027,2026-12-22,29,Columbus Blue Jackets,CBJ,Philadelphia Flyers,away,0,1,1,2,2,0,3,3,0
+401892980,2027,2026-12-22,15,Philadelphia Flyers,PHI,Columbus Blue Jackets,home,1,0,2,1,0,2,3,3,0
+401892981,2027,2026-12-22,129764,Utah Mammoth,UTA,Vancouver Canucks,away,0,1,0,2,1,2,1,5,-4
+401892981,2027,2026-12-22,22,Vancouver Canucks,VAN,Utah Mammoth,home,1,0,2,0,2,1,5,1,4
+401892982,2027,2026-12-22,7,Carolina Hurricanes,CAR,Vegas Golden Knights,away,0,3,0,0,1,1,1,4,-3
+401892982,2027,2026-12-22,37,Vegas Golden Knights,VGK,Carolina Hurricanes,home,3,0,0,0,1,1,4,1,3

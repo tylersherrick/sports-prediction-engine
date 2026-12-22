@@ -583,3 +583,8 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401892975,2027,New York Rangers,New York Islanders,3,4,0.4511,0.5489,New York Islanders,0.5489,New York Islanders,True
 401892976,2027,Anaheim Ducks,Edmonton Oilers,2,3,0.4346,0.5654,Edmonton Oilers,0.5654,Edmonton Oilers,True
 401892977,2027,Seattle Kraken,Colorado Avalanche,4,5,0.2871,0.7129,Colorado Avalanche,0.7129,Colorado Avalanche,True
+401892978,2027,Washington Capitals,Toronto Maple Leafs,3,0,0.5979,0.4021,Washington Capitals,0.5979,Washington Capitals,True
+401892979,2027,St. Louis Blues,Florida Panthers,7,5,0.3476,0.6524,Florida Panthers,0.6524,St. Louis Blues,False
+401892980,2027,Columbus Blue Jackets,Philadelphia Flyers,4,3,0.4183,0.5817,Philadelphia Flyers,0.5817,Columbus Blue Jackets,False
+401892981,2027,Utah Mammoth,Vancouver Canucks,1,5,0.5716,0.4284,Utah Mammoth,0.5716,Vancouver Canucks,False
+401892982,2027,Carolina Hurricanes,Vegas Golden Knights,1,4,0.5448,0.4552,Carolina Hurricanes,0.5448,Vegas Golden Knights,False
