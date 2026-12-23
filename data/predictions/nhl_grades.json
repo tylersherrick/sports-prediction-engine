@@ -1187,5 +1187,324 @@
         "absolute_error": 1.03
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892983",
+    "recorded_at": "2026-12-22T20:37:07.051648+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "Tampa Bay Lightning",
+    "away_team": "St. Louis Blues",
+    "home_score": 1,
+    "away_score": 2,
+    "actual_total": 3,
+    "grades": {
+      "moneyline": {
+        "pick": "Tampa Bay Lightning",
+        "result": "LOSS",
+        "probability": 0.611,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.86,
+        "actual_home_margin": -1,
+        "absolute_error": 1.86
+      },
+      "total_model": {
+        "predicted_total": 5.91,
+        "actual_total": 3,
+        "absolute_error": 2.91
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892984",
+    "recorded_at": "2026-12-22T20:37:08.289398+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "New York Islanders",
+    "away_team": "Boston Bruins",
+    "home_score": 5,
+    "away_score": 2,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Islanders",
+        "result": "WIN",
+        "probability": 0.536,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.07,
+        "actual_home_margin": 3,
+        "absolute_error": 3.07
+      },
+      "total_model": {
+        "predicted_total": 5.99,
+        "actual_total": 7,
+        "absolute_error": 1.01
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892985",
+    "recorded_at": "2026-12-22T20:37:09.581245+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "New York Rangers",
+    "away_team": "New Jersey Devils",
+    "home_score": 3,
+    "away_score": 2,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Rangers",
+        "result": "WIN",
+        "probability": 0.579,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.27,
+        "actual_home_margin": 1,
+        "absolute_error": 0.73
+      },
+      "total_model": {
+        "predicted_total": 5.8,
+        "actual_total": 5,
+        "absolute_error": 0.8
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892986",
+    "recorded_at": "2026-12-22T20:37:10.756697+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Buffalo Sabres",
+    "home_score": 3,
+    "away_score": 4,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Pittsburgh Penguins",
+        "result": "LOSS",
+        "probability": 0.545,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.21,
+        "actual_home_margin": -1,
+        "absolute_error": 1.21
+      },
+      "total_model": {
+        "predicted_total": 5.99,
+        "actual_total": 7,
+        "absolute_error": 1.01
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892987",
+    "recorded_at": "2026-12-22T20:37:12.068421+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "Columbus Blue Jackets",
+    "away_team": "Montreal Canadiens",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Columbus Blue Jackets",
+        "result": "WIN",
+        "probability": 0.619,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.46,
+        "actual_home_margin": 1,
+        "absolute_error": 0.54
+      },
+      "total_model": {
+        "predicted_total": 6.27,
+        "actual_total": 7,
+        "absolute_error": 0.73
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892988",
+    "recorded_at": "2026-12-22T20:37:13.351143+00:00",
+    "game_date": "2026-12-23T00:00:00+00:00",
+    "home_team": "Detroit Red Wings",
+    "away_team": "Toronto Maple Leafs",
+    "home_score": 6,
+    "away_score": 3,
+    "actual_total": 9,
+    "grades": {
+      "moneyline": {
+        "pick": "Detroit Red Wings",
+        "result": "WIN",
+        "probability": 0.57,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.4,
+        "actual_home_margin": 3,
+        "absolute_error": 2.6
+      },
+      "total_model": {
+        "predicted_total": 6.0,
+        "actual_total": 9,
+        "absolute_error": 3.0
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892989",
+    "recorded_at": "2026-12-22T20:37:14.594694+00:00",
+    "game_date": "2026-12-23T01:00:00+00:00",
+    "home_team": "Nashville Predators",
+    "away_team": "Winnipeg Jets",
+    "home_score": 2,
+    "away_score": 3,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Nashville Predators",
+        "result": "LOSS",
+        "probability": 0.528,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.02,
+        "actual_home_margin": -1,
+        "absolute_error": 1.02
+      },
+      "total_model": {
+        "predicted_total": 5.86,
+        "actual_total": 5,
+        "absolute_error": 0.86
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892990",
+    "recorded_at": "2026-12-22T20:37:15.789747+00:00",
+    "game_date": "2026-12-23T01:00:00+00:00",
+    "home_team": "Dallas Stars",
+    "away_team": "Calgary Flames",
+    "home_score": 5,
+    "away_score": 2,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Dallas Stars",
+        "result": "WIN",
+        "probability": 0.647,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.52,
+        "actual_home_margin": 3,
+        "absolute_error": 2.48
+      },
+      "total_model": {
+        "predicted_total": 5.78,
+        "actual_total": 7,
+        "absolute_error": 1.22
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892991",
+    "recorded_at": "2026-12-22T20:37:17.092733+00:00",
+    "game_date": "2026-12-23T01:00:00+00:00",
+    "home_team": "Minnesota Wild",
+    "away_team": "Los Angeles Kings",
+    "home_score": 3,
+    "away_score": 9,
+    "actual_total": 12,
+    "grades": {
+      "moneyline": {
+        "pick": "Minnesota Wild",
+        "result": "LOSS",
+        "probability": 0.611,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.7,
+        "actual_home_margin": -6,
+        "absolute_error": 6.7
+      },
+      "total_model": {
+        "predicted_total": 5.87,
+        "actual_total": 12,
+        "absolute_error": 6.13
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892993",
+    "recorded_at": "2026-12-22T20:37:18.270052+00:00",
+    "game_date": "2026-12-23T02:30:00+00:00",
+    "home_team": "Anaheim Ducks",
+    "away_team": "Vegas Golden Knights",
+    "home_score": 3,
+    "away_score": 1,
+    "actual_total": 4,
+    "grades": {
+      "moneyline": {
+        "pick": "Vegas Golden Knights",
+        "result": "LOSS",
+        "probability": 0.509,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.05,
+        "actual_home_margin": 2,
+        "absolute_error": 1.95
+      },
+      "total_model": {
+        "predicted_total": 5.88,
+        "actual_total": 4,
+        "absolute_error": 1.88
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401892992",
+    "recorded_at": "2026-12-22T20:37:19.592319+00:00",
+    "game_date": "2026-12-23T02:40:00+00:00",
+    "home_team": "Seattle Kraken",
+    "away_team": "San Jose Sharks",
+    "home_score": 2,
+    "away_score": 5,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Seattle Kraken",
+        "result": "LOSS",
+        "probability": 0.561,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.47,
+        "actual_home_margin": -3,
+        "absolute_error": 3.47
+      },
+      "total_model": {
+        "predicted_total": 5.96,
+        "actual_total": 7,
+        "absolute_error": 1.04
+      }
+    }
   }
 ]
