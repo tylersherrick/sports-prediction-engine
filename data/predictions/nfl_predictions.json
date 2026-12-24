@@ -964,5 +964,51 @@
         "edge": 11.2
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873140",
+    "recorded_at": "2026-12-24T20:21:23.536821+00:00",
+    "game_date": "2026-12-25T01:15:00+00:00",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Houston Texans",
+    "prediction": {
+      "game_id": "401873140",
+      "game_date": "2026-12-25T01:15:00+00:00",
+      "away_team": "Houston Texans",
+      "home_team": "Philadelphia Eagles",
+      "away_abbreviation": "HOU",
+      "home_abbreviation": "PHI",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Houston Texans",
+        "probability": 0.579,
+        "fair_odds": -138,
+        "market_odds": -294,
+        "market_breakeven_probability": 0.746,
+        "value_pick": "Philadelphia Eagles",
+        "value_model_probability": 0.421,
+        "value_fair_odds": 138,
+        "value_market_odds": 240,
+        "value_breakeven_probability": 0.294,
+        "value_edge": 0.127,
+        "expected_value": 0.431
+      },
+      "spread": {
+        "model_team": "Philadelphia Eagles",
+        "model_line": -0.5,
+        "market_team": "Houston Texans",
+        "market_line": -6.5,
+        "edge_team": "Philadelphia Eagles",
+        "edge": 7.0
+      },
+      "total": {
+        "model_total": 40.6,
+        "market_total": 35.5,
+        "lean": "over",
+        "edge": 5.1
+      }
+    }
   }
 ]
