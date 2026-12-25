@@ -1010,5 +1010,97 @@
         "edge": 5.1
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873142",
+    "recorded_at": "2026-12-25T20:18:02.037194+00:00",
+    "game_date": "2026-12-25T21:30:00+00:00",
+    "home_team": "Denver Broncos",
+    "away_team": "Buffalo Bills",
+    "prediction": {
+      "game_id": "401873142",
+      "game_date": "2026-12-25T21:30:00+00:00",
+      "away_team": "Buffalo Bills",
+      "home_team": "Denver Broncos",
+      "away_abbreviation": "BUF",
+      "home_abbreviation": "DEN",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Buffalo Bills",
+        "probability": 0.654,
+        "fair_odds": -189,
+        "market_odds": -167,
+        "market_breakeven_probability": 0.625,
+        "value_pick": "Buffalo Bills",
+        "value_model_probability": 0.654,
+        "value_fair_odds": -189,
+        "value_market_odds": -167,
+        "value_breakeven_probability": 0.625,
+        "value_edge": 0.028,
+        "expected_value": 0.045
+      },
+      "spread": {
+        "model_team": "Buffalo Bills",
+        "model_line": -2.3,
+        "market_team": "Buffalo Bills",
+        "market_line": -3.0,
+        "edge_team": "Denver Broncos",
+        "edge": 0.7
+      },
+      "total": {
+        "model_total": 42.7,
+        "market_total": 53.5,
+        "lean": "under",
+        "edge": 10.8
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873143",
+    "recorded_at": "2026-12-25T20:18:02.204546+00:00",
+    "game_date": "2026-12-26T01:15:00+00:00",
+    "home_team": "Seattle Seahawks",
+    "away_team": "Los Angeles Rams",
+    "prediction": {
+      "game_id": "401873143",
+      "game_date": "2026-12-26T01:15:00+00:00",
+      "away_team": "Los Angeles Rams",
+      "home_team": "Seattle Seahawks",
+      "away_abbreviation": "LAR",
+      "home_abbreviation": "SEA",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Seattle Seahawks",
+        "probability": 0.676,
+        "fair_odds": -209,
+        "market_odds": -196,
+        "market_breakeven_probability": 0.662,
+        "value_pick": "Seattle Seahawks",
+        "value_model_probability": 0.676,
+        "value_fair_odds": -209,
+        "value_market_odds": -196,
+        "value_breakeven_probability": 0.662,
+        "value_edge": 0.014,
+        "expected_value": 0.021
+      },
+      "spread": {
+        "model_team": "Seattle Seahawks",
+        "model_line": -6.5,
+        "market_team": "Seattle Seahawks",
+        "market_line": -3.5,
+        "edge_team": "Seattle Seahawks",
+        "edge": 3.0
+      },
+      "total": {
+        "model_total": 49.1,
+        "market_total": 38.5,
+        "lean": "over",
+        "edge": 10.6
+      }
+    }
   }
 ]
