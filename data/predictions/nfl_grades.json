@@ -712,5 +712,39 @@
         "edge": 11.2
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873140",
+    "recorded_at": "2026-12-24T20:21:23.536821+00:00",
+    "game_date": "2026-12-25T01:15:00+00:00",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Houston Texans",
+    "home_score": 13,
+    "away_score": 17,
+    "actual_total": 30,
+    "grades": {
+      "moneyline": {
+        "pick": "Houston Texans",
+        "result": "WIN",
+        "probability": 0.579,
+        "market_odds": -294
+      },
+      "spread": {
+        "pick": "Philadelphia Eagles",
+        "line": 6.5,
+        "result": "WIN",
+        "model_team": "Philadelphia Eagles",
+        "model_line": -0.5,
+        "edge": 7.0
+      },
+      "total": {
+        "pick": "OVER",
+        "line": 35.5,
+        "model_total": 40.6,
+        "result": "LOSS",
+        "edge": 5.1
+      }
+    }
   }
 ]
