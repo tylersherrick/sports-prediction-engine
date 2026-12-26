@@ -1102,5 +1102,97 @@
         "edge": 10.6
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873145",
+    "recorded_at": "2026-12-26T19:10:25.012949+00:00",
+    "game_date": "2026-12-26T21:30:00+00:00",
+    "home_team": "Indianapolis Colts",
+    "away_team": "Cincinnati Bengals",
+    "prediction": {
+      "game_id": "401873145",
+      "game_date": "2026-12-26T21:30:00+00:00",
+      "away_team": "Cincinnati Bengals",
+      "home_team": "Indianapolis Colts",
+      "away_abbreviation": "CIN",
+      "home_abbreviation": "IND",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Cincinnati Bengals",
+        "probability": 0.586,
+        "fair_odds": -141,
+        "market_odds": -473,
+        "market_breakeven_probability": 0.825,
+        "value_pick": "Indianapolis Colts",
+        "value_model_probability": 0.414,
+        "value_fair_odds": 141,
+        "value_market_odds": 366,
+        "value_breakeven_probability": 0.215,
+        "value_edge": 0.2,
+        "expected_value": 0.931
+      },
+      "spread": {
+        "model_team": "Cincinnati Bengals",
+        "model_line": -3.2,
+        "market_team": "Cincinnati Bengals",
+        "market_line": -9.5,
+        "edge_team": "Indianapolis Colts",
+        "edge": 6.3
+      },
+      "total": {
+        "model_total": 46.3,
+        "market_total": 53.5,
+        "lean": "under",
+        "edge": 7.2
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873147",
+    "recorded_at": "2026-12-26T19:10:25.248625+00:00",
+    "game_date": "2026-12-27T01:00:00+00:00",
+    "home_team": "Minnesota Vikings",
+    "away_team": "Washington Commanders",
+    "prediction": {
+      "game_id": "401873147",
+      "game_date": "2026-12-27T01:00:00+00:00",
+      "away_team": "Washington Commanders",
+      "home_team": "Minnesota Vikings",
+      "away_abbreviation": "WSH",
+      "home_abbreviation": "MIN",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Minnesota Vikings",
+        "probability": 0.659,
+        "fair_odds": -193,
+        "market_odds": -329,
+        "market_breakeven_probability": 0.767,
+        "value_pick": "Washington Commanders",
+        "value_model_probability": 0.341,
+        "value_fair_odds": 193,
+        "value_market_odds": 266,
+        "value_breakeven_probability": 0.273,
+        "value_edge": 0.068,
+        "expected_value": 0.249
+      },
+      "spread": {
+        "model_team": "Minnesota Vikings",
+        "model_line": -5.3,
+        "market_team": "Minnesota Vikings",
+        "market_line": -7.0,
+        "edge_team": "Washington Commanders",
+        "edge": 1.7
+      },
+      "total": {
+        "model_total": 41.8,
+        "market_total": 41.5,
+        "lean": "over",
+        "edge": 0.3
+      }
+    }
   }
 ]
