@@ -1194,5 +1194,143 @@
         "edge": 0.3
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873152",
+    "recorded_at": "2026-12-27T19:15:42.908410+00:00",
+    "game_date": "2026-12-27T21:05:00+00:00",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Tennessee Titans",
+    "prediction": {
+      "game_id": "401873152",
+      "game_date": "2026-12-27T21:05:00+00:00",
+      "away_team": "Tennessee Titans",
+      "home_team": "Las Vegas Raiders",
+      "away_abbreviation": "TEN",
+      "home_abbreviation": "LV",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Las Vegas Raiders",
+        "probability": 0.727,
+        "fair_odds": -266,
+        "market_odds": -157,
+        "market_breakeven_probability": 0.611,
+        "value_pick": "Las Vegas Raiders",
+        "value_model_probability": 0.727,
+        "value_fair_odds": -266,
+        "value_market_odds": -157,
+        "value_breakeven_probability": 0.611,
+        "value_edge": 0.116,
+        "expected_value": 0.19
+      },
+      "spread": {
+        "model_team": "Las Vegas Raiders",
+        "model_line": -10.1,
+        "market_team": "Las Vegas Raiders",
+        "market_line": -3.0,
+        "edge_team": "Las Vegas Raiders",
+        "edge": 7.1
+      },
+      "total": {
+        "model_total": 46.0,
+        "market_total": 52.5,
+        "lean": "under",
+        "edge": 6.5
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873153",
+    "recorded_at": "2026-12-27T19:15:43.072626+00:00",
+    "game_date": "2026-12-27T21:25:00+00:00",
+    "home_team": "Kansas City Chiefs",
+    "away_team": "San Francisco 49ers",
+    "prediction": {
+      "game_id": "401873153",
+      "game_date": "2026-12-27T21:25:00+00:00",
+      "away_team": "San Francisco 49ers",
+      "home_team": "Kansas City Chiefs",
+      "away_abbreviation": "SF",
+      "home_abbreviation": "KC",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Kansas City Chiefs",
+        "probability": 0.537,
+        "fair_odds": -116,
+        "market_odds": 121,
+        "market_breakeven_probability": 0.452,
+        "value_pick": "Kansas City Chiefs",
+        "value_model_probability": 0.537,
+        "value_fair_odds": -116,
+        "value_market_odds": 121,
+        "value_breakeven_probability": 0.452,
+        "value_edge": 0.084,
+        "expected_value": 0.187
+      },
+      "spread": {
+        "model_team": "Kansas City Chiefs",
+        "model_line": -1.7,
+        "market_team": "San Francisco 49ers",
+        "market_line": -2.5,
+        "edge_team": "Kansas City Chiefs",
+        "edge": 4.2
+      },
+      "total": {
+        "model_total": 50.1,
+        "market_total": 47.5,
+        "lean": "over",
+        "edge": 2.6
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873154",
+    "recorded_at": "2026-12-27T19:15:43.252706+00:00",
+    "game_date": "2026-12-28T01:20:00+00:00",
+    "home_team": "Dallas Cowboys",
+    "away_team": "Jacksonville Jaguars",
+    "prediction": {
+      "game_id": "401873154",
+      "game_date": "2026-12-28T01:20:00+00:00",
+      "away_team": "Jacksonville Jaguars",
+      "home_team": "Dallas Cowboys",
+      "away_abbreviation": "JAX",
+      "home_abbreviation": "DAL",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Dallas Cowboys",
+        "probability": 0.508,
+        "fair_odds": -103,
+        "market_odds": 151,
+        "market_breakeven_probability": 0.398,
+        "value_pick": "Dallas Cowboys",
+        "value_model_probability": 0.508,
+        "value_fair_odds": -103,
+        "value_market_odds": 151,
+        "value_breakeven_probability": 0.398,
+        "value_edge": 0.11,
+        "expected_value": 0.275
+      },
+      "spread": {
+        "model_team": "Jacksonville Jaguars",
+        "model_line": -1.8,
+        "market_team": "Jacksonville Jaguars",
+        "market_line": -3.0,
+        "edge_team": "Dallas Cowboys",
+        "edge": 1.2
+      },
+      "total": {
+        "model_total": 43.5,
+        "market_total": 56.5,
+        "lean": "under",
+        "edge": 13.0
+      }
+    }
   }
 ]
