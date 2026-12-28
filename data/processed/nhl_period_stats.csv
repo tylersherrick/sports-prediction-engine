@@ -28261,3 +28261,17 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401893003,2027,2026-12-27,8,Los Angeles Kings,LA,Utah Mammoth,home,1,0,1,0,2,0,4,0,4
 401893004,2027,2026-12-27,37,Vegas Golden Knights,VGK,San Jose Sharks,away,2,0,1,2,0,1,3,3,0
 401893004,2027,2026-12-27,18,San Jose Sharks,SJ,Vegas Golden Knights,home,0,2,2,1,1,0,3,3,0
+401893005,2027,2026-12-27,15,Philadelphia Flyers,PHI,Chicago Blackhawks,away,0,0,0,0,1,3,1,3,-2
+401893005,2027,2026-12-27,4,Chicago Blackhawks,CHI,Philadelphia Flyers,home,0,0,0,0,3,1,3,1,2
+401893006,2027,2026-12-27,6,Edmonton Oilers,EDM,Columbus Blue Jackets,away,1,1,0,0,2,2,3,3,0
+401893006,2027,2026-12-27,29,Columbus Blue Jackets,CBJ,Edmonton Oilers,home,1,1,0,0,2,2,3,3,0
+401893007,2027,2026-12-27,13,New York Rangers,NYR,St. Louis Blues,away,2,0,1,1,1,1,4,2,2
+401893007,2027,2026-12-27,19,St. Louis Blues,STL,New York Rangers,home,0,2,1,1,1,1,2,4,-2
+401893008,2027,2026-12-28,9,Dallas Stars,DAL,Montreal Canadiens,away,1,1,1,0,0,1,2,2,0
+401893008,2027,2026-12-28,10,Montreal Canadiens,MTL,Dallas Stars,home,1,1,0,1,1,0,2,2,0
+401893009,2027,2026-12-28,1,Boston Bruins,BOS,New Jersey Devils,away,1,1,3,0,0,0,4,1,3
+401893009,2027,2026-12-28,11,New Jersey Devils,NJ,Boston Bruins,home,1,1,0,3,0,0,1,4,-3
+401893010,2027,2026-12-28,14,Ottawa Senators,OTT,New York Islanders,away,1,0,0,2,0,0,1,2,-1
+401893010,2027,2026-12-28,12,New York Islanders,NYI,Ottawa Senators,home,0,1,2,0,0,0,2,1,1
+401893011,2027,2026-12-28,17,Colorado Avalanche,COL,Anaheim Ducks,away,0,1,2,1,1,2,3,4,-1
+401893011,2027,2026-12-28,25,Anaheim Ducks,ANA,Colorado Avalanche,home,1,0,1,2,2,1,4,3,1
