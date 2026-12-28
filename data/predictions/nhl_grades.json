@@ -1825,5 +1825,208 @@
         "absolute_error": 0.99
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893005",
+    "recorded_at": "2026-12-27T19:15:44.749206+00:00",
+    "game_date": "2026-12-27T20:00:00+00:00",
+    "home_team": "Chicago Blackhawks",
+    "away_team": "Philadelphia Flyers",
+    "home_score": 3,
+    "away_score": 1,
+    "actual_total": 4,
+    "grades": {
+      "moneyline": {
+        "pick": "Chicago Blackhawks",
+        "result": "WIN",
+        "probability": 0.598,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.54,
+        "actual_home_margin": 2,
+        "absolute_error": 1.46
+      },
+      "total_model": {
+        "predicted_total": 6.17,
+        "actual_total": 4,
+        "absolute_error": 2.17
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893007",
+    "recorded_at": "2026-12-27T19:15:46.155765+00:00",
+    "game_date": "2026-12-27T22:00:00+00:00",
+    "home_team": "St. Louis Blues",
+    "away_team": "New York Rangers",
+    "home_score": 2,
+    "away_score": 4,
+    "actual_total": 6,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Rangers",
+        "result": "WIN",
+        "probability": 0.537,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.11,
+        "actual_home_margin": -2,
+        "absolute_error": 1.89
+      },
+      "total_model": {
+        "predicted_total": 6.11,
+        "actual_total": 6,
+        "absolute_error": 0.11
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893006",
+    "recorded_at": "2026-12-27T19:15:47.640274+00:00",
+    "game_date": "2026-12-27T23:00:00+00:00",
+    "home_team": "Columbus Blue Jackets",
+    "away_team": "Edmonton Oilers",
+    "home_score": 3,
+    "away_score": 4,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Edmonton Oilers",
+        "result": "WIN",
+        "probability": 0.533,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.07,
+        "actual_home_margin": -1,
+        "absolute_error": 0.93
+      },
+      "total_model": {
+        "predicted_total": 6.27,
+        "actual_total": 7,
+        "absolute_error": 0.73
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893008",
+    "recorded_at": "2026-12-27T19:15:49.067210+00:00",
+    "game_date": "2026-12-28T00:00:00+00:00",
+    "home_team": "Montreal Canadiens",
+    "away_team": "Dallas Stars",
+    "home_score": 3,
+    "away_score": 2,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Dallas Stars",
+        "result": "LOSS",
+        "probability": 0.53,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.01,
+        "actual_home_margin": 1,
+        "absolute_error": 0.99
+      },
+      "total_model": {
+        "predicted_total": 6.04,
+        "actual_total": 5,
+        "absolute_error": 1.04
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893009",
+    "recorded_at": "2026-12-27T19:15:50.542939+00:00",
+    "game_date": "2026-12-28T00:00:00+00:00",
+    "home_team": "New Jersey Devils",
+    "away_team": "Boston Bruins",
+    "home_score": 1,
+    "away_score": 4,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "New Jersey Devils",
+        "result": "LOSS",
+        "probability": 0.55,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.31,
+        "actual_home_margin": -3,
+        "absolute_error": 3.31
+      },
+      "total_model": {
+        "predicted_total": 6.07,
+        "actual_total": 5,
+        "absolute_error": 1.07
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893010",
+    "recorded_at": "2026-12-27T19:15:51.936319+00:00",
+    "game_date": "2026-12-28T00:00:00+00:00",
+    "home_team": "New York Islanders",
+    "away_team": "Ottawa Senators",
+    "home_score": 2,
+    "away_score": 1,
+    "actual_total": 3,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Islanders",
+        "result": "WIN",
+        "probability": 0.52,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.1,
+        "actual_home_margin": 1,
+        "absolute_error": 0.9
+      },
+      "total_model": {
+        "predicted_total": 5.99,
+        "actual_total": 3,
+        "absolute_error": 2.99
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893011",
+    "recorded_at": "2026-12-27T19:15:53.462728+00:00",
+    "game_date": "2026-12-28T01:00:00+00:00",
+    "home_team": "Anaheim Ducks",
+    "away_team": "Colorado Avalanche",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Colorado Avalanche",
+        "result": "LOSS",
+        "probability": 0.514,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.23,
+        "actual_home_margin": 1,
+        "absolute_error": 1.23
+      },
+      "total_model": {
+        "predicted_total": 6.09,
+        "actual_total": 7,
+        "absolute_error": 0.91
+      }
+    }
   }
 ]

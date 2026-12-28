@@ -746,5 +746,243 @@
         "edge": 5.1
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873142",
+    "recorded_at": "2026-12-25T20:18:02.037194+00:00",
+    "game_date": "2026-12-25T21:30:00+00:00",
+    "home_team": "Denver Broncos",
+    "away_team": "Buffalo Bills",
+    "home_score": 20,
+    "away_score": 24,
+    "actual_total": 44,
+    "grades": {
+      "moneyline": {
+        "pick": "Buffalo Bills",
+        "result": "WIN",
+        "probability": 0.654,
+        "market_odds": -167
+      },
+      "spread": {
+        "pick": "Denver Broncos",
+        "line": 3.0,
+        "result": "LOSS",
+        "model_team": "Buffalo Bills",
+        "model_line": -2.3,
+        "edge": 0.7
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 53.5,
+        "model_total": 42.7,
+        "result": "WIN",
+        "edge": 10.8
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873143",
+    "recorded_at": "2026-12-25T20:18:02.204546+00:00",
+    "game_date": "2026-12-26T01:15:00+00:00",
+    "home_team": "Seattle Seahawks",
+    "away_team": "Los Angeles Rams",
+    "home_score": 20,
+    "away_score": 13,
+    "actual_total": 33,
+    "grades": {
+      "moneyline": {
+        "pick": "Seattle Seahawks",
+        "result": "WIN",
+        "probability": 0.676,
+        "market_odds": -196
+      },
+      "spread": {
+        "pick": "Seattle Seahawks",
+        "line": -3.5,
+        "result": "WIN",
+        "model_team": "Seattle Seahawks",
+        "model_line": -6.5,
+        "edge": 3.0
+      },
+      "total": {
+        "pick": "OVER",
+        "line": 38.5,
+        "model_total": 49.1,
+        "result": "LOSS",
+        "edge": 10.6
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873145",
+    "recorded_at": "2026-12-26T19:10:25.012949+00:00",
+    "game_date": "2026-12-26T21:30:00+00:00",
+    "home_team": "Indianapolis Colts",
+    "away_team": "Cincinnati Bengals",
+    "home_score": 23,
+    "away_score": 41,
+    "actual_total": 64,
+    "grades": {
+      "moneyline": {
+        "pick": "Cincinnati Bengals",
+        "result": "WIN",
+        "probability": 0.586,
+        "market_odds": -473
+      },
+      "spread": {
+        "pick": "Indianapolis Colts",
+        "line": 9.5,
+        "result": "LOSS",
+        "model_team": "Cincinnati Bengals",
+        "model_line": -3.2,
+        "edge": 6.3
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 53.5,
+        "model_total": 46.3,
+        "result": "LOSS",
+        "edge": 7.2
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873147",
+    "recorded_at": "2026-12-26T19:10:25.248625+00:00",
+    "game_date": "2026-12-27T01:00:00+00:00",
+    "home_team": "Minnesota Vikings",
+    "away_team": "Washington Commanders",
+    "home_score": 10,
+    "away_score": 17,
+    "actual_total": 27,
+    "grades": {
+      "moneyline": {
+        "pick": "Minnesota Vikings",
+        "result": "LOSS",
+        "probability": 0.659,
+        "market_odds": -329
+      },
+      "spread": {
+        "pick": "Washington Commanders",
+        "line": 7.0,
+        "result": "WIN",
+        "model_team": "Minnesota Vikings",
+        "model_line": -5.3,
+        "edge": 1.7
+      },
+      "total": {
+        "pick": "OVER",
+        "line": 41.5,
+        "model_total": 41.8,
+        "result": "LOSS",
+        "edge": 0.3
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873152",
+    "recorded_at": "2026-12-27T19:15:42.908410+00:00",
+    "game_date": "2026-12-27T21:05:00+00:00",
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Tennessee Titans",
+    "home_score": 16,
+    "away_score": 10,
+    "actual_total": 26,
+    "grades": {
+      "moneyline": {
+        "pick": "Las Vegas Raiders",
+        "result": "WIN",
+        "probability": 0.727,
+        "market_odds": -157
+      },
+      "spread": {
+        "pick": "Las Vegas Raiders",
+        "line": -3.0,
+        "result": "WIN",
+        "model_team": "Las Vegas Raiders",
+        "model_line": -10.1,
+        "edge": 7.1
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 52.5,
+        "model_total": 46.0,
+        "result": "WIN",
+        "edge": 6.5
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873153",
+    "recorded_at": "2026-12-27T19:15:43.072626+00:00",
+    "game_date": "2026-12-27T21:25:00+00:00",
+    "home_team": "Kansas City Chiefs",
+    "away_team": "San Francisco 49ers",
+    "home_score": 20,
+    "away_score": 9,
+    "actual_total": 29,
+    "grades": {
+      "moneyline": {
+        "pick": "Kansas City Chiefs",
+        "result": "WIN",
+        "probability": 0.537,
+        "market_odds": 121
+      },
+      "spread": {
+        "pick": "Kansas City Chiefs",
+        "line": 2.5,
+        "result": "WIN",
+        "model_team": "Kansas City Chiefs",
+        "model_line": -1.7,
+        "edge": 4.2
+      },
+      "total": {
+        "pick": "OVER",
+        "line": 47.5,
+        "model_total": 50.1,
+        "result": "LOSS",
+        "edge": 2.6
+      }
+    }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873154",
+    "recorded_at": "2026-12-27T19:15:43.252706+00:00",
+    "game_date": "2026-12-28T01:20:00+00:00",
+    "home_team": "Dallas Cowboys",
+    "away_team": "Jacksonville Jaguars",
+    "home_score": 24,
+    "away_score": 30,
+    "actual_total": 54,
+    "grades": {
+      "moneyline": {
+        "pick": "Dallas Cowboys",
+        "result": "LOSS",
+        "probability": 0.508,
+        "market_odds": 151
+      },
+      "spread": {
+        "pick": "Dallas Cowboys",
+        "line": 3.0,
+        "result": "LOSS",
+        "model_team": "Jacksonville Jaguars",
+        "model_line": -1.8,
+        "edge": 1.2
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 56.5,
+        "model_total": 43.5,
+        "result": "WIN",
+        "edge": 13.0
+      }
+    }
   }
 ]
