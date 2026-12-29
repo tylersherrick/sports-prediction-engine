@@ -28275,3 +28275,17 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401893010,2027,2026-12-28,12,New York Islanders,NYI,Ottawa Senators,home,0,1,2,0,0,0,2,1,1
 401893011,2027,2026-12-28,17,Colorado Avalanche,COL,Anaheim Ducks,away,0,1,2,1,1,2,3,4,-1
 401893011,2027,2026-12-28,25,Anaheim Ducks,ANA,Colorado Avalanche,home,1,0,1,2,2,1,4,3,1
+401893012,2027,2026-12-28,37,Vegas Golden Knights,VGK,Minnesota Wild,away,0,1,1,2,2,0,3,3,0
+401893012,2027,2026-12-28,30,Minnesota Wild,MIN,Vegas Golden Knights,home,1,0,2,1,0,2,3,3,0
+401893013,2027,2026-12-29,5,Detroit Red Wings,DET,Buffalo Sabres,away,0,0,3,1,3,1,6,2,4
+401893013,2027,2026-12-29,2,Buffalo Sabres,BUF,Detroit Red Wings,home,0,0,1,3,1,3,2,6,-4
+401893014,2027,2026-12-29,27,Nashville Predators,NSH,Florida Panthers,away,0,0,1,1,1,1,2,2,0
+401893014,2027,2026-12-29,26,Florida Panthers,FLA,Nashville Predators,home,0,0,1,1,1,1,2,2,0
+401893015,2027,2026-12-29,6,Edmonton Oilers,EDM,Washington Capitals,away,2,2,0,0,0,2,2,4,-2
+401893015,2027,2026-12-29,23,Washington Capitals,WSH,Edmonton Oilers,home,2,2,0,0,2,0,4,2,2
+401893016,2027,2026-12-29,20,Tampa Bay Lightning,TB,Carolina Hurricanes,away,0,2,1,3,1,1,2,6,-4
+401893016,2027,2026-12-29,7,Carolina Hurricanes,CAR,Tampa Bay Lightning,home,2,0,3,1,1,1,6,2,4
+401893017,2027,2026-12-29,18,San Jose Sharks,SJ,Winnipeg Jets,away,3,0,2,0,0,0,5,0,5
+401893017,2027,2026-12-29,28,Winnipeg Jets,WPG,San Jose Sharks,home,0,3,0,2,0,0,0,5,-5
+401893018,2027,2026-12-29,8,Los Angeles Kings,LA,Vancouver Canucks,away,1,2,0,0,2,0,3,2,1
+401893018,2027,2026-12-29,22,Vancouver Canucks,VAN,Los Angeles Kings,home,2,1,0,0,0,2,2,3,-1
