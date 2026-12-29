@@ -984,5 +984,39 @@
         "edge": 13.0
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873155",
+    "recorded_at": "2026-12-28T23:59:32.305728+00:00",
+    "game_date": "2026-12-29T01:15:00+00:00",
+    "home_team": "Detroit Lions",
+    "away_team": "New York Giants",
+    "home_score": 17,
+    "away_score": 10,
+    "actual_total": 27,
+    "grades": {
+      "moneyline": {
+        "pick": "Detroit Lions",
+        "result": "WIN",
+        "probability": 0.626,
+        "market_odds": -342
+      },
+      "spread": {
+        "pick": "New York Giants",
+        "line": 7.0,
+        "result": "PUSH",
+        "model_team": "Detroit Lions",
+        "model_line": -6.4,
+        "edge": 0.6
+      },
+      "total": {
+        "pick": "UNDER",
+        "line": 50.5,
+        "model_total": 47.2,
+        "result": "WIN",
+        "edge": 3.3
+      }
+    }
   }
 ]
