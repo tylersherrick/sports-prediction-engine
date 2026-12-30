@@ -624,3 +624,14 @@ game_id,season,away_team,home_team,away_score,home_score,away_win_probability,ho
 401893016,2027,Tampa Bay Lightning,Carolina Hurricanes,2,6,0.3415,0.6585,Carolina Hurricanes,0.6585,Carolina Hurricanes,True
 401893017,2027,San Jose Sharks,Winnipeg Jets,5,0,0.4476,0.5524,Winnipeg Jets,0.5524,San Jose Sharks,False
 401893018,2027,Los Angeles Kings,Vancouver Canucks,3,2,0.5896,0.4104,Los Angeles Kings,0.5896,Los Angeles Kings,True
+401893019,2027,Columbus Blue Jackets,Montreal Canadiens,4,3,0.4307,0.5693,Montreal Canadiens,0.5693,Columbus Blue Jackets,False
+401893020,2027,Dallas Stars,Ottawa Senators,2,5,0.5157,0.4843,Dallas Stars,0.5157,Ottawa Senators,False
+401893021,2027,Nashville Predators,Tampa Bay Lightning,5,4,0.4836,0.5164,Tampa Bay Lightning,0.5164,Nashville Predators,False
+401893022,2027,Detroit Red Wings,New York Rangers,4,5,0.4992,0.5008,New York Rangers,0.5008,New York Rangers,True
+401893023,2027,Carolina Hurricanes,Pittsburgh Penguins,7,4,0.6118,0.3882,Carolina Hurricanes,0.6118,Carolina Hurricanes,True
+401893024,2027,Vegas Golden Knights,Chicago Blackhawks,5,2,0.5926,0.4074,Vegas Golden Knights,0.5926,Vegas Golden Knights,True
+401893025,2027,San Jose Sharks,Calgary Flames,1,5,0.4877,0.5123,Calgary Flames,0.5123,Calgary Flames,True
+401893026,2027,St. Louis Blues,Colorado Avalanche,3,5,0.327,0.673,Colorado Avalanche,0.673,Colorado Avalanche,True
+401893027,2027,New Jersey Devils,Utah Mammoth,2,5,0.5437,0.4563,New Jersey Devils,0.5437,Utah Mammoth,False
+401893028,2027,Philadelphia Flyers,Seattle Kraken,1,3,0.5005,0.4995,Philadelphia Flyers,0.5005,Seattle Kraken,False
+401893029,2027,Toronto Maple Leafs,Anaheim Ducks,5,2,0.3427,0.6573,Anaheim Ducks,0.6573,Toronto Maple Leafs,False
