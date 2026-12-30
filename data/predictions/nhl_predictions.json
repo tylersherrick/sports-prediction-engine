@@ -50501,5 +50501,2943 @@
         }
       ]
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893030",
+    "recorded_at": "2026-12-30T20:57:42.404239+00:00",
+    "game_date": "2026-12-30T21:00:00+00:00",
+    "home_team": "New York Islanders",
+    "away_team": "Washington Capitals",
+    "prediction": {
+      "game_id": "401893030",
+      "game_date": "2026-12-30T21:00:00+00:00",
+      "away_team": "Washington Capitals",
+      "home_team": "New York Islanders",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+      "winner": {
+        "pick": "New York Islanders",
+        "probability": 0.54,
+        "fair_odds": -117,
+        "home_probability": 0.54,
+        "away_probability": 0.46
+      },
+      "puck_line": {
+        "team": "Washington Capitals",
+        "line": -0.02,
+        "predicted_home_margin": -0.02
+      },
+      "total": {
+        "predicted_total": 5.96
+      },
+      "skaters": [
+        {
+          "player_id": "3042002",
+          "player": "Bo Horvat",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 3.06,
+          "points": 0.91,
+          "goals": 0.42,
+          "assists": 0.51
+        },
+        {
+          "player_id": "5291933",
+          "player": "Matthew Schaefer",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 3.22,
+          "points": 0.86,
+          "goals": 0.2,
+          "assists": 0.7
+        },
+        {
+          "player_id": "2970615",
+          "player": "Tom Wilson",
+          "team": "Washington Capitals",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.97,
+          "points": 0.73,
+          "goals": 0.26,
+          "assists": 0.46
+        },
+        {
+          "player_id": "3114766",
+          "player": "Alex Tuch",
+          "team": "Washington Capitals",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.71,
+          "points": 0.68,
+          "goals": 0.36,
+          "assists": 0.35
+        },
+        {
+          "player_id": "5219",
+          "player": "Brayden Schenn",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.94,
+          "points": 0.68,
+          "goals": 0.26,
+          "assists": 0.41
+        },
+        {
+          "player_id": "4024833",
+          "player": "Pierre-Luc Dubois",
+          "team": "Washington Capitals",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.89,
+          "points": 0.67,
+          "goals": 0.25,
+          "assists": 0.47
+        },
+        {
+          "player_id": "4024950",
+          "player": "Jakob Chychrun",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.76,
+          "points": 0.66,
+          "goals": 0.2,
+          "assists": 0.47
+        },
+        {
+          "player_id": "3899933",
+          "player": "Dylan Strome",
+          "team": "Washington Capitals",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.99,
+          "points": 0.63,
+          "goals": 0.24,
+          "assists": 0.38
+        },
+        {
+          "player_id": "5216918",
+          "player": "Cole Hutson",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.12,
+          "points": 0.57,
+          "goals": 0.21,
+          "assists": 0.34
+        },
+        {
+          "player_id": "5149172",
+          "player": "Ryan Leonard",
+          "team": "Washington Capitals",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.28,
+          "points": 0.54,
+          "goals": 0.29,
+          "assists": 0.3
+        },
+        {
+          "player_id": "5517",
+          "player": "Kyle Palmieri",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.97,
+          "points": 0.52,
+          "goals": 0.21,
+          "assists": 0.31
+        },
+        {
+          "player_id": "4587580",
+          "player": "Matias Maccelli",
+          "team": "New York Islanders",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.4,
+          "points": 0.5,
+          "goals": 0.15,
+          "assists": 0.33
+        },
+        {
+          "player_id": "3101",
+          "player": "Alex Ovechkin",
+          "team": "Washington Capitals",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.98,
+          "points": 0.49,
+          "goals": 0.24,
+          "assists": 0.27
+        },
+        {
+          "player_id": "5149210",
+          "player": "Calum Ritchie",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.73,
+          "points": 0.47,
+          "goals": 0.2,
+          "assists": 0.28
+        },
+        {
+          "player_id": "3114769",
+          "player": "Tony DeAngelo",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.56,
+          "points": 0.43,
+          "goals": 0.17,
+          "assists": 0.29
+        },
+        {
+          "player_id": "4565244",
+          "player": "Simon Holmstrom",
+          "team": "New York Islanders",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.43,
+          "points": 0.42,
+          "goals": 0.17,
+          "assists": 0.28
+        },
+        {
+          "player_id": "2563054",
+          "player": "Boone Jenner",
+          "team": "Washington Capitals",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.98,
+          "points": 0.41,
+          "goals": 0.21,
+          "assists": 0.23
+        },
+        {
+          "player_id": "5291952",
+          "player": "Victor Eklund",
+          "team": "New York Islanders",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.48,
+          "points": 0.4,
+          "goals": 0.18,
+          "assists": 0.23
+        },
+        {
+          "player_id": "4062251",
+          "player": "Jordan Kyrou",
+          "team": "Washington Capitals",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.38,
+          "points": 0.39,
+          "goals": 0.16,
+          "assists": 0.22
+        },
+        {
+          "player_id": "3042086",
+          "player": "Anthony Duclair",
+          "team": "New York Islanders",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.39,
+          "points": 0.34,
+          "goals": 0.15,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4697447",
+          "player": "Emil Heineman",
+          "team": "New York Islanders",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.29,
+          "points": 0.32,
+          "goals": 0.15,
+          "assists": 0.21
+        },
+        {
+          "player_id": "5229146",
+          "player": "Ilya Protas",
+          "team": "Washington Capitals",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.17,
+          "points": 0.32,
+          "goals": 0.13,
+          "assists": 0.2
+        },
+        {
+          "player_id": "2593131",
+          "player": "Jean-Gabriel Pageau",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.11,
+          "points": 0.29,
+          "goals": 0.13,
+          "assists": 0.2
+        },
+        {
+          "player_id": "2590389",
+          "player": "Ondrej Palat",
+          "team": "New York Islanders",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.21,
+          "points": 0.28,
+          "goals": 0.13,
+          "assists": 0.16
+        },
+        {
+          "player_id": "5262",
+          "player": "Casey Cizikas",
+          "team": "New York Islanders",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.24,
+          "points": 0.27,
+          "goals": 0.13,
+          "assists": 0.16
+        },
+        {
+          "player_id": "4024968",
+          "player": "Logan Stanley",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.12,
+          "points": 0.27,
+          "goals": 0.06,
+          "assists": 0.26
+        },
+        {
+          "player_id": "5763",
+          "player": "Justin Holl",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.16,
+          "points": 0.26,
+          "goals": 0.08,
+          "assists": 0.2
+        },
+        {
+          "player_id": "3069621",
+          "player": "Adam Pelech",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.14,
+          "points": 0.26,
+          "goals": 0.05,
+          "assists": 0.22
+        },
+        {
+          "player_id": "4587943",
+          "player": "Aliaksei Protas",
+          "team": "Washington Capitals",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.16,
+          "points": 0.25,
+          "goals": 0.08,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4697719",
+          "player": "Matthew Kessel",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.14,
+          "points": 0.25,
+          "goals": 0.09,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4697783",
+          "player": "Justin Sourdif",
+          "team": "Washington Capitals",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.09,
+          "points": 0.25,
+          "goals": 0.11,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3904107",
+          "player": "Anthony Beauvillier",
+          "team": "Washington Capitals",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.11,
+          "points": 0.23,
+          "goals": 0.11,
+          "assists": 0.13
+        },
+        {
+          "player_id": "4996093",
+          "player": "Ethen Frank",
+          "team": "Washington Capitals",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.09,
+          "points": 0.22,
+          "goals": 0.11,
+          "assists": 0.12
+        },
+        {
+          "player_id": "4378677",
+          "player": "Martin Fehervary",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.95,
+          "points": 0.22,
+          "goals": 0.04,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4233618",
+          "player": "Timothy Liljegren",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.01,
+          "points": 0.21,
+          "goals": 0.06,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3942924",
+          "player": "Matt Roy",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.88,
+          "points": 0.2,
+          "goals": 0.04,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4587854",
+          "player": "Alexander Romanov",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.04,
+          "points": 0.19,
+          "goals": 0.04,
+          "assists": 0.16
+        },
+        {
+          "player_id": "2563069",
+          "player": "Scott Mayfield",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.88,
+          "points": 0.19,
+          "goals": 0.07,
+          "assists": 0.14
+        },
+        {
+          "player_id": "3042019",
+          "player": "Ryan Pulock",
+          "team": "New York Islanders",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.88,
+          "points": 0.19,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4392260",
+          "player": "Vincent Desharnais",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.85,
+          "points": 0.19,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "2529256",
+          "player": "Dylan McIlrath",
+          "team": "Washington Capitals",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.78,
+          "points": 0.14,
+          "goals": 0.06,
+          "assists": 0.08
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "4272888",
+          "player": "Logan Thompson",
+          "team": "Washington Capitals",
+          "home": false,
+          "saves": 27.22,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30WSHNYI-WSHLTHOMPSON48-24",
+            "threshold": 24.0,
+            "comparison_line": 23.5,
+            "pick": "YES",
+            "edge": 3.72,
+            "price": 50.0,
+            "yes_bid": 49.0,
+            "yes_ask": 50.0,
+            "no_bid": 50.0,
+            "no_ask": 51.0,
+            "captured_at": "2026-12-30T20:57:41.877476+00:00"
+          }
+        },
+        {
+          "player_id": "3151981",
+          "player": "Ilya Sorokin",
+          "team": "New York Islanders",
+          "home": true,
+          "saves": 24.57,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30WSHNYI-NYIISOROKIN30-26",
+            "threshold": 26.0,
+            "comparison_line": 25.5,
+            "pick": "NO",
+            "edge": -0.93,
+            "price": 52.0,
+            "yes_bid": 48.0,
+            "yes_ask": 49.0,
+            "no_bid": 51.0,
+            "no_ask": 52.0,
+            "captured_at": "2026-12-30T20:57:41.877395+00:00"
+          }
+        },
+        {
+          "player_id": "3095975",
+          "player": "Charlie Lindgren",
+          "team": "Washington Capitals",
+          "home": false,
+          "saves": 24.51,
+          "kalshi": null
+        },
+        {
+          "player_id": "3759",
+          "player": "Semyon Varlamov",
+          "team": "New York Islanders",
+          "home": true,
+          "saves": 23.83,
+          "kalshi": null
+        }
+      ],
+      "market_odds": {
+        "provider": "DraftKings",
+        "moneyline": {
+          "home": 124,
+          "away": -148
+        },
+        "puck_line": {
+          "home": 1.5,
+          "home_odds": -205.0,
+          "away_odds": 170.0
+        },
+        "total": {
+          "line": 5.5,
+          "over_odds": -130.0,
+          "under_odds": 110.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "New York Islanders",
+          "model_probability": 0.54,
+          "market_odds": 124,
+          "breakeven_probability": 0.446,
+          "edge": 0.093,
+          "expected_value": 0.209
+        },
+        {
+          "team": "Washington Capitals",
+          "model_probability": 0.46,
+          "market_odds": -148,
+          "breakeven_probability": 0.597,
+          "edge": -0.136,
+          "expected_value": -0.228
+        }
+      ]
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893031",
+    "recorded_at": "2026-12-30T20:57:44.073044+00:00",
+    "game_date": "2026-12-31T00:00:00+00:00",
+    "home_team": "Florida Panthers",
+    "away_team": "Buffalo Sabres",
+    "prediction": {
+      "game_id": "401893031",
+      "game_date": "2026-12-31T00:00:00+00:00",
+      "away_team": "Buffalo Sabres",
+      "home_team": "Florida Panthers",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
+      "winner": {
+        "pick": "Florida Panthers",
+        "probability": 0.515,
+        "fair_odds": -106,
+        "home_probability": 0.515,
+        "away_probability": 0.485
+      },
+      "puck_line": {
+        "team": "Buffalo Sabres",
+        "line": -0.04,
+        "predicted_home_margin": -0.04
+      },
+      "total": {
+        "predicted_total": 5.83
+      },
+      "skaters": [
+        {
+          "player_id": "4024988",
+          "player": "Tage Thompson",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 3.63,
+          "points": 0.97,
+          "goals": 0.46,
+          "assists": 0.54
+        },
+        {
+          "player_id": "4024854",
+          "player": "Matthew Tkachuk",
+          "team": "Florida Panthers",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 2.4,
+          "points": 0.83,
+          "goals": 0.35,
+          "assists": 0.49
+        },
+        {
+          "player_id": "4697389",
+          "player": "Jack Quinn",
+          "team": "Buffalo Sabres",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.53,
+          "points": 0.75,
+          "goals": 0.34,
+          "assists": 0.44
+        },
+        {
+          "player_id": "3114722",
+          "player": "Sam Reinhart",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.45,
+          "points": 0.75,
+          "goals": 0.34,
+          "assists": 0.45
+        },
+        {
+          "player_id": "5080160",
+          "player": "Noah Ostlund",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.61,
+          "points": 0.72,
+          "goals": 0.33,
+          "assists": 0.4
+        },
+        {
+          "player_id": "4294163",
+          "player": "Rasmus Dahlin",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.39,
+          "points": 0.71,
+          "goals": 0.16,
+          "assists": 0.52
+        },
+        {
+          "player_id": "3041992",
+          "player": "Seth Jones",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 2.49,
+          "points": 0.7,
+          "goals": 0.2,
+          "assists": 0.53
+        },
+        {
+          "player_id": "4319858",
+          "player": "Brady Tkachuk",
+          "team": "Florida Panthers",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 2.46,
+          "points": 0.68,
+          "goals": 0.29,
+          "assists": 0.38
+        },
+        {
+          "player_id": "3041970",
+          "player": "Aleksander Barkov",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.02,
+          "points": 0.67,
+          "goals": 0.24,
+          "assists": 0.43
+        },
+        {
+          "player_id": "4697395",
+          "player": "Anton Lundell",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.6,
+          "points": 0.65,
+          "goals": 0.28,
+          "assists": 0.36
+        },
+        {
+          "player_id": "5149186",
+          "player": "Zach Benson",
+          "team": "Buffalo Sabres",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 2.2,
+          "points": 0.65,
+          "goals": 0.27,
+          "assists": 0.43
+        },
+        {
+          "player_id": "3114732",
+          "player": "Sam Bennett",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.98,
+          "points": 0.62,
+          "goals": 0.21,
+          "assists": 0.46
+        },
+        {
+          "player_id": "4781556",
+          "player": "Owen Power",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.62,
+          "points": 0.6,
+          "goals": 0.12,
+          "assists": 0.52
+        },
+        {
+          "player_id": "3042088",
+          "player": "Carter Verhaeghe",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.9,
+          "points": 0.59,
+          "goals": 0.24,
+          "assists": 0.38
+        },
+        {
+          "player_id": "3114717",
+          "player": "Aaron Ekblad",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.92,
+          "points": 0.56,
+          "goals": 0.17,
+          "assists": 0.44
+        },
+        {
+          "player_id": "3852",
+          "player": "Brad Marchand",
+          "team": "Florida Panthers",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.91,
+          "points": 0.53,
+          "goals": 0.25,
+          "assists": 0.28
+        },
+        {
+          "player_id": "4874870",
+          "player": "Josh Doan",
+          "team": "Buffalo Sabres",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.87,
+          "points": 0.49,
+          "goals": 0.22,
+          "assists": 0.29
+        },
+        {
+          "player_id": "4233877",
+          "player": "Eetu Luostarinen",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.67,
+          "points": 0.46,
+          "goals": 0.2,
+          "assists": 0.27
+        },
+        {
+          "player_id": "4233627",
+          "player": "Josh Norris",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.58,
+          "points": 0.44,
+          "goals": 0.17,
+          "assists": 0.27
+        },
+        {
+          "player_id": "4378669",
+          "player": "Ryan McLeod",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.31,
+          "points": 0.4,
+          "goals": 0.16,
+          "assists": 0.24
+        },
+        {
+          "player_id": "5216882",
+          "player": "Konsta Helenius",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.44,
+          "points": 0.37,
+          "goals": 0.16,
+          "assists": 0.22
+        },
+        {
+          "player_id": "5142461",
+          "player": "Uvis Balinskis",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.39,
+          "points": 0.37,
+          "goals": 0.13,
+          "assists": 0.26
+        },
+        {
+          "player_id": "3151784",
+          "player": "Gustav Forsling",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.48,
+          "points": 0.34,
+          "goals": 0.08,
+          "assists": 0.27
+        },
+        {
+          "player_id": "5080176",
+          "player": "Jiri Kulich",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.32,
+          "points": 0.34,
+          "goals": 0.15,
+          "assists": 0.2
+        },
+        {
+          "player_id": "3946",
+          "player": "Lars Eller",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.27,
+          "points": 0.34,
+          "goals": 0.12,
+          "assists": 0.19
+        },
+        {
+          "player_id": "4565238",
+          "player": "Peyton Krebs",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.26,
+          "points": 0.32,
+          "goals": 0.1,
+          "assists": 0.22
+        },
+        {
+          "player_id": "5103599",
+          "player": "Sandis Vilmanis",
+          "team": "Florida Panthers",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.3,
+          "points": 0.28,
+          "goals": 0.12,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4378656",
+          "player": "Mattias Samuelsson",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.28,
+          "points": 0.28,
+          "goals": 0.06,
+          "assists": 0.23
+        },
+        {
+          "player_id": "4874863",
+          "player": "Olen Zellweger",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.28,
+          "points": 0.26,
+          "goals": 0.07,
+          "assists": 0.2
+        },
+        {
+          "player_id": "3069448",
+          "player": "Matt Grzelcyk",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.13,
+          "points": 0.25,
+          "goals": 0.07,
+          "assists": 0.2
+        },
+        {
+          "player_id": "3942354",
+          "player": "Niko Mikkola",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.26,
+          "points": 0.24,
+          "goals": 0.05,
+          "assists": 0.19
+        },
+        {
+          "player_id": "3942030",
+          "player": "Dennis Gilbert",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.04,
+          "points": 0.24,
+          "goals": 0.08,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4697681",
+          "player": "Louis Crevier",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.09,
+          "points": 0.23,
+          "goals": 0.07,
+          "assists": 0.16
+        },
+        {
+          "player_id": "5502",
+          "player": "Radko Gudas",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.93,
+          "points": 0.19,
+          "goals": 0.06,
+          "assists": 0.14
+        },
+        {
+          "player_id": "5328",
+          "player": "Dmitry Kulikov",
+          "team": "Florida Panthers",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.89,
+          "points": 0.19,
+          "goals": 0.04,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4419696",
+          "player": "Zach Metsa",
+          "team": "Buffalo Sabres",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.82,
+          "points": 0.19,
+          "goals": 0.07,
+          "assists": 0.13
+        },
+        {
+          "player_id": "5474",
+          "player": "Sam Carrick",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.0,
+          "points": 0.18,
+          "goals": 0.09,
+          "assists": 0.1
+        },
+        {
+          "player_id": "4063240",
+          "player": "Beck Malenstyn",
+          "team": "Buffalo Sabres",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 0.88,
+          "points": 0.18,
+          "goals": 0.07,
+          "assists": 0.1
+        },
+        {
+          "player_id": "4894355",
+          "player": "Justin Danforth",
+          "team": "Buffalo Sabres",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 0.83,
+          "points": 0.18,
+          "goals": 0.07,
+          "assists": 0.11
+        },
+        {
+          "player_id": "3151322",
+          "player": "Sam Lafferty",
+          "team": "Florida Panthers",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 0.8,
+          "points": 0.17,
+          "goals": 0.06,
+          "assists": 0.11
+        },
+        {
+          "player_id": "4895527",
+          "player": "Tyson Kozak",
+          "team": "Buffalo Sabres",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.8,
+          "points": 0.17,
+          "goals": 0.07,
+          "assists": 0.12
+        },
+        {
+          "player_id": "3149633",
+          "player": "Garnet Hathaway",
+          "team": "Florida Panthers",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 0.81,
+          "points": 0.16,
+          "goals": 0.07,
+          "assists": 0.09
+        },
+        {
+          "player_id": "3939856",
+          "player": "Bokondji Imama",
+          "team": "Florida Panthers",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 0.73,
+          "points": 0.13,
+          "goals": 0.06,
+          "assists": 0.06
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "4587845",
+          "player": "Akira Schmid",
+          "team": "Florida Panthers",
+          "home": true,
+          "saves": 24.2,
+          "kalshi": null
+        },
+        {
+          "player_id": "4736758",
+          "player": "Colten Ellis",
+          "team": "Buffalo Sabres",
+          "home": false,
+          "saves": 23.88,
+          "kalshi": null
+        },
+        {
+          "player_id": "4233889",
+          "player": "Ukko-Pekka Luukkonen",
+          "team": "Buffalo Sabres",
+          "home": false,
+          "saves": 22.83,
+          "kalshi": null
+        },
+        {
+          "player_id": "5452",
+          "player": "Jacob Markstrom",
+          "team": "Florida Panthers",
+          "home": true,
+          "saves": 22.46,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30BUFFLA-FLAJMARKSTROM25-23",
+            "threshold": 23.0,
+            "comparison_line": 22.5,
+            "pick": "NO",
+            "edge": -0.04,
+            "price": 51.0,
+            "yes_bid": 49.0,
+            "yes_ask": 50.0,
+            "no_bid": 50.0,
+            "no_ask": 51.0,
+            "captured_at": "2026-12-30T20:57:41.877423+00:00"
+          }
+        }
+      ],
+      "market_odds": {
+        "provider": "DraftKings",
+        "moneyline": {
+          "home": -185,
+          "away": 154
+        },
+        "puck_line": {
+          "home": -1.5,
+          "home_odds": 130.0,
+          "away_odds": -155.0
+        },
+        "total": {
+          "line": 6.5,
+          "over_odds": -110.0,
+          "under_odds": -110.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "Buffalo Sabres",
+          "model_probability": 0.485,
+          "market_odds": 154,
+          "breakeven_probability": 0.394,
+          "edge": 0.091,
+          "expected_value": 0.232
+        },
+        {
+          "team": "Florida Panthers",
+          "model_probability": 0.515,
+          "market_odds": -185,
+          "breakeven_probability": 0.649,
+          "edge": -0.134,
+          "expected_value": -0.206
+        }
+      ]
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893032",
+    "recorded_at": "2026-12-30T20:57:45.639266+00:00",
+    "game_date": "2026-12-31T00:30:00+00:00",
+    "home_team": "Boston Bruins",
+    "away_team": "Edmonton Oilers",
+    "prediction": {
+      "game_id": "401893032",
+      "game_date": "2026-12-31T00:30:00+00:00",
+      "away_team": "Edmonton Oilers",
+      "home_team": "Boston Bruins",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+      "winner": {
+        "pick": "Edmonton Oilers",
+        "probability": 0.575,
+        "fair_odds": -135,
+        "home_probability": 0.425,
+        "away_probability": 0.575
+      },
+      "puck_line": {
+        "team": "Edmonton Oilers",
+        "line": -0.14,
+        "predicted_home_margin": -0.14
+      },
+      "total": {
+        "predicted_total": 6.12
+      },
+      "skaters": [
+        {
+          "player_id": "3114727",
+          "player": "Leon Draisaitl",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 3.52,
+          "points": 1.24,
+          "goals": 0.48,
+          "assists": 0.86
+        },
+        {
+          "player_id": "3895074",
+          "player": "Connor McDavid",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.88,
+          "points": 1.15,
+          "goals": 0.34,
+          "assists": 0.96
+        },
+        {
+          "player_id": "4352722",
+          "player": "Evan Bouchard",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.89,
+          "points": 1.09,
+          "goals": 0.3,
+          "assists": 0.93
+        },
+        {
+          "player_id": "3114778",
+          "player": "David Pastrnak",
+          "team": "Boston Bruins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 3.04,
+          "points": 1.0,
+          "goals": 0.38,
+          "assists": 0.63
+        },
+        {
+          "player_id": "4565231",
+          "player": "Vasily Podkolzin",
+          "team": "Edmonton Oilers",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.87,
+          "points": 0.92,
+          "goals": 0.41,
+          "assists": 0.51
+        },
+        {
+          "player_id": "5509",
+          "player": "Zach Hyman",
+          "team": "Edmonton Oilers",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 2.03,
+          "points": 0.67,
+          "goals": 0.24,
+          "assists": 0.35
+        },
+        {
+          "player_id": "4268466",
+          "player": "Morgan Geekie",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.88,
+          "points": 0.65,
+          "goals": 0.25,
+          "assists": 0.41
+        },
+        {
+          "player_id": "3114775",
+          "player": "Kasperi Kapanen",
+          "team": "Edmonton Oilers",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.99,
+          "points": 0.62,
+          "goals": 0.26,
+          "assists": 0.36
+        },
+        {
+          "player_id": "4697438",
+          "player": "JJ Peterka",
+          "team": "Boston Bruins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.89,
+          "points": 0.58,
+          "goals": 0.24,
+          "assists": 0.33
+        },
+        {
+          "player_id": "3041994",
+          "player": "Elias Lindholm",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.83,
+          "points": 0.55,
+          "goals": 0.22,
+          "assists": 0.33
+        },
+        {
+          "player_id": "5080207",
+          "player": "Fraser Minten",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.95,
+          "points": 0.53,
+          "goals": 0.23,
+          "assists": 0.31
+        },
+        {
+          "player_id": "3899949",
+          "player": "Pavel Zacha",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.86,
+          "points": 0.52,
+          "goals": 0.22,
+          "assists": 0.33
+        },
+        {
+          "player_id": "3988803",
+          "player": "Charlie McAvoy",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.72,
+          "points": 0.5,
+          "goals": 0.14,
+          "assists": 0.36
+        },
+        {
+          "player_id": "2968818",
+          "player": "Hampus Lindholm",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.52,
+          "points": 0.5,
+          "goals": 0.14,
+          "assists": 0.33
+        },
+        {
+          "player_id": "3942033",
+          "player": "Ryan Shea",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.49,
+          "points": 0.49,
+          "goals": 0.1,
+          "assists": 0.38
+        },
+        {
+          "player_id": "4697461",
+          "player": "Mason Lohrei",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.37,
+          "points": 0.49,
+          "goals": 0.15,
+          "assists": 0.31
+        },
+        {
+          "player_id": "5275337",
+          "player": "James Hagens",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.71,
+          "points": 0.44,
+          "goals": 0.2,
+          "assists": 0.25
+        },
+        {
+          "player_id": "5103647",
+          "player": "Frederic Brunet",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.67,
+          "points": 0.41,
+          "goals": 0.12,
+          "assists": 0.3
+        },
+        {
+          "player_id": "4233575",
+          "player": "Casey Mittelstadt",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.48,
+          "points": 0.38,
+          "goals": 0.17,
+          "assists": 0.24
+        },
+        {
+          "player_id": "4588331",
+          "player": "Filip Hallander",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.45,
+          "points": 0.35,
+          "goals": 0.17,
+          "assists": 0.2
+        },
+        {
+          "player_id": "3151136",
+          "player": "Jake Walman",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.45,
+          "points": 0.34,
+          "goals": 0.12,
+          "assists": 0.23
+        },
+        {
+          "player_id": "4233882",
+          "player": "Alex Formenton",
+          "team": "Edmonton Oilers",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.29,
+          "points": 0.32,
+          "goals": 0.14,
+          "assists": 0.21
+        },
+        {
+          "player_id": "5080221",
+          "player": "Matthew Poitras",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.31,
+          "points": 0.31,
+          "goals": 0.15,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4024997",
+          "player": "Trent Frederic",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.3,
+          "points": 0.31,
+          "goals": 0.14,
+          "assists": 0.16
+        },
+        {
+          "player_id": "2558631",
+          "player": "Mattias Ekholm",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.25,
+          "points": 0.31,
+          "goals": 0.07,
+          "assists": 0.25
+        },
+        {
+          "player_id": "5080179",
+          "player": "Isaac Howard",
+          "team": "Edmonton Oilers",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.23,
+          "points": 0.31,
+          "goals": 0.13,
+          "assists": 0.17
+        },
+        {
+          "player_id": "5206840",
+          "player": "Owen Michaels",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.2,
+          "points": 0.29,
+          "goals": 0.13,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4874940",
+          "player": "Colton Dach",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.39,
+          "points": 0.28,
+          "goals": 0.13,
+          "assists": 0.18
+        },
+        {
+          "player_id": "3042021",
+          "player": "Nikita Zadorov",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.3,
+          "points": 0.28,
+          "goals": 0.06,
+          "assists": 0.22
+        },
+        {
+          "player_id": "4587985",
+          "player": "Mark Kastelic",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.22,
+          "points": 0.26,
+          "goals": 0.13,
+          "assists": 0.14
+        },
+        {
+          "player_id": "2564154",
+          "player": "Sean Kuraly",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.28,
+          "points": 0.25,
+          "goals": 0.11,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3941965",
+          "player": "Mathieu Joseph",
+          "team": "Edmonton Oilers",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.02,
+          "points": 0.24,
+          "goals": 0.08,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4697442",
+          "player": "Marat Khusnutdinov",
+          "team": "Boston Bruins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 0.99,
+          "points": 0.24,
+          "goals": 0.1,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3042191",
+          "player": "Connor Clifton",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.09,
+          "points": 0.23,
+          "goals": 0.05,
+          "assists": 0.21
+        },
+        {
+          "player_id": "5278080",
+          "player": "Josh Samanski",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.97,
+          "points": 0.23,
+          "goals": 0.1,
+          "assists": 0.12
+        },
+        {
+          "player_id": "4392308",
+          "player": "Jonathan Aspirot",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.27,
+          "points": 0.22,
+          "goals": 0.05,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4024980",
+          "player": "Max Jones",
+          "team": "Edmonton Oilers",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.15,
+          "points": 0.22,
+          "goals": 0.1,
+          "assists": 0.13
+        },
+        {
+          "player_id": "2562618",
+          "player": "Connor Murphy",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.9,
+          "points": 0.22,
+          "goals": 0.04,
+          "assists": 0.22
+        },
+        {
+          "player_id": "4064780",
+          "player": "Tanner Jeannot",
+          "team": "Boston Bruins",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 0.99,
+          "points": 0.21,
+          "goals": 0.09,
+          "assists": 0.13
+        },
+        {
+          "player_id": "3941946",
+          "player": "Will Borgen",
+          "team": "Boston Bruins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.87,
+          "points": 0.21,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "3042062",
+          "player": "Jason Dickinson",
+          "team": "Edmonton Oilers",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.95,
+          "points": 0.19,
+          "goals": 0.06,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4697403",
+          "player": "Shakir Mukhamadullin",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.86,
+          "points": 0.19,
+          "goals": 0.06,
+          "assists": 0.16
+        },
+        {
+          "player_id": "4587566",
+          "player": "Ty Emberson",
+          "team": "Edmonton Oilers",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.9,
+          "points": 0.18,
+          "goals": 0.06,
+          "assists": 0.15
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "4392765",
+          "player": "Michael DiPietro",
+          "team": "Boston Bruins",
+          "home": true,
+          "saves": 25.53,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30EDMBOS-BOSMDIPIETRO30-24",
+            "threshold": 24.0,
+            "comparison_line": 23.5,
+            "pick": "YES",
+            "edge": 2.03,
+            "price": 50.0,
+            "yes_bid": 48.0,
+            "yes_ask": 50.0,
+            "no_bid": 50.0,
+            "no_ask": 52.0,
+            "captured_at": "2026-12-30T20:57:41.877449+00:00"
+          }
+        },
+        {
+          "player_id": "4894487",
+          "player": "Devon Levi",
+          "team": "Edmonton Oilers",
+          "home": false,
+          "saves": 25.16,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30EDMBOS-EDMDLEVI27-24",
+            "threshold": 24.0,
+            "comparison_line": 23.5,
+            "pick": "YES",
+            "edge": 1.66,
+            "price": 45.0,
+            "yes_bid": 43.0,
+            "yes_ask": 45.0,
+            "no_bid": 55.0,
+            "no_ask": 57.0,
+            "captured_at": "2026-12-30T20:57:41.877365+00:00"
+          }
+        },
+        {
+          "player_id": "4712036",
+          "player": "Jeremy Swayman",
+          "team": "Boston Bruins",
+          "home": true,
+          "saves": 23.79,
+          "kalshi": null
+        },
+        {
+          "player_id": "3042020",
+          "player": "Tristan Jarry",
+          "team": "Edmonton Oilers",
+          "home": false,
+          "saves": 22.89,
+          "kalshi": null
+        }
+      ],
+      "market_odds": {
+        "provider": "DraftKings",
+        "moneyline": {
+          "home": 114,
+          "away": -135
+        },
+        "puck_line": {
+          "home": 1.5,
+          "home_odds": -225.0,
+          "away_odds": 185.0
+        },
+        "total": {
+          "line": 6.5,
+          "over_odds": 110.0,
+          "under_odds": -130.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "Edmonton Oilers",
+          "model_probability": 0.575,
+          "market_odds": -135,
+          "breakeven_probability": 0.574,
+          "edge": 0.0,
+          "expected_value": 0.0
+        },
+        {
+          "team": "Boston Bruins",
+          "model_probability": 0.425,
+          "market_odds": 114,
+          "breakeven_probability": 0.467,
+          "edge": -0.042,
+          "expected_value": -0.09
+        }
+      ]
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893033",
+    "recorded_at": "2026-12-30T20:57:47.212382+00:00",
+    "game_date": "2026-12-31T02:30:00+00:00",
+    "home_team": "Vancouver Canucks",
+    "away_team": "Seattle Kraken",
+    "prediction": {
+      "game_id": "401893033",
+      "game_date": "2026-12-31T02:30:00+00:00",
+      "away_team": "Seattle Kraken",
+      "home_team": "Vancouver Canucks",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+      "winner": {
+        "pick": "Seattle Kraken",
+        "probability": 0.566,
+        "fair_odds": -130,
+        "home_probability": 0.434,
+        "away_probability": 0.566
+      },
+      "puck_line": {
+        "team": "Seattle Kraken",
+        "line": -0.28,
+        "predicted_home_margin": -0.28
+      },
+      "total": {
+        "predicted_total": 6.21
+      },
+      "skaters": [
+        {
+          "player_id": "4233566",
+          "player": "Elias Pettersson",
+          "team": "Vancouver Canucks",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.85,
+          "points": 0.82,
+          "goals": 0.24,
+          "assists": 0.55
+        },
+        {
+          "player_id": "3900240",
+          "player": "Jake DeBrusk",
+          "team": "Vancouver Canucks",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 2.7,
+          "points": 0.7,
+          "goals": 0.33,
+          "assists": 0.39
+        },
+        {
+          "player_id": "3114777",
+          "player": "Jared McCann",
+          "team": "Seattle Kraken",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 2.57,
+          "points": 0.66,
+          "goals": 0.31,
+          "assists": 0.43
+        },
+        {
+          "player_id": "5032",
+          "player": "Jordan Eberle",
+          "team": "Seattle Kraken",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.28,
+          "points": 0.64,
+          "goals": 0.29,
+          "assists": 0.38
+        },
+        {
+          "player_id": "4697391",
+          "player": "Marco Rossi",
+          "team": "Vancouver Canucks",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.88,
+          "points": 0.62,
+          "goals": 0.24,
+          "assists": 0.36
+        },
+        {
+          "player_id": "4063607",
+          "player": "Filip Hronek",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.64,
+          "points": 0.62,
+          "goals": 0.11,
+          "assists": 0.58
+        },
+        {
+          "player_id": "3115032",
+          "player": "Brandon Montour",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.06,
+          "points": 0.61,
+          "goals": 0.14,
+          "assists": 0.5
+        },
+        {
+          "player_id": "5048894",
+          "player": "Bobby McMann",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.94,
+          "points": 0.6,
+          "goals": 0.32,
+          "assists": 0.38
+        },
+        {
+          "player_id": "3904189",
+          "player": "Vince Dunn",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.82,
+          "points": 0.6,
+          "goals": 0.16,
+          "assists": 0.48
+        },
+        {
+          "player_id": "3067858",
+          "player": "Chandler Stephenson",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.43,
+          "points": 0.6,
+          "goals": 0.18,
+          "assists": 0.44
+        },
+        {
+          "player_id": "3899979",
+          "player": "Brock Boeser",
+          "team": "Vancouver Canucks",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.72,
+          "points": 0.59,
+          "goals": 0.19,
+          "assists": 0.39
+        },
+        {
+          "player_id": "5216877",
+          "player": "Berkly Catton",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.87,
+          "points": 0.52,
+          "goals": 0.23,
+          "assists": 0.31
+        },
+        {
+          "player_id": "4587713",
+          "player": "Linus Karlsson",
+          "team": "Vancouver Canucks",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.83,
+          "points": 0.51,
+          "goals": 0.2,
+          "assists": 0.31
+        },
+        {
+          "player_id": "4781552",
+          "player": "Matty Beniers",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.43,
+          "points": 0.5,
+          "goals": 0.17,
+          "assists": 0.33
+        },
+        {
+          "player_id": "4874741",
+          "player": "Mackie Samoskevich",
+          "team": "Seattle Kraken",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.79,
+          "points": 0.48,
+          "goals": 0.2,
+          "assists": 0.28
+        },
+        {
+          "player_id": "4565223",
+          "player": "Kaapo Kakko",
+          "team": "Seattle Kraken",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.38,
+          "points": 0.48,
+          "goals": 0.18,
+          "assists": 0.33
+        },
+        {
+          "player_id": "5080163",
+          "player": "Liam Ohgren",
+          "team": "Vancouver Canucks",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.55,
+          "points": 0.44,
+          "goals": 0.17,
+          "assists": 0.29
+        },
+        {
+          "player_id": "5080144",
+          "player": "Shane Wright",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.69,
+          "points": 0.43,
+          "goals": 0.2,
+          "assists": 0.26
+        },
+        {
+          "player_id": "5080159",
+          "player": "Jonathan Lekkerimaki",
+          "team": "Vancouver Canucks",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.47,
+          "points": 0.42,
+          "goals": 0.18,
+          "assists": 0.23
+        },
+        {
+          "player_id": "4331579",
+          "player": "Paul Cotter",
+          "team": "Vancouver Canucks",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.39,
+          "points": 0.41,
+          "goals": 0.17,
+          "assists": 0.25
+        },
+        {
+          "player_id": "4712146",
+          "player": "Drew O'Connor",
+          "team": "Vancouver Canucks",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.39,
+          "points": 0.38,
+          "goals": 0.15,
+          "assists": 0.24
+        },
+        {
+          "player_id": "5149180",
+          "player": "Tom Willander",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.24,
+          "points": 0.36,
+          "goals": 0.07,
+          "assists": 0.31
+        },
+        {
+          "player_id": "3149649",
+          "player": "Frederick Gaudreau",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.46,
+          "points": 0.35,
+          "goals": 0.18,
+          "assists": 0.23
+        },
+        {
+          "player_id": "5206642",
+          "player": "Zeev Buium",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.24,
+          "points": 0.34,
+          "goals": 0.07,
+          "assists": 0.31
+        },
+        {
+          "player_id": "4894928",
+          "player": "Ryan Winterton",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.36,
+          "points": 0.3,
+          "goals": 0.14,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4874864",
+          "player": "Ryker Evans",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.09,
+          "points": 0.27,
+          "goals": 0.06,
+          "assists": 0.26
+        },
+        {
+          "player_id": "5238086",
+          "player": "Elias N. Pettersson",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.15,
+          "points": 0.26,
+          "goals": 0.1,
+          "assists": 0.19
+        },
+        {
+          "player_id": "5188334",
+          "player": "Victor Mancini",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.12,
+          "points": 0.26,
+          "goals": 0.09,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4996099",
+          "player": "Max Sasson",
+          "team": "Vancouver Canucks",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.12,
+          "points": 0.26,
+          "goals": 0.11,
+          "assists": 0.16
+        },
+        {
+          "player_id": "4755729",
+          "player": "Ben Meyers",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.08,
+          "points": 0.26,
+          "goals": 0.12,
+          "assists": 0.18
+        },
+        {
+          "player_id": "2562625",
+          "player": "Jamie Oleksiak",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.98,
+          "points": 0.25,
+          "goals": 0.07,
+          "assists": 0.18
+        },
+        {
+          "player_id": "3942866",
+          "player": "Guillaume Brisebois",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.1,
+          "points": 0.24,
+          "goals": 0.07,
+          "assists": 0.2
+        },
+        {
+          "player_id": "5614",
+          "player": "Brendan Gallagher",
+          "team": "Vancouver Canucks",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.15,
+          "points": 0.23,
+          "goals": 0.1,
+          "assists": 0.12
+        },
+        {
+          "player_id": "4874912",
+          "player": "Aatu Raty",
+          "team": "Vancouver Canucks",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.12,
+          "points": 0.23,
+          "goals": 0.11,
+          "assists": 0.14
+        },
+        {
+          "player_id": "2562610",
+          "player": "Adam Larsson",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.12,
+          "points": 0.23,
+          "goals": 0.05,
+          "assists": 0.22
+        },
+        {
+          "player_id": "5092",
+          "player": "Luke Schenn",
+          "team": "Vancouver Canucks",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.02,
+          "points": 0.22,
+          "goals": 0.08,
+          "assists": 0.15
+        },
+        {
+          "player_id": "5103536",
+          "player": "Arshdeep Bains",
+          "team": "Vancouver Canucks",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 0.94,
+          "points": 0.22,
+          "goals": 0.1,
+          "assists": 0.12
+        },
+        {
+          "player_id": "4894747",
+          "player": "Jacob Melanson",
+          "team": "Seattle Kraken",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.14,
+          "points": 0.21,
+          "goals": 0.1,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4063504",
+          "player": "Joshua Mahura",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.0,
+          "points": 0.21,
+          "goals": 0.06,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4393055",
+          "player": "Cale Fleury",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.02,
+          "points": 0.2,
+          "goals": 0.07,
+          "assists": 0.14
+        },
+        {
+          "player_id": "5103811",
+          "player": "Ville Ottavainen",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.01,
+          "points": 0.2,
+          "goals": 0.05,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4271998",
+          "player": "Ryan Lindgren",
+          "team": "Seattle Kraken",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.94,
+          "points": 0.19,
+          "goals": 0.05,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4331586",
+          "player": "Curtis Douglas",
+          "team": "Seattle Kraken",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.79,
+          "points": 0.16,
+          "goals": 0.07,
+          "assists": 0.09
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "4341584",
+          "player": "Kevin Lankinen",
+          "team": "Vancouver Canucks",
+          "home": true,
+          "saves": 25.57,
+          "kalshi": null
+        },
+        {
+          "player_id": "5657",
+          "player": "Philipp Grubauer",
+          "team": "Seattle Kraken",
+          "home": false,
+          "saves": 24.77,
+          "kalshi": null
+        },
+        {
+          "player_id": "3942073",
+          "player": "Joey Daccord",
+          "team": "Seattle Kraken",
+          "home": false,
+          "saves": 24.6,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30SEAVAN-SEAJDACCORD35-23",
+            "threshold": 23.0,
+            "comparison_line": 22.5,
+            "pick": "YES",
+            "edge": 2.1,
+            "price": 54.0,
+            "yes_bid": 53.0,
+            "yes_ask": 54.0,
+            "no_bid": 46.0,
+            "no_ask": 47.0,
+            "captured_at": "2026-12-30T20:57:41.877245+00:00"
+          }
+        },
+        {
+          "player_id": "4894703",
+          "player": "Leevi Merilainen",
+          "team": "Vancouver Canucks",
+          "home": true,
+          "saves": 23.39,
+          "kalshi": null
+        }
+      ],
+      "market_odds": {
+        "provider": "DraftKings",
+        "moneyline": {
+          "home": -108,
+          "away": -112
+        },
+        "puck_line": {
+          "home": 1.5,
+          "home_odds": -258.0,
+          "away_odds": 210.0
+        },
+        "total": {
+          "line": 6.5,
+          "over_odds": -115.0,
+          "under_odds": -105.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "Seattle Kraken",
+          "model_probability": 0.566,
+          "market_odds": -112,
+          "breakeven_probability": 0.528,
+          "edge": 0.038,
+          "expected_value": 0.071
+        },
+        {
+          "team": "Vancouver Canucks",
+          "model_probability": 0.434,
+          "market_odds": -108,
+          "breakeven_probability": 0.519,
+          "edge": -0.085,
+          "expected_value": -0.164
+        }
+      ]
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893034",
+    "recorded_at": "2026-12-30T20:57:48.724638+00:00",
+    "game_date": "2026-12-31T03:00:00+00:00",
+    "home_team": "Los Angeles Kings",
+    "away_team": "Toronto Maple Leafs",
+    "prediction": {
+      "game_id": "401893034",
+      "game_date": "2026-12-31T03:00:00+00:00",
+      "away_team": "Toronto Maple Leafs",
+      "home_team": "Los Angeles Kings",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
+      "winner": {
+        "pick": "Los Angeles Kings",
+        "probability": 0.573,
+        "fair_odds": -134,
+        "home_probability": 0.573,
+        "away_probability": 0.427
+      },
+      "puck_line": {
+        "team": "Los Angeles Kings",
+        "line": -0.09,
+        "predicted_home_margin": 0.09
+      },
+      "total": {
+        "predicted_total": 6.11
+      },
+      "skaters": [
+        {
+          "player_id": "4024123",
+          "player": "Auston Matthews",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 3.25,
+          "points": 1.17,
+          "goals": 0.47,
+          "assists": 0.75
+        },
+        {
+          "player_id": "3114736",
+          "player": "William Nylander",
+          "team": "Toronto Maple Leafs",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.97,
+          "points": 1.16,
+          "goals": 0.46,
+          "assists": 0.73
+        },
+        {
+          "player_id": "3891952",
+          "player": "Artemi Panarin",
+          "team": "Los Angeles Kings",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 3.09,
+          "points": 0.92,
+          "goals": 0.43,
+          "assists": 0.53
+        },
+        {
+          "player_id": "3114802",
+          "player": "Adrian Kempe",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 3.11,
+          "points": 0.85,
+          "goals": 0.4,
+          "assists": 0.53
+        },
+        {
+          "player_id": "4587996",
+          "player": "Kirill Marchenko",
+          "team": "Toronto Maple Leafs",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 2.54,
+          "points": 0.8,
+          "goals": 0.31,
+          "assists": 0.5
+        },
+        {
+          "player_id": "4697383",
+          "player": "Quinton Byfield",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 2.49,
+          "points": 0.72,
+          "goals": 0.31,
+          "assists": 0.45
+        },
+        {
+          "player_id": "4874722",
+          "player": "Brandt Clarke",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 2.09,
+          "points": 0.7,
+          "goals": 0.2,
+          "assists": 0.51
+        },
+        {
+          "player_id": "4697725",
+          "player": "Alex Laferriere",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 2.22,
+          "points": 0.69,
+          "goals": 0.28,
+          "assists": 0.42
+        },
+        {
+          "player_id": "5160",
+          "player": "John Tavares",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.5,
+          "points": 0.68,
+          "goals": 0.29,
+          "assists": 0.39
+        },
+        {
+          "player_id": "5560",
+          "player": "Mats Zuccarello",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.59,
+          "points": 0.66,
+          "goals": 0.19,
+          "assists": 0.43
+        },
+        {
+          "player_id": "3904098",
+          "player": "Jack Roslovic",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.57,
+          "points": 0.6,
+          "goals": 0.3,
+          "assists": 0.31
+        },
+        {
+          "player_id": "3149843",
+          "player": "Darren Raddysh",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.14,
+          "points": 0.6,
+          "goals": 0.14,
+          "assists": 0.47
+        },
+        {
+          "player_id": "2593311",
+          "player": "Erik Haula",
+          "team": "Los Angeles Kings",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 2.09,
+          "points": 0.54,
+          "goals": 0.24,
+          "assists": 0.31
+        },
+        {
+          "player_id": "5149211",
+          "player": "Easton Cowan",
+          "team": "Toronto Maple Leafs",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.87,
+          "points": 0.53,
+          "goals": 0.23,
+          "assists": 0.3
+        },
+        {
+          "player_id": "5342529",
+          "player": "Gavin McKenna",
+          "team": "Toronto Maple Leafs",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.67,
+          "points": 0.49,
+          "goals": 0.19,
+          "assists": 0.33
+        },
+        {
+          "player_id": "3042111",
+          "player": "Nick Paul",
+          "team": "Toronto Maple Leafs",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.56,
+          "points": 0.47,
+          "goals": 0.19,
+          "assists": 0.29
+        },
+        {
+          "player_id": "2976833",
+          "player": "Morgan Rielly",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.49,
+          "points": 0.44,
+          "goals": 0.09,
+          "assists": 0.32
+        },
+        {
+          "player_id": "3891922",
+          "player": "Erik Gustafsson",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.3,
+          "points": 0.39,
+          "goals": 0.1,
+          "assists": 0.28
+        },
+        {
+          "player_id": "3096186",
+          "player": "Trevor Moore",
+          "team": "Los Angeles Kings",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.63,
+          "points": 0.36,
+          "goals": 0.16,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4781550",
+          "player": "Nick Blankenburg",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.44,
+          "points": 0.35,
+          "goals": 0.17,
+          "assists": 0.23
+        },
+        {
+          "player_id": "2273",
+          "player": "Corey Perry",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.37,
+          "points": 0.34,
+          "goals": 0.15,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4565226",
+          "player": "Alex Turcotte",
+          "team": "Los Angeles Kings",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.23,
+          "points": 0.31,
+          "goals": 0.12,
+          "assists": 0.21
+        },
+        {
+          "player_id": "3995",
+          "player": "Drew Doughty",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.13,
+          "points": 0.31,
+          "goals": 0.06,
+          "assists": 0.29
+        },
+        {
+          "player_id": "2976848",
+          "player": "Scott Laughton",
+          "team": "Los Angeles Kings",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.46,
+          "points": 0.28,
+          "goals": 0.12,
+          "assists": 0.18
+        },
+        {
+          "player_id": "2562596",
+          "player": "Joel Armia",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.21,
+          "points": 0.28,
+          "goals": 0.13,
+          "assists": 0.17
+        },
+        {
+          "player_id": "2993474",
+          "player": "Colton Sissons",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.26,
+          "points": 0.26,
+          "goals": 0.12,
+          "assists": 0.16
+        },
+        {
+          "player_id": "5104200",
+          "player": "Jared Wright",
+          "team": "Los Angeles Kings",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.23,
+          "points": 0.26,
+          "goals": 0.1,
+          "assists": 0.18
+        },
+        {
+          "player_id": "5738",
+          "player": "Brian Dumoulin",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.0,
+          "points": 0.24,
+          "goals": 0.08,
+          "assists": 0.16
+        },
+        {
+          "player_id": "2563034",
+          "player": "Joel Edmundson",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.14,
+          "points": 0.22,
+          "goals": 0.07,
+          "assists": 0.16
+        },
+        {
+          "player_id": "4419778",
+          "player": "Marshall Rifai",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.03,
+          "points": 0.22,
+          "goals": 0.08,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4588178",
+          "player": "Mikey Anderson",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.93,
+          "points": 0.22,
+          "goals": 0.04,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4063569",
+          "player": "Zack MacEwen",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.11,
+          "points": 0.21,
+          "goals": 0.09,
+          "assists": 0.17
+        },
+        {
+          "player_id": "5488",
+          "player": "Oliver Ekman-Larsson",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.99,
+          "points": 0.21,
+          "goals": 0.05,
+          "assists": 0.17
+        },
+        {
+          "player_id": "2976843",
+          "player": "Cody Ceci",
+          "team": "Los Angeles Kings",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.91,
+          "points": 0.21,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "3020803",
+          "player": "Jake McCabe",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.01,
+          "points": 0.2,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "5592",
+          "player": "Chris Tanev",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.84,
+          "points": 0.2,
+          "goals": 0.04,
+          "assists": 0.17
+        },
+        {
+          "player_id": "4997131",
+          "player": "Andre Lee",
+          "team": "Los Angeles Kings",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 0.98,
+          "points": 0.19,
+          "goals": 0.08,
+          "assists": 0.1
+        },
+        {
+          "player_id": "3096102",
+          "player": "Troy Stecher",
+          "team": "Toronto Maple Leafs",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.91,
+          "points": 0.17,
+          "goals": 0.04,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4197009",
+          "player": "Brandon Duhaime",
+          "team": "Toronto Maple Leafs",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 0.88,
+          "points": 0.17,
+          "goals": 0.07,
+          "assists": 0.11
+        },
+        {
+          "player_id": "3024916",
+          "player": "Teddy Blueger",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.86,
+          "points": 0.17,
+          "goals": 0.07,
+          "assists": 0.12
+        },
+        {
+          "player_id": "4378685",
+          "player": "Bo Groulx",
+          "team": "Toronto Maple Leafs",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.8,
+          "points": 0.15,
+          "goals": 0.06,
+          "assists": 0.11
+        },
+        {
+          "player_id": "4874923",
+          "player": "Samuel Helenius",
+          "team": "Los Angeles Kings",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 0.74,
+          "points": 0.14,
+          "goals": 0.06,
+          "assists": 0.07
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "5571",
+          "player": "Sergei Bobrovsky",
+          "team": "Toronto Maple Leafs",
+          "home": false,
+          "saves": 28.95,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30TORLA-TORSBOBROVSKY72-27",
+            "threshold": 27.0,
+            "comparison_line": 26.5,
+            "pick": "YES",
+            "edge": 2.45,
+            "price": 56.0,
+            "yes_bid": 54.0,
+            "yes_ask": 56.0,
+            "no_bid": 44.0,
+            "no_ask": 46.0,
+            "captured_at": "2026-12-30T20:57:41.877332+00:00"
+          }
+        },
+        {
+          "player_id": "3067313",
+          "player": "Anthony Stolarz",
+          "team": "Toronto Maple Leafs",
+          "home": false,
+          "saves": 26.88,
+          "kalshi": null
+        },
+        {
+          "player_id": "2610321",
+          "player": "Darcy Kuemper",
+          "team": "Los Angeles Kings",
+          "home": true,
+          "saves": 25.31,
+          "kalshi": null
+        },
+        {
+          "player_id": "3036851",
+          "player": "Anton Forsberg",
+          "team": "Los Angeles Kings",
+          "home": true,
+          "saves": 23.79,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-26DEC30TORLA-LAAFORSBERG31-23",
+            "threshold": 23.0,
+            "comparison_line": 22.5,
+            "pick": "YES",
+            "edge": 1.29,
+            "price": 50.0,
+            "yes_bid": 48.0,
+            "yes_ask": 50.0,
+            "no_bid": 50.0,
+            "no_ask": 52.0,
+            "captured_at": "2026-12-30T20:57:41.876962+00:00"
+          }
+        }
+      ],
+      "market_odds": {
+        "provider": "DraftKings",
+        "moneyline": {
+          "home": -155,
+          "away": 130
+        },
+        "puck_line": {
+          "home": -1.5,
+          "home_odds": 150.0,
+          "away_odds": -180.0
+        },
+        "total": {
+          "line": 6.5,
+          "over_odds": 105.0,
+          "under_odds": -125.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "Toronto Maple Leafs",
+          "model_probability": 0.427,
+          "market_odds": 130,
+          "breakeven_probability": 0.435,
+          "edge": -0.008,
+          "expected_value": -0.018
+        },
+        {
+          "team": "Los Angeles Kings",
+          "model_probability": 0.573,
+          "market_odds": -155,
+          "breakeven_probability": 0.608,
+          "edge": -0.035,
+          "expected_value": -0.057
+        }
+      ]
+    }
   }
 ]
