@@ -1378,5 +1378,51 @@
         "edge": 3.3
       }
     }
+  },
+  {
+    "league": "NFL",
+    "game_id": "401873156",
+    "recorded_at": "2026-12-31T21:07:21.552759+00:00",
+    "game_date": "2027-01-01T01:15:00+00:00",
+    "home_team": "Cincinnati Bengals",
+    "away_team": "Baltimore Ravens",
+    "prediction": {
+      "game_id": "401873156",
+      "game_date": "2027-01-01T01:15:00+00:00",
+      "away_team": "Baltimore Ravens",
+      "home_team": "Cincinnati Bengals",
+      "away_abbreviation": "BAL",
+      "home_abbreviation": "CIN",
+      "away_logo": "",
+      "home_logo": "",
+      "winner": {
+        "pick": "Baltimore Ravens",
+        "probability": 0.532,
+        "fair_odds": -114,
+        "market_odds": 454,
+        "market_breakeven_probability": 0.181,
+        "value_pick": "Baltimore Ravens",
+        "value_model_probability": 0.532,
+        "value_fair_odds": -114,
+        "value_market_odds": 454,
+        "value_breakeven_probability": 0.181,
+        "value_edge": 0.351,
+        "expected_value": 1.946
+      },
+      "spread": {
+        "model_team": "Baltimore Ravens",
+        "model_line": -0.9,
+        "market_team": "Cincinnati Bengals",
+        "market_line": -10.5,
+        "edge_team": "Baltimore Ravens",
+        "edge": 11.4
+      },
+      "total": {
+        "model_total": 47.7,
+        "market_total": 51.5,
+        "lean": "under",
+        "edge": 3.8
+      }
+    }
   }
 ]
