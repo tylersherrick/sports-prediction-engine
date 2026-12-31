@@ -2521,5 +2521,150 @@
         "absolute_error": 1.02
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893030",
+    "recorded_at": "2026-12-30T20:57:42.404239+00:00",
+    "game_date": "2026-12-30T21:00:00+00:00",
+    "home_team": "New York Islanders",
+    "away_team": "Washington Capitals",
+    "home_score": 2,
+    "away_score": 4,
+    "actual_total": 6,
+    "grades": {
+      "moneyline": {
+        "pick": "New York Islanders",
+        "result": "LOSS",
+        "probability": 0.54,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.02,
+        "actual_home_margin": -2,
+        "absolute_error": 1.98
+      },
+      "total_model": {
+        "predicted_total": 5.96,
+        "actual_total": 6,
+        "absolute_error": 0.04
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893031",
+    "recorded_at": "2026-12-30T20:57:44.073044+00:00",
+    "game_date": "2026-12-31T00:00:00+00:00",
+    "home_team": "Florida Panthers",
+    "away_team": "Buffalo Sabres",
+    "home_score": 4,
+    "away_score": 3,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Florida Panthers",
+        "result": "WIN",
+        "probability": 0.515,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.04,
+        "actual_home_margin": 1,
+        "absolute_error": 1.04
+      },
+      "total_model": {
+        "predicted_total": 5.83,
+        "actual_total": 7,
+        "absolute_error": 1.17
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893032",
+    "recorded_at": "2026-12-30T20:57:45.639266+00:00",
+    "game_date": "2026-12-31T00:30:00+00:00",
+    "home_team": "Boston Bruins",
+    "away_team": "Edmonton Oilers",
+    "home_score": 1,
+    "away_score": 4,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Edmonton Oilers",
+        "result": "WIN",
+        "probability": 0.575,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.14,
+        "actual_home_margin": -3,
+        "absolute_error": 2.86
+      },
+      "total_model": {
+        "predicted_total": 6.12,
+        "actual_total": 5,
+        "absolute_error": 1.12
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893033",
+    "recorded_at": "2026-12-30T20:57:47.212382+00:00",
+    "game_date": "2026-12-31T02:30:00+00:00",
+    "home_team": "Vancouver Canucks",
+    "away_team": "Seattle Kraken",
+    "home_score": 3,
+    "away_score": 1,
+    "actual_total": 4,
+    "grades": {
+      "moneyline": {
+        "pick": "Seattle Kraken",
+        "result": "LOSS",
+        "probability": 0.566,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": -0.28,
+        "actual_home_margin": 2,
+        "absolute_error": 2.28
+      },
+      "total_model": {
+        "predicted_total": 6.21,
+        "actual_total": 4,
+        "absolute_error": 2.21
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893034",
+    "recorded_at": "2026-12-30T20:57:48.724638+00:00",
+    "game_date": "2026-12-31T03:00:00+00:00",
+    "home_team": "Los Angeles Kings",
+    "away_team": "Toronto Maple Leafs",
+    "home_score": 3,
+    "away_score": 2,
+    "actual_total": 5,
+    "grades": {
+      "moneyline": {
+        "pick": "Los Angeles Kings",
+        "result": "WIN",
+        "probability": 0.573,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.09,
+        "actual_home_margin": 1,
+        "absolute_error": 0.91
+      },
+      "total_model": {
+        "predicted_total": 6.11,
+        "actual_total": 5,
+        "absolute_error": 1.11
+      }
+    }
   }
 ]
