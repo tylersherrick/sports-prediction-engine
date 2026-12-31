@@ -28311,3 +28311,13 @@ game_id,season,date,team_id,team,abbreviation,opponent,home_away,period_1_scored
 401893028,2027,2026-12-30,124292,Seattle Kraken,SEA,Philadelphia Flyers,home,0,0,2,0,1,1,3,1,2
 401893029,2027,2026-12-30,21,Toronto Maple Leafs,TOR,Anaheim Ducks,away,2,1,2,1,1,0,5,2,3
 401893029,2027,2026-12-30,25,Anaheim Ducks,ANA,Toronto Maple Leafs,home,1,2,1,2,0,1,2,5,-3
+401893030,2027,2026-12-30,23,Washington Capitals,WSH,New York Islanders,away,0,0,1,2,3,0,4,2,2
+401893030,2027,2026-12-30,12,New York Islanders,NYI,Washington Capitals,home,0,0,2,1,0,3,2,4,-2
+401893031,2027,2026-12-31,2,Buffalo Sabres,BUF,Florida Panthers,away,3,1,0,2,0,0,3,3,0
+401893031,2027,2026-12-31,26,Florida Panthers,FLA,Buffalo Sabres,home,1,3,2,0,0,0,3,3,0
+401893032,2027,2026-12-31,6,Edmonton Oilers,EDM,Boston Bruins,away,2,1,0,0,2,0,4,1,3
+401893032,2027,2026-12-31,1,Boston Bruins,BOS,Edmonton Oilers,home,1,2,0,0,0,2,1,4,-3
+401893033,2027,2026-12-31,124292,Seattle Kraken,SEA,Vancouver Canucks,away,0,2,1,0,0,1,1,3,-2
+401893033,2027,2026-12-31,22,Vancouver Canucks,VAN,Seattle Kraken,home,2,0,0,1,1,0,3,1,2
+401893034,2027,2026-12-31,21,Toronto Maple Leafs,TOR,Los Angeles Kings,away,2,0,0,1,0,2,2,3,-1
+401893034,2027,2026-12-31,8,Los Angeles Kings,LA,Toronto Maple Leafs,home,0,2,1,0,2,0,3,2,1
