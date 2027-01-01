@@ -2666,5 +2666,92 @@
         "absolute_error": 1.11
       }
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401891812",
+    "recorded_at": "2026-12-31T21:07:23.037824+00:00",
+    "game_date": "2026-12-31T23:00:00+00:00",
+    "home_team": "Utah Mammoth",
+    "away_team": "Colorado Avalanche",
+    "home_score": 2,
+    "away_score": 1,
+    "actual_total": 3,
+    "grades": {
+      "moneyline": {
+        "pick": "Utah Mammoth",
+        "result": "WIN",
+        "probability": 0.558,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.38,
+        "actual_home_margin": 1,
+        "absolute_error": 0.62
+      },
+      "total_model": {
+        "predicted_total": 6.19,
+        "actual_total": 3,
+        "absolute_error": 3.19
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893040",
+    "recorded_at": "2026-12-31T21:07:24.314442+00:00",
+    "game_date": "2027-01-01T01:00:00+00:00",
+    "home_team": "Calgary Flames",
+    "away_team": "Winnipeg Jets",
+    "home_score": 5,
+    "away_score": 2,
+    "actual_total": 7,
+    "grades": {
+      "moneyline": {
+        "pick": "Winnipeg Jets",
+        "result": "LOSS",
+        "probability": 0.504,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.07,
+        "actual_home_margin": 3,
+        "absolute_error": 2.93
+      },
+      "total_model": {
+        "predicted_total": 6.16,
+        "actual_total": 7,
+        "absolute_error": 0.84
+      }
+    }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893041",
+    "recorded_at": "2026-12-31T21:07:25.602800+00:00",
+    "game_date": "2027-01-01T02:00:00+00:00",
+    "home_team": "Dallas Stars",
+    "away_team": "New York Rangers",
+    "home_score": 4,
+    "away_score": 5,
+    "actual_total": 9,
+    "grades": {
+      "moneyline": {
+        "pick": "Dallas Stars",
+        "result": "LOSS",
+        "probability": 0.536,
+        "market_odds": null
+      },
+      "puck_line_model": {
+        "predicted_home_margin": 0.26,
+        "actual_home_margin": -1,
+        "absolute_error": 1.26
+      },
+      "total_model": {
+        "predicted_total": 5.84,
+        "actual_total": 9,
+        "absolute_error": 3.16
+      }
+    }
   }
 ]
