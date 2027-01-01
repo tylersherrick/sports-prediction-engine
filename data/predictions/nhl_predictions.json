@@ -55136,5 +55136,604 @@
         }
       ]
     }
+  },
+  {
+    "league": "NHL",
+    "game_id": "401893046",
+    "recorded_at": "2027-01-01T21:30:41.176777+00:00",
+    "game_date": "2027-01-01T23:00:00+00:00",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Minnesota Wild",
+    "prediction": {
+      "game_id": "401893046",
+      "game_date": "2027-01-01T23:00:00+00:00",
+      "away_team": "Minnesota Wild",
+      "home_team": "Pittsburgh Penguins",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/min.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
+      "winner": {
+        "pick": "Minnesota Wild",
+        "probability": 0.528,
+        "fair_odds": -112,
+        "home_probability": 0.472,
+        "away_probability": 0.528
+      },
+      "puck_line": {
+        "team": "Minnesota Wild",
+        "line": -0.16,
+        "predicted_home_margin": -0.16
+      },
+      "total": {
+        "predicted_total": 5.95
+      },
+      "skaters": [
+        {
+          "player_id": "3942335",
+          "player": "Kirill Kaprizov",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 3.07,
+          "points": 1.13,
+          "goals": 0.47,
+          "assists": 0.64
+        },
+        {
+          "player_id": "4320548",
+          "player": "Quinn Hughes",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 2.8,
+          "points": 1.1,
+          "goals": 0.32,
+          "assists": 0.8
+        },
+        {
+          "player_id": "5164",
+          "player": "Erik Karlsson",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 2.12,
+          "points": 0.84,
+          "goals": 0.17,
+          "assists": 0.67
+        },
+        {
+          "player_id": "3124",
+          "player": "Evgeni Malkin",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.46,
+          "points": 0.8,
+          "goals": 0.34,
+          "assists": 0.45
+        },
+        {
+          "player_id": "4565233",
+          "player": "Matt Boldy",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 3.32,
+          "points": 0.78,
+          "goals": 0.38,
+          "assists": 0.46
+        },
+        {
+          "player_id": "3114",
+          "player": "Sidney Crosby",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.6,
+          "points": 0.74,
+          "goals": 0.28,
+          "assists": 0.48
+        },
+        {
+          "player_id": "5291947",
+          "player": "Ben Kindel",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 2.47,
+          "points": 0.72,
+          "goals": 0.32,
+          "assists": 0.41
+        },
+        {
+          "player_id": "3904091",
+          "player": "Joel Eriksson Ek",
+          "team": "Minnesota Wild",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 2.65,
+          "points": 0.67,
+          "goals": 0.29,
+          "assists": 0.43
+        },
+        {
+          "player_id": "2591155",
+          "player": "Bryan Rust",
+          "team": "Pittsburgh Penguins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.86,
+          "points": 0.65,
+          "goals": 0.25,
+          "assists": 0.38
+        },
+        {
+          "player_id": "3942061",
+          "player": "Tommy Novak",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.99,
+          "points": 0.62,
+          "goals": 0.26,
+          "assists": 0.35
+        },
+        {
+          "player_id": "2562629",
+          "player": "Rickard Rakell",
+          "team": "Pittsburgh Penguins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 2.13,
+          "points": 0.6,
+          "goals": 0.22,
+          "assists": 0.43
+        },
+        {
+          "player_id": "4697404",
+          "player": "Egor Chinakhov",
+          "team": "Pittsburgh Penguins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 2.05,
+          "points": 0.54,
+          "goals": 0.23,
+          "assists": 0.33
+        },
+        {
+          "player_id": "5302535",
+          "player": "Maxim Shabanov",
+          "team": "Minnesota Wild",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.74,
+          "points": 0.54,
+          "goals": 0.22,
+          "assists": 0.31
+        },
+        {
+          "player_id": "3539",
+          "player": "Kris Letang",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 2.17,
+          "points": 0.5,
+          "goals": 0.16,
+          "assists": 0.37
+        },
+        {
+          "player_id": "2563026",
+          "player": "Blake Coleman",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.87,
+          "points": 0.46,
+          "goals": 0.21,
+          "assists": 0.26
+        },
+        {
+          "player_id": "5079",
+          "player": "Jared Spurgeon",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.42,
+          "points": 0.46,
+          "goals": 0.11,
+          "assists": 0.36
+        },
+        {
+          "player_id": "4874911",
+          "player": "Ville Koivunen",
+          "team": "Pittsburgh Penguins",
+          "position": "RW",
+          "home": true,
+          "shots_on_goal": 1.29,
+          "points": 0.39,
+          "goals": 0.16,
+          "assists": 0.24
+        },
+        {
+          "player_id": "5077308",
+          "player": "Andrei Kuzmenko",
+          "team": "Pittsburgh Penguins",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.48,
+          "points": 0.37,
+          "goals": 0.18,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4565257",
+          "player": "Bobby Brink",
+          "team": "Minnesota Wild",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.4,
+          "points": 0.36,
+          "goals": 0.16,
+          "assists": 0.21
+        },
+        {
+          "player_id": "5080172",
+          "player": "Danila Yurov",
+          "team": "Minnesota Wild",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.4,
+          "points": 0.36,
+          "goals": 0.16,
+          "assists": 0.19
+        },
+        {
+          "player_id": "4697405",
+          "player": "Hendrix Lapierre",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.23,
+          "points": 0.36,
+          "goals": 0.15,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4063401",
+          "player": "Samuel Girard",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.41,
+          "points": 0.35,
+          "goals": 0.1,
+          "assists": 0.29
+        },
+        {
+          "player_id": "3042063",
+          "player": "Ryan Hartman",
+          "team": "Minnesota Wild",
+          "position": "RW",
+          "home": false,
+          "shots_on_goal": 1.38,
+          "points": 0.34,
+          "goals": 0.14,
+          "assists": 0.2
+        },
+        {
+          "player_id": "5103825",
+          "player": "Declan Carlile",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.34,
+          "points": 0.33,
+          "goals": 0.12,
+          "assists": 0.21
+        },
+        {
+          "player_id": "3535",
+          "player": "Nick Foligno",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.3,
+          "points": 0.33,
+          "goals": 0.16,
+          "assists": 0.2
+        },
+        {
+          "player_id": "4565275",
+          "player": "Nick Robertson",
+          "team": "Pittsburgh Penguins",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.39,
+          "points": 0.3,
+          "goals": 0.14,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3042048",
+          "player": "Michael McCarron",
+          "team": "Minnesota Wild",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.43,
+          "points": 0.29,
+          "goals": 0.13,
+          "assists": 0.18
+        },
+        {
+          "player_id": "4565264",
+          "player": "Kaedan Korczak",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 1.12,
+          "points": 0.27,
+          "goals": 0.08,
+          "assists": 0.21
+        },
+        {
+          "player_id": "4588004",
+          "player": "Connor Dewar",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.23,
+          "points": 0.25,
+          "goals": 0.11,
+          "assists": 0.15
+        },
+        {
+          "player_id": "4316983",
+          "player": "Blake Lizotte",
+          "team": "Pittsburgh Penguins",
+          "position": "C",
+          "home": true,
+          "shots_on_goal": 1.16,
+          "points": 0.24,
+          "goals": 0.09,
+          "assists": 0.16
+        },
+        {
+          "player_id": "2976850",
+          "player": "Olli Maatta",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.96,
+          "points": 0.24,
+          "goals": 0.05,
+          "assists": 0.23
+        },
+        {
+          "player_id": "3904188",
+          "player": "Yakov Trenin",
+          "team": "Minnesota Wild",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 1.22,
+          "points": 0.23,
+          "goals": 0.1,
+          "assists": 0.15
+        },
+        {
+          "player_id": "2562600",
+          "player": "Jonas Brodin",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 1.0,
+          "points": 0.22,
+          "goals": 0.04,
+          "assists": 0.19
+        },
+        {
+          "player_id": "5075840",
+          "player": "Elmer Soderblom",
+          "team": "Pittsburgh Penguins",
+          "position": "LW",
+          "home": true,
+          "shots_on_goal": 1.05,
+          "points": 0.21,
+          "goals": 0.09,
+          "assists": 0.15
+        },
+        {
+          "player_id": "5526",
+          "player": "Tyler Pitlick",
+          "team": "Minnesota Wild",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.99,
+          "points": 0.2,
+          "goals": 0.08,
+          "assists": 0.17
+        },
+        {
+          "player_id": "5172",
+          "player": "Marcus Foligno",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 1.01,
+          "points": 0.19,
+          "goals": 0.08,
+          "assists": 0.13
+        },
+        {
+          "player_id": "4393406",
+          "player": "Spencer Stastney",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.91,
+          "points": 0.19,
+          "goals": 0.05,
+          "assists": 0.16
+        },
+        {
+          "player_id": "3025524",
+          "player": "Trevor van Riemsdyk",
+          "team": "Pittsburgh Penguins",
+          "position": "D",
+          "home": true,
+          "shots_on_goal": 0.87,
+          "points": 0.19,
+          "goals": 0.04,
+          "assists": 0.16
+        },
+        {
+          "player_id": "4697711",
+          "player": "Daemon Hunt",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.87,
+          "points": 0.19,
+          "goals": 0.07,
+          "assists": 0.13
+        },
+        {
+          "player_id": "5080224",
+          "player": "Rieger Lorenz",
+          "team": "Minnesota Wild",
+          "position": "LW",
+          "home": false,
+          "shots_on_goal": 0.99,
+          "points": 0.18,
+          "goals": 0.08,
+          "assists": 0.1
+        },
+        {
+          "player_id": "4002",
+          "player": "Zach Bogosian",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.93,
+          "points": 0.18,
+          "goals": 0.04,
+          "assists": 0.14
+        },
+        {
+          "player_id": "4320625",
+          "player": "Nico Sturm",
+          "team": "Minnesota Wild",
+          "position": "C",
+          "home": false,
+          "shots_on_goal": 0.94,
+          "points": 0.17,
+          "goals": 0.07,
+          "assists": 0.11
+        },
+        {
+          "player_id": "5103533",
+          "player": "David Spacek",
+          "team": "Minnesota Wild",
+          "position": "D",
+          "home": false,
+          "shots_on_goal": 0.79,
+          "points": 0.16,
+          "goals": 0.06,
+          "assists": 0.09
+        }
+      ],
+      "goalies": [
+        {
+          "player_id": "4874737",
+          "player": "Jesper Wallstedt",
+          "team": "Minnesota Wild",
+          "home": false,
+          "saves": 28.28,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-27JAN01MINPIT-MINJWALLSTEDT30-24",
+            "threshold": 24.0,
+            "comparison_line": 23.5,
+            "pick": "YES",
+            "edge": 4.78,
+            "price": 43.0,
+            "yes_bid": 42.0,
+            "yes_ask": 43.0,
+            "no_bid": 57.0,
+            "no_ask": 58.0,
+            "captured_at": "2027-01-01T21:30:40.834237+00:00"
+          }
+        },
+        {
+          "player_id": "5188366",
+          "player": "Sergei Murashov",
+          "team": "Pittsburgh Penguins",
+          "home": true,
+          "saves": 25.5,
+          "kalshi": {
+            "ticker": "KXNHLSAVE-27JAN01MINPIT-PITSMURASHOV1-26",
+            "threshold": 26.0,
+            "comparison_line": 25.5,
+            "pick": "NO",
+            "edge": -0.0,
+            "price": 50.0,
+            "yes_bid": 50.0,
+            "yes_ask": 51.0,
+            "no_bid": 49.0,
+            "no_ask": 50.0,
+            "captured_at": "2027-01-01T21:30:40.834197+00:00"
+          }
+        },
+        {
+          "player_id": "5524",
+          "player": "Calvin Pickard",
+          "team": "Minnesota Wild",
+          "home": false,
+          "saves": 24.81,
+          "kalshi": null
+        },
+        {
+          "player_id": "4576894",
+          "player": "Arturs Silovs",
+          "team": "Pittsburgh Penguins",
+          "home": true,
+          "saves": 22.79,
+          "kalshi": null
+        }
+      ],
+      "market_odds": {
+        "provider": "Draft Kings",
+        "moneyline": {
+          "home": 190,
+          "away": -230
+        },
+        "puck_line": {
+          "home": 1.5,
+          "home_odds": -130.0,
+          "away_odds": 110.0
+        },
+        "total": {
+          "line": 6.5,
+          "over_odds": -108.0,
+          "under_odds": -112.0
+        }
+      },
+      "moneyline_value": [
+        {
+          "team": "Pittsburgh Penguins",
+          "model_probability": 0.472,
+          "market_odds": 190,
+          "breakeven_probability": 0.345,
+          "edge": 0.128,
+          "expected_value": 0.37
+        },
+        {
+          "team": "Minnesota Wild",
+          "model_probability": 0.528,
+          "market_odds": -230,
+          "breakeven_probability": 0.697,
+          "edge": -0.169,
+          "expected_value": -0.243
+        }
+      ]
+    }
   }
 ]
