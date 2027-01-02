@@ -640,3 +640,8 @@ season,date,game_id,away_team,home_team,away_code,home_code,away_score,home_scor
 2026,2026-12-31,401893039,St. Louis Blues,Vegas Golden Knights,STL,VGK,4,2,0,0
 2026,2026-12-31,401893040,Winnipeg Jets,Calgary Flames,WPG,CGY,2,5,0,0
 2026,2026-12-31,401893041,New York Rangers,Dallas Stars,NYR,DAL,5,4,0,0
+2026,2027-01-01,401893042,Florida Panthers,Nashville Predators,FLA,NSH,3,4,1,0
+2026,2027-01-01,401893043,Boston Bruins,Chicago Blackhawks,BOS,CHI,2,3,0,0
+2026,2027-01-01,401893044,New Jersey Devils,Anaheim Ducks,NJ,ANA,1,3,0,0
+2026,2027-01-01,401893045,Philadelphia Flyers,San Jose Sharks,PHI,SJ,2,1,0,0
+2026,2027-01-01,401893046,Minnesota Wild,Pittsburgh Penguins,MIN,PIT,5,2,0,0
